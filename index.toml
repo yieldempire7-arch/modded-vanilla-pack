@@ -2768,6 +2768,10 @@ hash = "7805f04ac7f3f4f33f2ef7e73d454665e2ea689c3ffefc96f78fcf0a412c0c03"
 metafile = true
 
 [[files]]
+file = "mods/fabled-red-dragon-1.0.0.jar"
+hash = "510ca45b235120e44615e819dfa5733543e0d201c8b4a7dd7f34a67ed0c11e63"
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "3b615694b633006198041ee97429408f2325e81b63f8d2778188d60204e6b7a1"
 metafile = true
