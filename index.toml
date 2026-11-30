@@ -2558,7 +2558,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "31ec1237e4b72bce83980ef05b6836519af2707e17ab926e6089ad221f01a2eb"
+hash = "b272a2228eba6cf842685911ffaa7ebe474c6b10a07da88f05bd02b93ace97d8"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2685,7 +2685,7 @@ hash = "e9d01468fa5267e48569674e51d4440e0fa71002439ee92b3893a2a09d30c33f"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "cedb1b91f37ef4e379e0fa36ddce1705311d05174bfb5904276e8c2df6de672b"
+hash = "bca3aa029b44cc7d42acb2ff91d369d4ce7e082047032d623bc17ddfbd70edbe"
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
