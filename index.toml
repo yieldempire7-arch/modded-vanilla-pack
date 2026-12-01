@@ -2336,7 +2336,7 @@ metafile = true
 
 [[files]]
 file = "mods/archaion-fabric-26.2-1.4.3.jar"
-hash = "f53d0823033fd8422475fe6418c86ae371905238b1430cd4ed9688139fe21c49"
+hash = "3847e5c57b88660712479daa9ca9b2c51a2c5090bd5fbf3bb579831ff32405f8"
 
 [[files]]
 file = "mods/architectury-fabric-21.1.12.jar"
@@ -2582,7 +2582,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "2182c891cc5fbade93974f56826636b91db8fc43c5ba8b7e0a28567ada92468f"
+hash = "f5b0b4d22058a94883f3738ccd6052b76471bf7bea25001562530bc2711c87c5"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2705,11 +2705,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "94b368ac825e1a47aba827db1c911aa670c4d7c79a9979e13e33e4ce39c4f4db"
+hash = "9ae069e70ae4b493e678461fc741e5716902ca90264165eedb7059a3813b5874"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "16377a4ecc903f281cad4fce40188b30b15f60bbdb8c1f746ad7277720a9b0f9"
+hash = "7799ed60885316088bb1c17bb2845440f9a3de905ba1b7d79b69e7d56639ee4b"
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
@@ -3627,7 +3627,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "45ba815e72b5517de06535caea10b29af32441fd08dc856bdd29c2261d285576"
+hash = "b12c0912444b94baf5c0ba14b809b40bb7c517e75ee60f91df61c2e7699aea56"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
