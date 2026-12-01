@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "enforcedPacks": [
+    "vanilla",
+    "frozenlib:mod/downloaded/file/ww_serene_sonder.zip",
+    "frozenlib:mod/downloaded/file/ww_pressure.zip",
+    "frozenlib:mod/downloaded/file/ww_molt.zip",
+    "frozenlib:mod/downloaded/file/ww_horizon_afoot.zip",
+    "frozenlib:mod/downloaded/file/ww_frozen_blocks.zip",
+    "frozenlib:mod/downloaded/file/ww_espial_title_mix.zip",
+    "frozenlib:mod/downloaded/file/ww_espial.zip",
+    "frozenlib:mod/downloaded/file/ww_dove.zip",
+    "frozenlib:mod/downloaded/file/ww_dahlia.zip",
+    "frozenlib:mod/downloaded/file/ww_better_days_ahead.zip",
+    "frozenlib:mod/downloaded/file/ww_anemone.zip",
+    "frozenlib:mod/downloaded/file/ww_amber.zip",
+    "moonlight:merged_pack",
+    "oxidizable_copper_gear:default_rp",
+    "wilderwild:wilder_extra_music",
+    "file/Baby_Mobs_CEM.zip",
+    "file/Bespoke_Spawn_Eggs_v1.0.zip",
+    "file/Better-Leaves-9.6.zip",
+    "file/Oaks Better Cactus [v1.0].zip",
+    "file/Sulfur_Cinnabar_Mob_Variants.zip",
+    "file/Truly Connected.zip",
+    "punchy:punchy",
+    "file/FreshAnimations_v1.11.2_26.1+.zip",
+    "file/Fresh Move Plus [26.2].zip",
+    "file/FA+Player-v1.1.zip",
+    "file/FA+Emissive-v1.7.zip",
+    "file/FA+Details-v2.4.zip",
+    "file/FA+All_Extensions-v1.10.1.zip",
+    "file/Icon Xaeros 1.22.zip"
+  ],
+  "acceptedIncompatible": [
+    "file/Baby_Mobs_CEM.zip",
+    "file/Bespoke_Spawn_Eggs_v1.0.zip",
+    "file/Truly Connected.zip"
+  ]
+}

@@ -1469,6 +1469,10 @@ file = "config/moblassos-server.toml"
 hash = "ed97c889f58f3bc04ab234e038ad5755622ad1774e7a7b735430cb4e5855a36f"
 
 [[files]]
+file = "config/modded_vanilla_rp_order.json"
+hash = "5ed54b33c93087ef09cbf60ddddefe15e565ef06072ff3b6d6e3912d48a68455"
+
+[[files]]
 file = "config/modmenu.json"
 hash = "e8f1becee4d20e11702910e0d3eedbe35175922c6ba1a98b52efeb8c9ab3a11d"
 
@@ -1650,7 +1654,7 @@ hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "d87a196a8e7a97f7bfd591246a26df61adc729ca69a74fa0ac856e7acf25ab81"
+hash = "309fefe7ace61fc2d601ac06a88546dd0c7da18f3622599349b77b1953d54ae3"
 
 [[files]]
 file = "config/stonecuttingupgrade-client.toml"
@@ -2331,6 +2335,10 @@ hash = "6310168b611a5200ffa4db9a3c13365fb5817b2cb13a7b8fc5a76bee4f166943"
 metafile = true
 
 [[files]]
+file = "mods/archaion-fabric-26.2-1.4.3.jar"
+hash = "5feea5d2857238d0dad4cb9404ac21655f8fe7283f1019890909a129e29fe666"
+
+[[files]]
 file = "mods/architectury-fabric-21.1.12.jar"
 hash = "7ca24d97dd704693190f39712941a52e65fa91514fbba23fc42285542c184579"
 
@@ -2574,7 +2582,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "62a06ace0489b84012cd5fbb6150ac9063db0cf3932af012d32886a34e8fa76a"
+hash = "2182c891cc5fbade93974f56826636b91db8fc43c5ba8b7e0a28567ada92468f"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2697,11 +2705,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "b4f51cab49c07c7c3bd8f372f9656ae8129195169e09bfcdf606a5f94495b3d2"
+hash = "94b368ac825e1a47aba827db1c911aa670c4d7c79a9979e13e33e4ce39c4f4db"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "9d4e9352f269cedc9483f78e07d36ee0ecf21e795aa993499323a0fe5c019db2"
+hash = "16377a4ecc903f281cad4fce40188b30b15f60bbdb8c1f746ad7277720a9b0f9"
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
@@ -3619,7 +3627,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "3ed3b9d1b2db329452b3fd8844fadff0ee31955dee851498476e39f78b715da1"
+hash = "45ba815e72b5517de06535caea10b29af32441fd08dc856bdd29c2261d285576"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
