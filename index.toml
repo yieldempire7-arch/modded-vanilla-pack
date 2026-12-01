@@ -1729,8 +1729,8 @@ file = "config/toms_storage.json"
 hash = "fe9bba01d323a80ceb0752143bb717708110ab6d8d3c87b32055728f81366a0d"
 
 [[files]]
-file = "config/towns_and_towers/structure_enable_or_disable_new.json"
-hash = "6de707bedba9da5e2c797939a56d474ed2954c84832be8edb77cf89f94ce8401"
+file = "config/towns_and_towers/structure_enable_or_disable_new.json5"
+hash = "f74a9fc0fdd0a55d86a165f7b2a78026453c81e5704a1dc63f289d932657a855"
 
 [[files]]
 file = "config/trade_cycling/trade_cycling.properties"
