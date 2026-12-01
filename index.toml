@@ -2336,7 +2336,7 @@ metafile = true
 
 [[files]]
 file = "mods/archaion-fabric-26.2-1.4.3.jar"
-hash = "5feea5d2857238d0dad4cb9404ac21655f8fe7283f1019890909a129e29fe666"
+hash = "f53d0823033fd8422475fe6418c86ae371905238b1430cd4ed9688139fe21c49"
 
 [[files]]
 file = "mods/architectury-fabric-21.1.12.jar"
