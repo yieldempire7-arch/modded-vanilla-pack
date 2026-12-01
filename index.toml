@@ -3612,6 +3612,10 @@ hash = "ca9a391dce62d0ac78d951f41c24a3d0cdcd1fad64adf859308fd36a0baabf61"
 metafile = true
 
 [[files]]
+file = "mods/whaleborne-fabric-26.2-1.2.5.jar"
+hash = "d9fc30b81e12173953715d7bbd35810c54bb644f1cd7887652cee2e532ffa2fd"
+
+[[files]]
 file = "mods/worldedit-mod-7.4.5.jar"
 hash = "d2a7295379eba61474128e907554dad875e1d71d22f65753759307053bd28201"
 
