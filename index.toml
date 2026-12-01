@@ -1650,7 +1650,7 @@ hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "f75ad32ba911ac08611262b1656b7e01dec10d80782858e80b62cdd900148400"
+hash = "62ee0bd687152cc9428720f4d57395314a8e2eb7c033d6bb440d8989571bac65"
 
 [[files]]
 file = "config/stonecuttingupgrade-client.toml"
