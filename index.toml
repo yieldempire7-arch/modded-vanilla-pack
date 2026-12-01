@@ -390,7 +390,7 @@ hash = "530741c496e37be8424a03bdd31c310ccd7f577758f42e221cef54cf63051a94"
 
 [[files]]
 file = "config/enchantinginfuser-server.toml"
-hash = "d421b06a753b92d96a627f28e4d97c4cf5cb43425ee974af26c2f1d9fc6a25b2"
+hash = "ca340b7d048e6806830a7355cac79a1554c22e3c7f29de04a58ea6f29694b0cd"
 
 [[files]]
 file = "config/enchdesc.json"
@@ -2582,7 +2582,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "d9805876b77912d5752f758318cc30526c1e8dec4fbdedbe0e0360c229bbd31a"
+hash = "66599444d1bc0099c1b629cce061758bbeb43204c52e2d9f6ae63f9bb36a411d"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2705,11 +2705,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "7c66a7c133a37db5fa8bef661cd57e47e263662cdb4820eb70269e14bd1d193e"
+hash = "436be5ccad159fba12ae477433bd6c5ca4cab98b351ea1ded5e40e8954612f9f"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "3323c35e7a4fd1ea026775584718f5ae6d270d541cd7161b5c304a9b051389f9"
+hash = "e32c63b504950b5e4b5a21187b139dbb755a46bc1568de008458a2f178b56a4c"
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
@@ -3635,7 +3635,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "bae4c40b0e01a8d3d51e3f7f17a3c189cdb79ae2d218724a394e70ab72c27343"
+hash = "40c55215a630fff23fba7361ca148a5645211ae39936341ca2845f83a458a7f8"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"

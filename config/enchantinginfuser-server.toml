@@ -43,10 +43,10 @@
 		#Default Value: 30
 		# Default: 30
 		# Range: > 1
-		maximum_cost = 30
+		maximum_cost = 40
 		#When scaling costs, only account for vanilla enchantments. Otherwise enchanting costs will become ludicrously cheap with many modded enchantments present.
 		#Default Value: true
-		scale_costs_by_vanilla_only = true
+		scale_costs_by_vanilla_only = false
 
 [normal_infuser]
 	#Allow enchantments that can normally not be obtained from an enchanting table, but can be put on the item in an anvil (e.g. sharpness on an axe).
@@ -93,7 +93,7 @@
 		#Default Value: 30
 		# Default: 30
 		# Range: > 1
-		maximum_cost = 30
+		maximum_cost = 40
 		#When scaling costs, only account for vanilla enchantments. Otherwise enchanting costs will become ludicrously cheap with many modded enchantments present.
 		#Default Value: true
-		scale_costs_by_vanilla_only = true
+		scale_costs_by_vanilla_only = false
