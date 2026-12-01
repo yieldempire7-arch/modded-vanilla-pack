@@ -3476,15 +3476,6 @@ hash = "0f897a995870a84bcaf20768e41a6e1c1287f4438a5788783bdd75a05d62cbd2"
 metafile = true
 
 [[files]]
-file = "mods/travelersbackpack-fabric-26.2-11.3.2.pw.toml"
-hash = "37968ec48d662781feffceb2c28ba1241e84a4b0dde4b204f4e27c7097e01642"
-metafile = true
-
-[[files]]
-file = "mods/travelersbackpacksimpleupgrading-fabric-26.2-1.0.0.jar"
-hash = "1ad65da120997686a978ccd055216cf5ee0bfc84fe058597c8909167e545c702"
-
-[[files]]
 file = "mods/trinkets-4.1.0+26.2.jar"
 hash = "996f29608cd1b311e4b3814385bf1aea81cd92c3278fc09bc66b17f651ad6f37"
 
