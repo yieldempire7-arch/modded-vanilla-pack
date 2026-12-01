@@ -3613,7 +3613,7 @@ metafile = true
 
 [[files]]
 file = "mods/whaleborne-fabric-26.2-1.2.5.jar"
-hash = "d9fc30b81e12173953715d7bbd35810c54bb644f1cd7887652cee2e532ffa2fd"
+hash = "d6cadf6ed2b0d09b34a537fe3d71cbb1a1b3ab0a6ef03353024d5679b10f93ee"
 
 [[files]]
 file = "mods/worldedit-mod-7.4.5.jar"
