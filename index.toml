@@ -1650,7 +1650,7 @@ hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "62ee0bd687152cc9428720f4d57395314a8e2eb7c033d6bb440d8989571bac65"
+hash = "d87a196a8e7a97f7bfd591246a26df61adc729ca69a74fa0ac856e7acf25ab81"
 
 [[files]]
 file = "config/stonecuttingupgrade-client.toml"
@@ -2574,7 +2574,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "e5f80d82da6ea95e9cc861407c329cc80f551aa054fa6a0b674b3d061f6dcfbe"
+hash = "e59dafbe7a438b53dd5b79a802eb8a85ad9d56f3b1f10ecb695b9358dfd118e8"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2697,11 +2697,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "4089b0a32d11e187cac6b2624f51b615d7e3f1a84e3ff70084596b612a011e8d"
+hash = "1ab364b38066de2d07319f1bfccc25de32e2101d193db968c2b6d4a51fe00110"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "44875f631126fd2ce969489cd36333175b36d6f5e77ee010eaa582a1920621a0"
+hash = "def65fa34b53f5ce9b3c2eeb4f3cf7f9cb444384bfeff3900dae69a87d0e1583"
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
@@ -3619,7 +3619,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "ca6e57142ba086c7193276f235a3b4c054e54f8a18a74ab81ed02b21183eec2e"
+hash = "f0cc11fe5d1c900d48b79b740ff27b4477d444c581178500797e9b3eb2b89868"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"

@@ -19,6 +19,14 @@
     { "structure": "custom_blocks:pama_facility",      "factor": 2.2 },
     { "structure": "custom_blocks:sunshine_institute", "factor": 2.2 },
 
+    // Custom Bespoke Dungeons Boss Sanctuaries (keep tuned native spacing — 1.0x!)
+    { "structure": "custom_blocks:gale_sanctum",          "factor": 1.0 },
+    { "structure": "custom_blocks:fiery_forge",           "factor": 1.0 },
+    { "structure": "custom_blocks:soggy_cauldron_hollow", "factor": 1.0 },
+    { "structure": "custom_blocks:jungle_sanctuary",      "factor": 1.0 },
+    { "structure": "custom_blocks:desert_necropolis",     "factor": 1.0 },
+    { "structure": "custom_blocks:mooshroom_sanctuary",   "factor": 1.0 },
+
     // Dungeons & Taverns already-ultra-rare landmark / Boss Altar sets (native spacing 80-200 chunks!)
     // Keeping these at 1.0x prevents them from getting pushed 15,000-60,000 blocks away.
     { "structure": "nova_structures:stray_big_structures",   "factor": 1.0 },
