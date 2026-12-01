@@ -1,0 +1,6 @@
+# Tuned ServerCore optimizations for smooth 20 TPS with WWOO + Tectonic + StreamsReflowing
+reduce-sync-loads: true
+cache-ticking-chunks: true
+optimize-command-blocks: false
+fast-biome-lookups: true
+cancel-duplicate-fluid-ticks: true

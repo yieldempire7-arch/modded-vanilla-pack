@@ -1,0 +1,24 @@
+// Sparse Structures config — tuned for spacious, performant exploration across 159 modded + vanilla structure sets
+// Requires server/game restart to apply changes.
+{
+  // Global structure spacing multiplier: 2.3x distance (~5.3x fewer structures per km^2!)
+  "spreadFactor": 2.3,
+
+  // Hash each structure set's salt from its ID so modded structures never overlap on shared default salts
+  "idBasedSalt": true,
+
+  "customSpreadFactors": [
+    // Keep core vanilla progression rings/landmarks reasonably findable
+    { "structure": "minecraft:strongholds",     "factor": 1.0 },
+    { "structure": "minecraft:villages",        "factor": 1.6 },
+    { "structure": "minecraft:trial_chambers",  "factor": 1.8 },
+    { "structure": "minecraft:ancient_cities",  "factor": 1.8 },
+    { "structure": "minecraft:nether_complexes","factor": 1.6 },
+    { "structure": "minecraft:end_cities",      "factor": 1.6 },
+
+    // Spread major mansions & custom superstructures well apart
+    { "structure": "minecraft:mansion",                  "factor": 2.5 },
+    { "structure": "custom_blocks:pama_facility",        "factor": 2.2 },
+    { "structure": "custom_blocks:sunshine_institute",   "factor": 2.2 }
+  ]
+}

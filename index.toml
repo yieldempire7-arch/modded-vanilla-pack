@@ -1561,6 +1561,14 @@ file = "config/sensible_stackables/config.toml"
 hash = "c5df486e18fcb1b3630865c239440b8d6d1dbc762e467850e4a2707a9477acff"
 
 [[files]]
+file = "config/servercore/config.yml"
+hash = "69db3ab75eb7cd8011e48d6fc3a69b4acbd29e67c05c7c96b367fd9de199b356"
+
+[[files]]
+file = "config/servercore/optimizations.yml"
+hash = "2874a0c364bd6eced35d3b2fe2541c62be1bc90e17dd3472cd4eb9e5423cdcca"
+
+[[files]]
 file = "config/shulkerdropstwo.json5"
 hash = "c51a8d28d4e34f2fa558cb57aef6e8c023a501c11e2eadf7e4aafdfa8b1032d0"
 
@@ -1639,6 +1647,10 @@ hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
 [[files]]
 file = "config/spark/tmp/about.txt"
 hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
+
+[[files]]
+file = "config/sparsestructures.json5"
+hash = "f75ad32ba911ac08611262b1656b7e01dec10d80782858e80b62cdd900148400"
 
 [[files]]
 file = "config/stonecuttingupgrade-client.toml"
@@ -2529,6 +2541,10 @@ file = "mods/creeperoverhaul-fabric-26.2-4.0.6+26.2.jar"
 hash = "b8d20d884bd2d0ba76ce97d8f5ab67e8c944f9bc71a8f7ca7322cee330432f3e"
 
 [[files]]
+file = "mods/cristellib-fabric-26.2-3.1.13.jar"
+hash = "0fd562e8f3c081013d20c4c06bb4f410bcb1d9d2708168f2be17cc66d3c596c4"
+
+[[files]]
 file = "mods/critterarmory-26.2-0.6.5-fabric.pw.toml"
 hash = "45218a07d0ceed1b57861da65ef417ce16e986ea959d3cf9d04b9ba3d1efe5fb"
 metafile = true
@@ -2558,7 +2574,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "4cd0489619edc15d4b6274ee7525c6131cad8257e9a68b59ee2c225bfb252c29"
+hash = "65de69bbb320c8f4d9b32dc9b4a892facca06366a2bb8785d9e6e76fa929db9e"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2968,6 +2984,10 @@ hash = "5fff72a04633b7b935890cec61c5f5b29b9fa3c8872c5a8ae06f38af6a98e864"
 metafile = true
 
 [[files]]
+file = "mods/lithostitched-1.8.0-fabric-26.2.jar"
+hash = "4d74a8ec2023657352ae051f1a6270bff474bf3cc46013100eff5f9ddbbdd024"
+
+[[files]]
 file = "mods/lmd.pw.toml"
 hash = "05eae259d6b9e41c94d382faec17c48572bec024c0577dad2f62854fcd974d01"
 metafile = true
@@ -3349,6 +3369,10 @@ hash = "1945375694cdca4a521523dbaba954370149a988872a93a8f4652d6c7c38b875"
 metafile = true
 
 [[files]]
+file = "mods/sparsestructures-fabric-26.2-3.1.4.jar"
+hash = "bbefc0c02b3a5fb92f8b6aad52e2566cafa421eb56b22dcbaaf7181524642dc2"
+
+[[files]]
 file = "mods/stackedblocks-26.06.24-26.2-fabric.pw.toml"
 hash = "c9d1b61ab5c2e7c5c3d118bb32d2ef6a61d7148a7cd059f2f6a60c49c99b9a78"
 metafile = true
@@ -3421,6 +3445,10 @@ metafile = true
 file = "mods/tcdcommons-5.5.6+fn-26.2.pw.toml"
 hash = "ff903350630eb73df3b927dc8cec7feefcdd36ddb63fa0fd5308184871c7ee3d"
 metafile = true
+
+[[files]]
+file = "mods/tectonic-3.0.28-fabric-26.2.jar"
+hash = "9e57f7ff2d0e39808f1523ce46e87feee2c66c9a2050839eaba9be7f9b0eaaf0"
 
 [[files]]
 file = "mods/terracotta-stairs-26.2.pw.toml"
@@ -3572,6 +3600,10 @@ hash = "fee6ca98b87960284fe57d0359d4ed9756997c765725a450eea62bec5d9c5077"
 metafile = true
 
 [[files]]
+file = "mods/wet-sand-beta-0.0.2-26.2.jar"
+hash = "aa1f58e40f94149b46b5e46949f4795ade6dfc4909f2b5d23b836dce5cd35a97"
+
+[[files]]
 file = "mods/wet-sand.pw.toml"
 hash = "ca9a391dce62d0ac78d951f41c24a3d0cdcd1fad64adf859308fd36a0baabf61"
 metafile = true
@@ -3579,6 +3611,10 @@ metafile = true
 [[files]]
 file = "mods/worldedit-mod-7.4.5.jar"
 hash = "d2a7295379eba61474128e907554dad875e1d71d22f65753759307053bd28201"
+
+[[files]]
+file = "mods/wwoo-fabric-26.2-2.7.1.jar"
+hash = "8e594f9a6f3b0ccacc3fac345522bd02bbacb2f9e9a57862cec8d39ee0643f62"
 
 [[files]]
 file = "mods/xaerominimap-fabric-26.2-26.4.2.pw.toml"
