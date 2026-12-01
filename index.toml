@@ -3601,7 +3601,7 @@ metafile = true
 
 [[files]]
 file = "mods/wet-sand-beta-0.0.2-26.2.jar"
-hash = "aa1f58e40f94149b46b5e46949f4795ade6dfc4909f2b5d23b836dce5cd35a97"
+hash = "3036fc7ca250a0f45331c7d9518e64bfd46e6fc4059a0301f2b49eb1f2bce72a"
 
 [[files]]
 file = "mods/wet-sand.pw.toml"
