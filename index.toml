@@ -1729,6 +1729,10 @@ file = "config/toms_storage.json"
 hash = "fe9bba01d323a80ceb0752143bb717708110ab6d8d3c87b32055728f81366a0d"
 
 [[files]]
+file = "config/towns_and_towers/structure_enable_or_disable_new.json"
+hash = "6de707bedba9da5e2c797939a56d474ed2954c84832be8edb77cf89f94ce8401"
+
+[[files]]
 file = "config/trade_cycling/trade_cycling.properties"
 hash = "a476d18b6589c26c44df513d679c5ee002a66e6519f2547d47cff764dfe6c72b"
 
@@ -2582,7 +2586,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "66599444d1bc0099c1b629cce061758bbeb43204c52e2d9f6ae63f9bb36a411d"
+hash = "802759a3588bdd254935b49e61cdb09c7303d91553ecab21c5686511686748d8"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2705,11 +2709,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "436be5ccad159fba12ae477433bd6c5ca4cab98b351ea1ded5e40e8954612f9f"
+hash = "2ca9ef605d010bd748b770b7abeaef6a224b974b494a016b1375d4a21303a3e8"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "e32c63b504950b5e4b5a21187b139dbb755a46bc1568de008458a2f178b56a4c"
+hash = "c4d7de29bea2aac5ba5730645ac9b87b6522f17300af8973e1a614c41eea29e6"
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
@@ -3228,6 +3232,10 @@ file = "mods/punchy_puppies-1.0.2-fabric-26.2.jar"
 hash = "447dfa359b669a30904f9c3d5b74d94eda655252431ec452256d11db5c64bd9f"
 
 [[files]]
+file = "mods/qraftys-mangrove-villages-4.1.jar"
+hash = "e1f897c68b65be1101c5838afd5f4ce481c56f50bf3bb9213cc9e54344df2c0d"
+
+[[files]]
 file = "mods/quad-1.2.17+26.2-fabric.pw.toml"
 hash = "485a8ab5bdbb1bb0c1cbdd7f2563abf1f4e575fe81ad6d0a4f8e650e85407ae8"
 metafile = true
@@ -3454,6 +3462,10 @@ hash = "4647d661543be2d14774782ca62f9bc44c8250068738b1630aea9c5f385ecd31"
 metafile = true
 
 [[files]]
+file = "mods/t_and_t-fabric-neoforge-1.13.11.jar"
+hash = "13b38f18cff6103b02f2b7d768b0d495edb8969df724e1538e13ce5bcc05f8be"
+
+[[files]]
 file = "mods/tcdcommons-5.5.6+fn-26.2.pw.toml"
 hash = "ff903350630eb73df3b927dc8cec7feefcdd36ddb63fa0fd5308184871c7ee3d"
 metafile = true
@@ -3635,7 +3647,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "40c55215a630fff23fba7361ca148a5645211ae39936341ca2845f83a458a7f8"
+hash = "b5cd1086cc76525db0e7e29ae1d14b97df10c48c9497dfb0ed4a1b414e43f240"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
