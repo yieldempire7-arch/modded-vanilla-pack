@@ -2586,7 +2586,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "a9b5d6e448a3051b3b82eeafd11224bc151999e638be551038e48e685d1acf0d"
+hash = "81adf62e2a7d030aa765c5ac85624532a9b7776f136c7a9b7c4f696d73dfed55"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2709,11 +2709,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "30c114f8bb4ce592bf4a4044ae268d6f550089d0a47461456046bf3fb86d4286"
+hash = "c03f917c873b98ccb5fa44ad765b5047d0e78b7276c0fe7fd2c68614e219bb27"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "089f3a0648d6e02ccf37038027331821e1682bca47e955117b81f30903782c5e"
+hash = "fa42c3541b2b21def0f34efd1095f972c8e4aad6cdff66439787a17a69f925da"
 
 [[files]]
 file = "mods/dungeons2-weapons-artifacts-0.4.1-fabric-26.2.jar"
@@ -3163,7 +3163,7 @@ metafile = true
 
 [[files]]
 file = "mods/nethermaw-fabric-26.2-3.0.0.jar"
-hash = "4b4e0e9bb03f88e1a2ee2852815bbb72130dd0bab60dcbe47fd6254769e6c760"
+hash = "3799f4c85f0c2a21ffcb31a4c5518dab29113bc3cffa0df5205f5d038f7b45eb"
 
 [[files]]
 file = "mods/nofarmgriefing-26.2-fabric-v2.1.0.pw.toml"
@@ -3629,7 +3629,7 @@ metafile = true
 
 [[files]]
 file = "mods/whaleborne-fabric-26.2-1.2.5.jar"
-hash = "d6cadf6ed2b0d09b34a537fe3d71cbb1a1b3ab0a6ef03353024d5679b10f93ee"
+hash = "8599fa5a91c9a98865980357b3dde8390e630b816e0a766dc18169f0e7a50f6d"
 
 [[files]]
 file = "mods/worldedit-mod-7.4.5.jar"
@@ -3651,7 +3651,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "521c278803973530586ba524516c4e56780e7d96fac58b71d1c8d9030e30a9be"
+hash = "e1935d8588a4f0759a88085f6a6507492ed70ff60950b3b1333955d0a8878bce"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
@@ -3663,7 +3663,7 @@ hash = "0a47819dd3a5752a59e520a7ef56172f3ea1635fb361dcdd30dec182217a9610"
 
 [[files]]
 file = "resourcepacks/Bespoke_Spawn_Eggs_v1.0.zip"
-hash = "9689606c6e65351d4721a4ff7c431aa977b5d72c7ee15b24d7642bfa9fd77985"
+hash = "9191a5f816df08365c44d776af75ba6c267937f64f73c870a7eab9bcfe44eb2f"
 
 [[files]]
 file = "resourcepacks/Better-Leaves-9.6.zip"
@@ -3699,15 +3699,7 @@ hash = "8df24af99d185e49612b16f8f7a5bfc637997728a8e9746d3349b1a44f901e05"
 
 [[files]]
 file = "resourcepacks/Icon Xaeros 1.22.zip"
-hash = "66437905d572f518e4bd7ba426788692a247b154ad48257eaf2596ee2e7c8ea1"
-
-[[files]]
-file = "resourcepacks/MobCrates_26.2_v2.4.zip"
-hash = "cf580c432b1a3a341d9431ace326047a1c86a7e80d91806055ebd629d2601142"
-
-[[files]]
-file = "resourcepacks/MobCrates_26.2_v2.4.zip.original.bak"
-hash = "a08886aed70dc08ac0f5406740878bf82059260804e9c03c1c32ee84cf832fc5"
+hash = "36b6133ab79d9289cf2c43ddd321d47a3cf9e0139e8d97f3f25925fb42c02511"
 
 [[files]]
 file = "resourcepacks/Sulfur_Cinnabar_Mob_Variants.zip"
