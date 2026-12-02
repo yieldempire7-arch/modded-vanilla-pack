@@ -2586,7 +2586,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "60f09453395dc0395f9eb2fa0a3a2d2998adadbb18acc16e7885f4693844fe25"
+hash = "3ea0b29cdd726ba859027e441e588063076045b2873c3cda62ebb7e2bdf6a714"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2709,11 +2709,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "bcc5d51ea250a51dfe2baa9ff637bc8cb8109285013d70c40fd8827779f8b421"
+hash = "f66b456d642e582396783e344870afdf84e9318a92654e24162e2705efd999bc"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "7e0de62b176fa88662d55bccf4e17f00556bb12aa42501eaaa4b30718f1a5b50"
+hash = "81af5fa597a7084c5e6769cb4a4c4597b36572e3569dc4242211516df71754f0"
 
 [[files]]
 file = "mods/dungeons2-weapons-artifacts-0.4.1-fabric-26.2.jar"
@@ -3651,7 +3651,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "c8ba09dcc75935f29dd11e3b3673b33c17aa9e903ae98153f44972a32501014f"
+hash = "2ea207ee4f5bdfa0c1194d101baf075aaa3768440ce184f7fa116980a11c9bdb"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
@@ -3663,7 +3663,7 @@ hash = "0a47819dd3a5752a59e520a7ef56172f3ea1635fb361dcdd30dec182217a9610"
 
 [[files]]
 file = "resourcepacks/Bespoke_Spawn_Eggs_v1.0.zip"
-hash = "8c85d8bfb773ff3b7d99f36a6699c2be15227c5691ee85c66303309a4cd2e57f"
+hash = "b9bc9d7cb7495bc2ad845c6a2fb222a8b115a019813d5df825352984d988f66c"
 
 [[files]]
 file = "resourcepacks/Better-Leaves-9.6.zip"
@@ -3699,7 +3699,7 @@ hash = "8df24af99d185e49612b16f8f7a5bfc637997728a8e9746d3349b1a44f901e05"
 
 [[files]]
 file = "resourcepacks/Icon Xaeros 1.22.zip"
-hash = "a9bfb673a90940f99f7d111e0ea438fbde7759f0cf5a3f6297660b6d214da9e6"
+hash = "2a8903973bc24e5de92d84c511e60bcf7cb2053ba89dceba188230a208550cbc"
 
 [[files]]
 file = "resourcepacks/Sulfur_Cinnabar_Mob_Variants.zip"
