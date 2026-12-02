@@ -1441,6 +1441,10 @@ file = "config/letmedespawn.json"
 hash = "3ca4af27f8cbc1d0274667e806a2cae3e4e08495bd6b0728a32d033f9375f55e"
 
 [[files]]
+file = "config/liteminer/liteminer-common.toml"
+hash = "254374d02b9804a66453c32adea051d30d706b9aee642453374d29d3f6ca9d91"
+
+[[files]]
 file = "config/lithium.properties"
 hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
 
@@ -2586,7 +2590,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "3ea0b29cdd726ba859027e441e588063076045b2873c3cda62ebb7e2bdf6a714"
+hash = "7924deb1290126c14d751d3716f6fb6f23bf1d2ea6d1c9a0b58bdd262eb63d1a"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2709,11 +2713,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "f66b456d642e582396783e344870afdf84e9318a92654e24162e2705efd999bc"
+hash = "50199893d58878ccd3e141aacd48ff4847fd7eeee4d2cd1cb0a0f9adf17188b9"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "81af5fa597a7084c5e6769cb4a4c4597b36572e3569dc4242211516df71754f0"
+hash = "ba965981300270f93f8c22dfe637a68d22bc3ae29302b34884e9b952f0861f30"
 
 [[files]]
 file = "mods/dungeons2-weapons-artifacts-0.4.1-fabric-26.2.jar"
@@ -3651,7 +3655,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "2ea207ee4f5bdfa0c1194d101baf075aaa3768440ce184f7fa116980a11c9bdb"
+hash = "4df1b8ba9a070882194b825652284af40e22c8bb01c6296e81e64334ca4ebc81"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
@@ -3663,7 +3667,7 @@ hash = "0a47819dd3a5752a59e520a7ef56172f3ea1635fb361dcdd30dec182217a9610"
 
 [[files]]
 file = "resourcepacks/Bespoke_Spawn_Eggs_v1.0.zip"
-hash = "b9bc9d7cb7495bc2ad845c6a2fb222a8b115a019813d5df825352984d988f66c"
+hash = "092ae726c61fa98b70576b46a59f8fb720e98cecd2fa0d8c4324226f40fb8651"
 
 [[files]]
 file = "resourcepacks/Better-Leaves-9.6.zip"
@@ -3699,7 +3703,7 @@ hash = "8df24af99d185e49612b16f8f7a5bfc637997728a8e9746d3349b1a44f901e05"
 
 [[files]]
 file = "resourcepacks/Icon Xaeros 1.22.zip"
-hash = "2a8903973bc24e5de92d84c511e60bcf7cb2053ba89dceba188230a208550cbc"
+hash = "86edeff8b399dea08e25c26171306821e8bbf61a777c68935e8409a0dd5b7ecb"
 
 [[files]]
 file = "resourcepacks/Sulfur_Cinnabar_Mob_Variants.zip"
