@@ -397,6 +397,10 @@ file = "config/enchdesc.json"
 hash = "07ad4ad48d524e4fa13cccff9875182e8f21cb0a2d08b997f852d137f509ab02"
 
 [[files]]
+file = "config/enderscape.json5"
+hash = "a4506d3607141ed706769dde7e5bd908a0f157ccc64e1fb52fe070863910dc1c"
+
+[[files]]
 file = "config/entity_model_features.json"
 hash = "3a32fc06e1e6c2ef616456e067db77ceae43379bf2631f9feebd41b503faae65"
 
@@ -2590,7 +2594,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "7924deb1290126c14d751d3716f6fb6f23bf1d2ea6d1c9a0b58bdd262eb63d1a"
+hash = "d3edb820fd4c1b5c79e8ffeb6ed65446006e29d5b1541cfc689c5ac41aa8020d"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2632,6 +2636,10 @@ metafile = true
 [[files]]
 file = "mods/diegesis-fabric-26.2-1.0.0-beta.13.1.jar"
 hash = "b1faf1077d11681e316ccfaebb3cd648f5b38a4de84eb2b805dd9c50fa841332"
+
+[[files]]
+file = "mods/dinnerware-1.1.1-26.2-fabric.jar"
+hash = "30d7ff0d8220a061512eaf136e51fc15a9dcdc747a6909b30ce188d6fd29e1dd"
 
 [[files]]
 file = "mods/display-delight-1.8.4-mc26.2.pw.toml"
@@ -2713,11 +2721,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "50199893d58878ccd3e141aacd48ff4847fd7eeee4d2cd1cb0a0f9adf17188b9"
+hash = "6b6604635aac1ac310e4b9c08fd3d7632aa2ff0df65424ff9531cd3f14c9cdcb"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "ba965981300270f93f8c22dfe637a68d22bc3ae29302b34884e9b952f0861f30"
+hash = "9435ea0ce2eebb6089a71af5f612ce29d4920ca9e1702b8ae3ef5754eab1c173"
 
 [[files]]
 file = "mods/dungeons2-weapons-artifacts-0.4.1-fabric-26.2.jar"
@@ -2778,6 +2786,10 @@ hash = "0d67ddb93017f3abad4146bcbdb99de6aefd9ff6b8c1ca66a2f015052a62ba72"
 [[files]]
 file = "mods/endermanoverhaul-fabric-26.2-2.0.3+26.2.jar"
 hash = "8f415e5a115d963c04d0db0dff74b24aeb4ea25cdce2fc4f0fe3d291a1086a84"
+
+[[files]]
+file = "mods/enderscape-fabric-3.0.6+mc26.2.jar"
+hash = "6597ab272b5543ac881cc19485e0adb882466c130555b516356f7340ef2af4d9"
 
 [[files]]
 file = "mods/energy-4.1.0-named.jar"
@@ -3508,6 +3520,10 @@ hash = "0f897a995870a84bcaf20768e41a6e1c1287f4438a5788783bdd75a05d62cbd2"
 metafile = true
 
 [[files]]
+file = "mods/trim-patcher-2.1-mc26.2-fabric.jar"
+hash = "b5f4aaeb9c906522654d8b7fddebf0bf02099775c9f31d42f13c761598e0e9b0"
+
+[[files]]
 file = "mods/trinkets-4.1.0+26.2.jar"
 hash = "996f29608cd1b311e4b3814385bf1aea81cd92c3278fc09bc66b17f651ad6f37"
 
@@ -3655,11 +3671,15 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "4df1b8ba9a070882194b825652284af40e22c8bb01c6296e81e64334ca4ebc81"
+hash = "fb41d5d1449684283c966693b0db42e9de056a4cd77f0eeaac999933b931878d"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
 hash = "ad8a20f00a5f0337f53aeaf391d8286a0d498814ab508c346f7c8e4b0eff3858"
+
+[[files]]
+file = "mods/yet_another_config_lib_v3-3.9.7+26.2-fabric.jar"
+hash = "69ab51b2475332d1d26ef4f3b3a2b7e5c47dfc904a76730462f83a9c38780e39"
 
 [[files]]
 file = "resourcepacks/Baby_Mobs_CEM.zip"

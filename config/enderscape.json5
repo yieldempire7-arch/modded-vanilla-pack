@@ -1,0 +1,8 @@
+{
+  "defaultDataPackNewEndCities": false,
+  "defaultDataPackNewStrongholds": false,
+  "defaultDataPackNewTerrain": false,
+  "supplementVanillaEndCityTreasureLoot": true,
+  "supplementVanillaStrongholdLibraryLoot": true,
+  "vanillaWorldWarning": false
+}
