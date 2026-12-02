@@ -1,6 +1,7 @@
 // Sparse Structures config — balanced spacious exploration across 159 modded + vanilla structure sets
 // Global 2.3x spreads out common/medium clutter (~5.3x fewer per km^2),
-// while already-ultra-rare landmark & Boss Altar sets (native spacing 80-200) stay at 1.0x (~2,000-4,000 blocks).
+// while spammy low-spacing modded structures (native spacing 2-30) get higher custom factors,
+// and already-ultra-rare landmark / Boss Altar sets (native spacing 80-200) stay at 1.0x (~2,000-4,000 blocks).
 {
   "spreadFactor": 2.3,
   "idBasedSalt": true,
@@ -15,20 +16,38 @@
     { "structure": "minecraft:end_cities",       "factor": 1.6 },
     { "structure": "minecraft:mansion",          "factor": 2.5 },
 
-    // Custom Story Mode superstructures (~2,000-3,000 blocks apart)
+    // Custom Story Mode superstructures (~1,100-1,200 blocks apart)
     { "structure": "custom_blocks:pama_facility",      "factor": 2.2 },
     { "structure": "custom_blocks:sunshine_institute", "factor": 2.2 },
 
-    // Custom Bespoke Dungeons Boss Sanctuaries (keep tuned native spacing — 1.0x!)
-    { "structure": "custom_blocks:gale_sanctum",          "factor": 1.0 },
-    { "structure": "custom_blocks:fiery_forge",           "factor": 1.0 },
-    { "structure": "custom_blocks:soggy_cauldron_hollow", "factor": 1.0 },
-    { "structure": "custom_blocks:jungle_sanctuary",      "factor": 1.0 },
-    { "structure": "custom_blocks:desert_necropolis",     "factor": 1.0 },
-    { "structure": "custom_blocks:mooshroom_sanctuary",   "factor": 1.0 },
+    // Custom Bespoke Dungeons Boss Sanctuaries (spread cleanly for Large Biomes — ~900-1,200 blocks apart!)
+    { "structure": "custom_blocks:gale_sanctum",          "factor": 2.4 },
+    { "structure": "custom_blocks:fiery_forge",           "factor": 2.2 },
+    { "structure": "custom_blocks:soggy_cauldron_hollow", "factor": 2.5 },
+    { "structure": "custom_blocks:jungle_sanctuary",      "factor": 2.6 },
+    { "structure": "custom_blocks:desert_necropolis",     "factor": 2.4 },
+    { "structure": "custom_blocks:mooshroom_sanctuary",   "factor": 2.8 },
 
-    // Archaion: Echoes of the Fallen — Ancient Keep (native spacing 48 / sep 24, keep 1.0x!)
-    { "structure": "archaion:ancient_keep",               "factor": 1.0 },
+    // Slopstrocity — Slopping Arena (native spacing 24 in jungles -> ~1,152 blocks apart!)
+    { "structure": "slopstrocity:slopping_arena",         "factor": 3.0 },
+
+    // Spammy low-spacing third-party modded structure sets caught in full 98-set audit:
+    // Simple Structures Mushroom Fields (native spacing 2 / 9 / 10 -> spread so Mushroom Islands aren't wall-to-wall!)
+    { "structure": "pv:mushroom_fields_small",            "factor": 6.0 },
+    { "structure": "pv:mushroom_fields_camp",             "factor": 4.0 },
+    { "structure": "pv:mushroom_fields_big",              "factor": 4.0 },
+    { "structure": "pv:mushroom_fields_medium",           "factor": 4.0 },
+    { "structure": "pv:mushroom_fields_root",             "factor": 4.0 },
+    // Earth & Water (native spacing 7 & 18 -> ~500-920 blocks apart!)
+    { "structure": "earth-and-water:ancient_ruins_set",   "factor": 4.5 },
+    { "structure": "earth-and-water:conduit_monuments",   "factor": 3.2 },
+    // Other tight modded sets (native spacing 15-16 -> ~770-820 blocks apart!)
+    { "structure": "friendsandfoes:citadel",              "factor": 3.2 },
+    { "structure": "betterarcheology:underwater_ruins",   "factor": 3.2 },
+    { "structure": "qrafty:mangrove_village",             "factor": 3.2 },
+
+    // Archaion: Echoes of the Fallen — Ancient Keep (native spacing 48 / sep 24 -> ~1,000 blocks!)
+    { "structure": "archaion:ancient_keep",               "factor": 1.3 },
 
     // Dungeons & Taverns already-ultra-rare landmark / Boss Altar sets (native spacing 80-200 chunks!)
     // Keeping these at 1.0x prevents them from getting pushed 15,000-60,000 blocks away.
