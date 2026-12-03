@@ -1,6 +1,6 @@
 # Choose your default gamemode and difficulty for new worlds.
 # Options: survival, creative, hardcore, spectator
-gamemode=hardcore
+gamemode=survival
 
 # Options: peaceful, easy, normal, hard
-difficulty=normal
+difficulty=hard
