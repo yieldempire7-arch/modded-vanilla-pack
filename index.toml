@@ -2598,7 +2598,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "87d41ce604ec9304579fc3d3b7309db59b86455345c34702ae45e57906db4d59"
+hash = "0bb185f04bede6d66cec758927ea227f9208c1a2e3c93c78efd7a09b7b441cfc"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2725,11 +2725,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "bb28e6e0b32907df46a60c6e421f94e29e886d26038a755ba59c045c2c3fb94e"
+hash = "77833eacdc5e8b31fa712d7ea07bef01e1e272c036f77dffc7edbc79bad72625"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "b98f9fc7bf396aab23e51df68c276ddd72588cdf6a824a7a9f3d27637b47395c"
+hash = "77de2a403c3d303ca6a03905e564724f36bf5c6e351541632565cc9b91f658fe"
 
 [[files]]
 file = "mods/dungeons2-weapons-artifacts-0.4.1-fabric-26.2.jar"
@@ -3675,7 +3675,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "06a62f362b2ab5da190647a7c4f0f1c9b393e46ecbf635646aa42254d654de7a"
+hash = "b40b815937bdb6b1951b52619c6d9bbe00b620d37883511326fd82d7e0fadf9e"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
@@ -3691,7 +3691,7 @@ hash = "0a47819dd3a5752a59e520a7ef56172f3ea1635fb361dcdd30dec182217a9610"
 
 [[files]]
 file = "resourcepacks/Bespoke_Spawn_Eggs_v1.0.zip"
-hash = "0c7207d00ba84a298baa6732cd9cdd3badd311f9c2011110d08f3516fdbf0ae7"
+hash = "75db3a0fd0b1d5e5d312099c469548c1de092826d4215dfa15dfce4acdd2bc34"
 
 [[files]]
 file = "resourcepacks/Better-Leaves-9.6.zip"
@@ -3727,11 +3727,11 @@ hash = "8df24af99d185e49612b16f8f7a5bfc637997728a8e9746d3349b1a44f901e05"
 
 [[files]]
 file = "resourcepacks/Icon Xaeros 1.22.zip"
-hash = "3adf3b32833668b8113017f1c46a87fa377a36585c0ffb6a60689e0d660740d7"
+hash = "97518b99e64c9ba02087baa5ab0d790b67f9c743d36e77b6465d1d8d163081ef"
 
 [[files]]
 file = "resourcepacks/Social_Villagers_Voices_v1.0.zip"
-hash = "7bf2fa0ab3b103fe40bdd0aa61b58c0a55bbf7f15fd13b65de6ba53c6cd6e54e"
+hash = "204a295897791704ab28fa3fb9b01087b94c84f445a9349bfb50d1c9135a4ee0"
 
 [[files]]
 file = "resourcepacks/Sulfur_Cinnabar_Mob_Variants.zip"
@@ -3752,8 +3752,16 @@ file = "shaderpacks/ComplementaryReimagined_r5.9.3.zip"
 hash = "56838f6aee9a174d234e522fcab5ba99939ca8a8fb704795b22f40a08fdc9665"
 
 [[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.9.3.zip.txt"
+hash = "02768c35bb953171dc72f8e510d37dfa03d9683714a2763543d2b8276fe82afa"
+
+[[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.9.3.zip"
 hash = "26fe5b1fe776786d192316dbe8bc6476a85797ae4705f53e2725e2fdf3c6a7a3"
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.9.3.zip.txt"
+hash = "02768c35bb953171dc72f8e510d37dfa03d9683714a2763543d2b8276fe82afa"
 
 [[files]]
 file = "shaderpacks/Mellow v3.4.1.zip"

@@ -1,0 +1,2 @@
+BORDER_FOG=false
+DISTANT_LIGHT_BOKEH=false
