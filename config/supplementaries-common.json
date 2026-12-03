@@ -47,7 +47,7 @@
     "urn": {
       "enabled": true,
       "critter_spawn_chance": 0.01,
-      "cave_urns": false
+      "cave_urns": true
     },
     "soap": {
       "enabled": true,
