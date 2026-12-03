@@ -1705,6 +1705,10 @@ file = "config/superenchants.json"
 hash = "22452862fba7d0dc8cb33d1b197f9d971dd4c1ca439287391e72d1013b2e3812"
 
 [[files]]
+file = "config/supplementaries-common.json"
+hash = "31e980df6d0b67ae2b79b017104d2e939667e61e5414b4db0ba83cbb87a70fe2"
+
+[[files]]
 file = "config/swampier_swamps/Client.json5"
 hash = "943b379d4778fdd21536ad2b8251698b7d52da057915251c5120aaf8e7f17e1e"
 
@@ -2594,7 +2598,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "d3edb820fd4c1b5c79e8ffeb6ed65446006e29d5b1541cfc689c5ac41aa8020d"
+hash = "5cc82668af2d5ad8a6013bffc5a8940be00d18142cfb572ef5d4bb14e2bcbb3a"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2721,11 +2725,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "6b6604635aac1ac310e4b9c08fd3d7632aa2ff0df65424ff9531cd3f14c9cdcb"
+hash = "1cef56ce086b313f05a5b7654d199de9fc5c09e1552922b0772c26b462483d75"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "9435ea0ce2eebb6089a71af5f612ce29d4920ca9e1702b8ae3ef5754eab1c173"
+hash = "484af4f35a213094e831f5da955c0e0e6c5cde88b6107f2844db50656eaed8f5"
 
 [[files]]
 file = "mods/dungeons2-weapons-artifacts-0.4.1-fabric-26.2.jar"
@@ -3671,7 +3675,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "fb41d5d1449684283c966693b0db42e9de056a4cd77f0eeaac999933b931878d"
+hash = "599aee5627b854e395dff0dba0ac2788e87b7e0d4f84be7aaddca552b867aa55"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
