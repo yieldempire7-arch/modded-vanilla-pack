@@ -14,7 +14,7 @@ hash = "f4460521e10b2809520e67424a18a30a2e8df92ac3b691826496a4dcaae70820"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "9c7d6565fa19685d2c897065c65359ab334fd367f2bcedda2aa907b7042df1f1"
+hash = "3545dc574e11281020e72270def4b60251f3134af74bc5f00336e49122cbfa8e"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -1482,7 +1482,7 @@ hash = "ed97c889f58f3bc04ab234e038ad5755622ad1774e7a7b735430cb4e5855a36f"
 
 [[files]]
 file = "config/modded_vanilla_rp_order.json"
-hash = "cb72bf9b85ece062e9d1edd5b01c62eabadbc3f5be3a54469ace4088c6c6bbc8"
+hash = "9104a51f91a9263f5e0855f5cf8f2ad6f583b2bafc79025e72d25f99ce846a40"
 
 [[files]]
 file = "config/modmenu.json"
@@ -2598,7 +2598,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "52afccff78abca61f1d556e24e78f580d1d7d638c01e9d7ccb51562817f7af2d"
+hash = "e39d0cff3ecdc0fe8a321f71c4c0fd0f637f989e2a87e7a11a246d85475056a4"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2725,11 +2725,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "b9cbfacbfd1e319812444bf33b55eb5641a26a75f888144035a3899952ab6dae"
+hash = "c4997bbad5b7609ce228f32886998c7d68ed6492adb49b3f1005a005b7760cf8"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "fba336282d586bb8f0d82c24a1b92b98340e5d1a178da47f74aaabed1b1f91fc"
+hash = "af18bdfa8a9e9095bfdba724bd20a606f6d8b139ad99eccb499784f136ba6b06"
 
 [[files]]
 file = "mods/dungeons2-weapons-artifacts-0.4.1-fabric-26.2.jar"
@@ -3670,7 +3670,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "2a87edee1cd35ab713e39151f0f8ed9bbcec1cc88b0a6a4070e6227ce7438eb1"
+hash = "0900ddf0efc6d3cf5dddded605e95e8e818742b96851a4ff8babac308c1b24e6"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
