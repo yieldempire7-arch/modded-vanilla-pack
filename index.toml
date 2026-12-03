@@ -2598,7 +2598,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "fa90bc9f5da2df513bc222a7665727d236e9cb3675ce274311d50474a862a188"
+hash = "62dbc261f0b0e0fe12b9ec01f81aa3ed52476cf5ef31e72144513214d038710c"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2725,11 +2725,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "c5a529bf35523c665a56d9e7a40449b2ba4ac1f656f726a897e93704a8214106"
+hash = "2448adc48892e252062477f6e5b6196c6296c2d19d6b10f8aeadf65a75f98fed"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "35b0d5248308219d376a3c8ab4202465dcd7a351a67b1442c70d5c9644c2bfcb"
+hash = "e71dfca38b18015c7b95cccbbf68905e43ac62f26d5c1cc0011a3fb56556f9f4"
 
 [[files]]
 file = "mods/dungeons2-weapons-artifacts-0.4.1-fabric-26.2.jar"
@@ -3670,7 +3670,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "73f0c9e612b53a5077e9315b8eb6f43e9bb48234b015259adaa9e1e46169d2f3"
+hash = "e23831b50061c969a50a8e1e366115478101603b5d1edcf448fe0b7dfa06d0ae"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
@@ -3686,7 +3686,7 @@ hash = "0a47819dd3a5752a59e520a7ef56172f3ea1635fb361dcdd30dec182217a9610"
 
 [[files]]
 file = "resourcepacks/Bespoke_Spawn_Eggs_v1.0.zip"
-hash = "b28fc0ed4a0c0ddbabe2533408da2aba914548f3da2f6184ecfaeb1c1f69251e"
+hash = "d59745f44862799292ce8e09b7e8e2eec506a2a5e32eec1234a2d2a12c88b3b7"
 
 [[files]]
 file = "resourcepacks/Better-Leaves-9.6.zip"
