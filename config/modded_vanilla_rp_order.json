@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "enforcedPacks": [
     "vanilla",
     "frozenlib:mod/downloaded/file/ww_serene_sonder.zip",
