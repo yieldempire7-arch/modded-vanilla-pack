@@ -1478,7 +1478,7 @@ hash = "ed97c889f58f3bc04ab234e038ad5755622ad1774e7a7b735430cb4e5855a36f"
 
 [[files]]
 file = "config/modded_vanilla_rp_order.json"
-hash = "5ed54b33c93087ef09cbf60ddddefe15e565ef06072ff3b6d6e3912d48a68455"
+hash = "e8ad5bb0fab2814e1a70ef15f964082e43a3e682269b882f56383b65046bc5d2"
 
 [[files]]
 file = "config/modmenu.json"
@@ -2598,7 +2598,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "5cc82668af2d5ad8a6013bffc5a8940be00d18142cfb572ef5d4bb14e2bcbb3a"
+hash = "56d1ee0ba7e2129c23f414c9e284e5162fdc07febb35d63d01b6e390bbd104b2"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2725,11 +2725,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "1cef56ce086b313f05a5b7654d199de9fc5c09e1552922b0772c26b462483d75"
+hash = "5be96cf024ec00dbcf7ba98d03839fc38c91dd60bddb782c4afe8ecfc62b63de"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "484af4f35a213094e831f5da955c0e0e6c5cde88b6107f2844db50656eaed8f5"
+hash = "51d1e1ee4cb47f65d099d66c76466f95ae1601828d6c28db3ae93ebba38d7314"
 
 [[files]]
 file = "mods/dungeons2-weapons-artifacts-0.4.1-fabric-26.2.jar"
@@ -3675,7 +3675,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "599aee5627b854e395dff0dba0ac2788e87b7e0d4f84be7aaddca552b867aa55"
+hash = "c3a6b3049078eef846c8d9f678ee0b11d675c99d11f99cb9f9a731bf7a37c0a6"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
@@ -3728,6 +3728,10 @@ hash = "8df24af99d185e49612b16f8f7a5bfc637997728a8e9746d3349b1a44f901e05"
 [[files]]
 file = "resourcepacks/Icon Xaeros 1.22.zip"
 hash = "86edeff8b399dea08e25c26171306821e8bbf61a777c68935e8409a0dd5b7ecb"
+
+[[files]]
+file = "resourcepacks/Social_Villagers_Voices_v1.0.zip"
+hash = "06199dbc483390e7c0d94644023a7a8a041bb6e8db75d01c233949892d9fc31d"
 
 [[files]]
 file = "resourcepacks/Sulfur_Cinnabar_Mob_Variants.zip"

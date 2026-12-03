@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "enforcedPacks": [
     "vanilla",
     "frozenlib:mod/downloaded/file/ww_serene_sonder.zip",
@@ -30,7 +30,8 @@
     "file/FA+Emissive-v1.7.zip",
     "file/FA+Details-v2.4.zip",
     "file/FA+All_Extensions-v1.10.1.zip",
-    "file/Icon Xaeros 1.22.zip"
+    "file/Icon Xaeros 1.22.zip",
+    "file/Social_Villagers_Voices_v1.0.zip"
   ],
   "acceptedIncompatible": [
     "file/Baby_Mobs_CEM.zip",
