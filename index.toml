@@ -1549,10 +1549,6 @@ file = "config/reliablenametags.toml"
 hash = "809c3450f9f9901f30eba3af04010f4c1c8abf47e28b0eee84643946e6b3dbeb"
 
 [[files]]
-file = "config/renderscale.json5"
-hash = "a2a0a1e049eadb21b20b5f3bc8cb71ae064f3daac30aaa26462a443719800967"
-
-[[files]]
 file = "config/rightclickharvest.json5"
 hash = "a49c77be40572baf25ab107b07cd761af63e12d574291cfd7df783e69359a35a"
 
@@ -2598,7 +2594,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "855bb114cc95644ed43f91fa4d2faa39c0d89617a1f168fa02b2e4a0bcc8b0b2"
+hash = "ac69e93246b9e9127fa0af3b39d1eb3c48e2797b8ab040b23bd627a6c29bf1db"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -3286,11 +3282,6 @@ file = "mods/reliablenametags-2.0.0+26.2-fabric.jar"
 hash = "7990f6b43eaa6d038672aef41033b5e25b84454d29282f0dddfd8e46293b1f0a"
 
 [[files]]
-file = "mods/renderscale-1.4.0-alpha.4-fabric+26.2.pw.toml"
-hash = "224ea3e52ab0a117d9ab70bcff5d1e00b90329a7bc8a74c306030c5b79e2a181"
-metafile = true
-
-[[files]]
 file = "mods/repeatable_trial_vaults-fabric-26.1.2-1.0.3.pw.toml"
 hash = "89a1255b7eb1b2c864b3627731f86410c4ab0b3e6ee537c2b51ea2cb1db43306"
 metafile = true
@@ -3675,7 +3666,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "b40b815937bdb6b1951b52619c6d9bbe00b620d37883511326fd82d7e0fadf9e"
+hash = "ed47bdb00a282de64bf62a29d43bbe070163d08d2a5e97bc824dcbf854c9846f"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
@@ -3691,7 +3682,7 @@ hash = "0a47819dd3a5752a59e520a7ef56172f3ea1635fb361dcdd30dec182217a9610"
 
 [[files]]
 file = "resourcepacks/Bespoke_Spawn_Eggs_v1.0.zip"
-hash = "75db3a0fd0b1d5e5d312099c469548c1de092826d4215dfa15dfce4acdd2bc34"
+hash = "b28fc0ed4a0c0ddbabe2533408da2aba914548f3da2f6184ecfaeb1c1f69251e"
 
 [[files]]
 file = "resourcepacks/Better-Leaves-9.6.zip"
@@ -3731,7 +3722,7 @@ hash = "97518b99e64c9ba02087baa5ab0d790b67f9c743d36e77b6465d1d8d163081ef"
 
 [[files]]
 file = "resourcepacks/Social_Villagers_Voices_v1.0.zip"
-hash = "204a295897791704ab28fa3fb9b01087b94c84f445a9349bfb50d1c9135a4ee0"
+hash = "6252a6f79002372f103d93f0214d13eae6610b987e736253a4aa31e21d7830e2"
 
 [[files]]
 file = "resourcepacks/Sulfur_Cinnabar_Mob_Variants.zip"
