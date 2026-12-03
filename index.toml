@@ -2721,11 +2721,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "77833eacdc5e8b31fa712d7ea07bef01e1e272c036f77dffc7edbc79bad72625"
+hash = "7c6797b64abce071089dcae9aefcb13dce646a2a8c6f4233fee5eadae1206599"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "77de2a403c3d303ca6a03905e564724f36bf5c6e351541632565cc9b91f658fe"
+hash = "7a851519ada85cc6da69043c22965cab88077894a57f35751f70395334d2ff89"
 
 [[files]]
 file = "mods/dungeons2-weapons-artifacts-0.4.1-fabric-26.2.jar"
