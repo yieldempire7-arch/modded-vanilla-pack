@@ -2505,6 +2505,10 @@ hash = "e8b751cefa57f73170550e824ea52291af1a188aea800cd8fe851cb0c4732586"
 metafile = true
 
 [[files]]
+file = "mods/collectors_caravan-fabric-26.2-11.0.0.jar"
+hash = "e51fe7bda4a3bb5ec22a8e5723cf9483d0cbee4a99f15d31defa22d7459b3a24"
+
+[[files]]
 file = "mods/colored_nether_portals-fabric-26.2-1.1.pw.toml"
 hash = "e227189e64efc67d23e91df4a995c28d57cbb84b666cd51ec6a2264478ede209"
 metafile = true
@@ -2598,7 +2602,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "aca1c07e087e1a144bdf49a06639bc87257374cb3db74a4d9a83687d64e48132"
+hash = "26f057845c9dd819281066f607d3c8a1fb26ba842ff316a57fc256e765a5ace6"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2725,11 +2729,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "a2afb9472c913fa041ef062b1cfdfcdcee1e1e9aeb64413512b5840b18c53da3"
+hash = "bf781112963d1ec8e2a29df1ccd00ae8663be78f6102483db71404e3eb8746a8"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "a1261671f0706f9a13a86712f6c24498cf8a9a31979aed6ecc7bdd0d18fb7308"
+hash = "ad00d96e61c2d0137d6ec482856e58df4dcb44e31bf6aca3106acc35eef301a0"
 
 [[files]]
 file = "mods/dungeons2-weapons-artifacts-0.4.1-fabric-26.2.jar"
@@ -2737,7 +2741,7 @@ hash = "af6358af4b3fd02bc875c4fbd3d5947e8da0ee41459f53c996546ea7739c7031"
 
 [[files]]
 file = "mods/dustydecorations-fabric-26.2-2.3.2.jar"
-hash = "379b96b9806adac60b7a9fd5547bfa58bf1939a9a58d2294f76be4bc40a48f9a"
+hash = "481d5547db98e761627c2fbbc0683ca2064c5fe62c5ed8426a2be369e50214a5"
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
@@ -3674,7 +3678,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "ac90ac560334005489be0ccf048a9f92597c806242b002e261ebb852a5bd15fd"
+hash = "5ad71ad75ea4de3b556a070c5bbe3c7f76d74db4cc92ace086aad9af71a9e69a"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
@@ -3690,7 +3694,7 @@ hash = "0a47819dd3a5752a59e520a7ef56172f3ea1635fb361dcdd30dec182217a9610"
 
 [[files]]
 file = "resourcepacks/Bespoke_Spawn_Eggs_v1.0.zip"
-hash = "3f264b7a54a77ae3d293d7c3b2fb6f879cab68243fbc8062454b5d3af7624594"
+hash = "5f91398af15422f1904dbc8b3efed6b31b7d85a65cad96f38a2522ce0671ec45"
 
 [[files]]
 file = "resourcepacks/Better-Leaves-9.6.zip"
