@@ -509,10 +509,6 @@ file = "config/fancymenu/ui_themes/spooky_season.json"
 hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
 
 [[files]]
-file = "config/fancymenu/user_variables.db"
-hash = "6795e138b47543ceb0ad909fdd0120d2328cc7471c43a1e7ea523ca94aa67006"
-
-[[files]]
 file = "config/fancymenu/video_element_controller_metas.json"
 hash = "aea15f538e6d6712706f200c4b755bc1a2891248b00795ba0721ce4e57bf66bb"
 
@@ -669,22 +665,6 @@ file = "config/jei/recipe-category-sort-order.ini"
 hash = "2e94379d2f174811a3625c5d5f30ecc2f09d4a052104eb766623e1f4afdd74a0"
 
 [[files]]
-file = "config/jei/world/local/New World (1)/lookupHistory.json"
-hash = "e6ee770d8623ed888e025ca3fe9855a733e85e3384732bf5957c9cb2764a4269"
-
-[[files]]
-file = "config/jei/world/local/New World/bookmarks.json"
-hash = "0803600eb23a7d00b5efc2226bb7c2901757a944d2d400faf6dbc6546ab67e67"
-
-[[files]]
-file = "config/jei/world/local/New World/lookupHistory.json"
-hash = "39b040837522e35c8c54c5a7f0fc372bb9a74e0dbface8939f84dada42f8796c"
-
-[[files]]
-file = "config/jei/world/server/Sprink's Gate (163_192_59_66)/lookupHistory.json"
-hash = "c692f7e1481d05b79ae840e35dfe70785310ed151eb3767603edfa6f74e205a0"
-
-[[files]]
 file = "config/justzoom/config.txt"
 hash = "d0dcbc7c9c28a398ad2b81c1f6779f34beffbf45560c8c02c063077ab32ded45"
 
@@ -839,10 +819,6 @@ hash = "8532319af4da6359c6d657a156a0f7f42d06d519bee971c741ab55cbff66c175"
 [[files]]
 file = "config/simple_smithing_overhaul/config-v2.toml"
 hash = "76baaa5ac8fad66fc4698199f344ec5a10bda02c27ad324be8aa0060414a6b11"
-
-[[files]]
-file = "config/sodium-fingerprint.json"
-hash = "1779a3d7fc760d93e07b8b745f73bf537860549ca06fe6ff4fa02a80cf8e8a01"
 
 [[files]]
 file = "config/sodium-mixins.properties"
@@ -1191,10 +1167,6 @@ hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 [[files]]
 file = "config/xaerohud.txt"
 hash = "cece60604b8de5e978141c981c1ed85227c8f30697a513869012b06dd15fcf02"
-
-[[files]]
-file = "config/xaeropatreon.txt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/yacl.json5"
@@ -2733,10 +2705,6 @@ file = "mods/supplementaries-26.2-4.0.2-fabric.jar"
 hash = "4f054d3d1b25b0fc3f78f813c41a7f5b832a494c8e15bdc6423bf3188c70190b"
 
 [[files]]
-file = "mods/supplementaries-26.2-4.0.2-fabric.jar.bak_cat2"
-hash = "05497b21a750e514c9a6bca7c6e6771a6dd865d4e9f893c6a2523b9889692946"
-
-[[files]]
 file = "mods/swampier_swamps-26.2-1.0.0.jar"
 hash = "7ca2114ada9c6a14bcdead190253180a285308d8edee5e0b0b930f707e22d17c"
 
@@ -2953,10 +2921,6 @@ hash = "ef1cf0ac9dae5536b8b2e5514a23964237a61851d91687ce83240fdda6bed484"
 [[files]]
 file = "resourcepacks/Better-Leaves-9.6.zip"
 hash = "cbeeccd774f910ed270dbe9651d789a8f785d055499f846e466d86f9cae91e90"
-
-[[files]]
-file = "resourcepacks/Biomes Pillager 1.21.4.zip.disabled"
-hash = "90e0375306ab1af3f45fa88f9ef97870c574fa161d3568a749d87bda6d2b5637"
 
 [[files]]
 file = "resourcepacks/FA+All_Extensions-v1.10.1.zip"
