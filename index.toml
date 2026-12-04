@@ -2248,6 +2248,10 @@ file = "mods/ResourcefulLib-5.0.4.jar"
 hash = "466028131622b7fc3dc1c5ae0315d85365aa312ae90bb836b48f1838e8580566"
 
 [[files]]
+file = "mods/SNR.FLY-STABLE-1.4.jar"
+hash = "c7112840bea0ee0ab1ec6b581752536581ad49bfeefcde6f1197e04e51f2072c"
+
+[[files]]
 file = "mods/Searchables-fabric-26.2-1.0.1.pw.toml"
 hash = "c3ab4b40b18cb5a5d49ff9ed89caa1bdc981cec45bc50574b53b57553d212818"
 metafile = true
@@ -2563,6 +2567,10 @@ hash = "e5176fc5dde2baf377e6e06424a1b81ecdb3b741b7cc8fb8ad7071d867feec01"
 [[files]]
 file = "mods/creaking_expansion-26.2-1.0.0.jar"
 hash = "ecba55897deb720969df02b2bd6a286fe82f7d5317cc420889bbeac9676a5a1e"
+
+[[files]]
+file = "mods/create-fly-26.2-6.0.9-2.jar"
+hash = "84c0d70c5d9c63d5d14a9539a5be9857045d8dd9b96315b1739c100fa1619144"
 
 [[files]]
 file = "mods/creeperoverhaul-fabric-26.2-4.0.6+26.2.jar"
@@ -3181,7 +3189,7 @@ metafile = true
 
 [[files]]
 file = "mods/mythsandlegends-fabric-26.2-1.1.0.jar"
-hash = "8d2b69abe36fb25ed3a786293a9466854f8f485b7c43d78e1bf63f25cf599f86"
+hash = "a97590fddaf667672a09c13c1b64177032a17677b2bfa7146db8252fc6e8aa8d"
 
 [[files]]
 file = "mods/natures-compass.pw.toml"
@@ -3691,10 +3699,6 @@ metafile = true
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
 hash = "75631f1acf8a6bfd52784de122a4199749f0644f0299fba03b4e21706b8f5f03"
-
-[[files]]
-file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
-hash = "ad8a20f00a5f0337f53aeaf391d8286a0d498814ab508c346f7c8e4b0eff3858"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.7+26.2-fabric.jar"
