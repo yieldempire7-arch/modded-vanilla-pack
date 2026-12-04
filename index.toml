@@ -2506,7 +2506,7 @@ metafile = true
 
 [[files]]
 file = "mods/collectors_caravan-fabric-26.2-11.0.0.jar"
-hash = "9e3b0c352d129da6b6b4b9c6320e9de07458a4e60d6dfbaab0094a1e702252f9"
+hash = "650f7d2e5ee6e67022cb850db4068c13304c4b893fbe6366f173364a0d7548e8"
 
 [[files]]
 file = "mods/colored_nether_portals-fabric-26.2-1.1.pw.toml"
@@ -3273,6 +3273,10 @@ hash = "485a8ab5bdbb1bb0c1cbdd7f2563abf1f4e575fe81ad6d0a4f8e650e85407ae8"
 metafile = true
 
 [[files]]
+file = "mods/raidsenhanced-fabric-26.2-1.0.2.jar"
+hash = "ad6e7422766937fe8af52e3e9451247204f06781a54ac017478f29ee83abf620"
+
+[[files]]
 file = "mods/rechiseled-1.2.5-fabric-mc26.2.jar"
 hash = "50785a8e1888d1272b185583bd219a80ae3565c3c8bdde144c7d61e8ee6273c1"
 
@@ -3694,7 +3698,7 @@ hash = "0a47819dd3a5752a59e520a7ef56172f3ea1635fb361dcdd30dec182217a9610"
 
 [[files]]
 file = "resourcepacks/Bespoke_Spawn_Eggs_v1.0.zip"
-hash = "5f91398af15422f1904dbc8b3efed6b31b7d85a65cad96f38a2522ce0671ec45"
+hash = "ef1cf0ac9dae5536b8b2e5514a23964237a61851d91687ce83240fdda6bed484"
 
 [[files]]
 file = "resourcepacks/Better-Leaves-9.6.zip"
