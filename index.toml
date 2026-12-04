@@ -1729,7 +1729,7 @@ metafile = true
 
 [[files]]
 file = "mods/collectors_caravan-fabric-26.2-11.0.0.jar"
-hash = "229a7b599857588d79b740fbfc16d92be713b1729f42e307440b497a2f2e7e40"
+hash = "d94892d22d618eb4f93e520cd0fafeff19c0a4a554b425f99ac7574e3a1daf56"
 
 [[files]]
 file = "mods/colored_nether_portals-fabric-26.2-1.1.pw.toml"
