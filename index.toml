@@ -2419,9 +2419,8 @@ hash = "8c5094a857e6bf74e3a87eee67aacda8a55a8047ee0eb9e28b0fe9eacd4376b3"
 metafile = true
 
 [[files]]
-file = "mods/betterinvisframes-1.1.0.pw.toml"
-hash = "5508910cbb63f8a4cc0f4da78e88518667f3c6da21d0812999ffd67aec31caff"
-metafile = true
+file = "mods/betterinvisframes-1.1.2.jar"
+hash = "1516d44a7b322721e6765a18667e7006089a9848e639a052d17cd302e67fdc43"
 
 [[files]]
 file = "mods/betterstats-5.5.6+fn-26.2.pw.toml"
