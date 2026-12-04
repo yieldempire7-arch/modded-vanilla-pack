@@ -2602,7 +2602,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "db3b942e73e4cdb09e0337c465acde5e8acf474f04ae64d43cb183c7ebc89044"
+hash = "92a40fe7094035d2127b2bffaebd7d19e71db5a15fc7092be03c91a982bbc180"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -3014,7 +3014,7 @@ metafile = true
 
 [[files]]
 file = "mods/legendary_monsters-fabric-26.2-2.2.4.jar"
-hash = "2a8c328c402cc270b3021ef9de40d1ad54aba3df638a768c7ae13e6fd9a999e1"
+hash = "fe08a6d510f82506a8beb7612f17dad811e5eb2ebe69d3d4389441c3c3beca9a"
 
 [[files]]
 file = "mods/lib-5555ff-v1.1.5.pw.toml"
@@ -3181,7 +3181,7 @@ metafile = true
 
 [[files]]
 file = "mods/mythsandlegends-fabric-26.2-1.1.0.jar"
-hash = "87c82809d6803080cb87351259e520b361516a217dc6c76a4098ceca69580f41"
+hash = "27b9d60ab72397ae9d5328ebf3fdf3cc975f699902221fa5b67587b04837d468"
 
 [[files]]
 file = "mods/natures-compass.pw.toml"
