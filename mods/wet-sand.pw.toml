@@ -11,3 +11,4 @@ hash = "d3df0be4b53a1ef188d3be1d569f1e7f567ada85c45aeed6b183ed4584ca53e8a1ba146c
 [update.modrinth]
 mod-id = "aCchvKq6"
 version = "nCJoknuP"
+# packwiz-refresh: dedup-restore-r42
