@@ -2737,7 +2737,7 @@ hash = "af6358af4b3fd02bc875c4fbd3d5947e8da0ee41459f53c996546ea7739c7031"
 
 [[files]]
 file = "mods/dustydecorations-fabric-26.2-2.3.2.jar"
-hash = "1b107ee3f541d3225263fdcc82b0d78dfcae961029052eb7cde59cc3cb18f938"
+hash = "379b96b9806adac60b7a9fd5547bfa58bf1939a9a58d2294f76be4bc40a48f9a"
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
