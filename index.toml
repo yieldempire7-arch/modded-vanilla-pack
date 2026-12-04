@@ -2506,7 +2506,7 @@ metafile = true
 
 [[files]]
 file = "mods/collectors_caravan-fabric-26.2-11.0.0.jar"
-hash = "650f7d2e5ee6e67022cb850db4068c13304c4b893fbe6366f173364a0d7548e8"
+hash = "4a1397cf0fc21c1e0fdb07fd01f66007fadc2b32d6aafd37e8c3fcda59032c20"
 
 [[files]]
 file = "mods/colored_nether_portals-fabric-26.2-1.1.pw.toml"
@@ -2602,7 +2602,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "26f057845c9dd819281066f607d3c8a1fb26ba842ff316a57fc256e765a5ace6"
+hash = "30e97b605a1dfeba452d66f4a24bca1257095221ced21a1cf59fe79c73e711cc"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2729,11 +2729,11 @@ metafile = true
 
 [[files]]
 file = "mods/dungeons-gear-fabric-26.2-1.0.0+26.2.jar"
-hash = "bf781112963d1ec8e2a29df1ccd00ae8663be78f6102483db71404e3eb8746a8"
+hash = "014a97c548ce141e3b980fe935a7d40e3ae10c49db45503a663d5e26027d235f"
 
 [[files]]
 file = "mods/dungeons-mobs-fabric-26.2-1.0.0+26.2.jar"
-hash = "ad00d96e61c2d0137d6ec482856e58df4dcb44e31bf6aca3106acc35eef301a0"
+hash = "106267ffdcaa0a41343bd025051213318242ecfacfbc908c029e7a16aa1b8ca7"
 
 [[files]]
 file = "mods/dungeons2-weapons-artifacts-0.4.1-fabric-26.2.jar"
@@ -3174,6 +3174,10 @@ metafile = true
 file = "mods/mru-1.0.33+26.2-fabric.pw.toml"
 hash = "69ec7dd38ff21163b21c39138f76dcc61d68d1ef687310e4afb6d23070079181"
 metafile = true
+
+[[files]]
+file = "mods/mythsandlegends-fabric-26.2-1.1.0.jar"
+hash = "3c61fafcdbf7e5479db3e33175de603a2cfa40d4f34b47501ee19bb1bf4e8892"
 
 [[files]]
 file = "mods/natures-compass.pw.toml"
@@ -3682,7 +3686,7 @@ metafile = true
 
 [[files]]
 file = "mods/yazz-dungeons-sequel-fabric-26.2-1.0.1+26.2.jar"
-hash = "5ad71ad75ea4de3b556a070c5bbe3c7f76d74db4cc92ace086aad9af71a9e69a"
+hash = "75631f1acf8a6bfd52784de122a4199749f0644f0299fba03b4e21706b8f5f03"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar"
