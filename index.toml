@@ -2506,7 +2506,7 @@ metafile = true
 
 [[files]]
 file = "mods/collectors_caravan-fabric-26.2-11.0.0.jar"
-hash = "4a1397cf0fc21c1e0fdb07fd01f66007fadc2b32d6aafd37e8c3fcda59032c20"
+hash = "229a7b599857588d79b740fbfc16d92be713b1729f42e307440b497a2f2e7e40"
 
 [[files]]
 file = "mods/colored_nether_portals-fabric-26.2-1.1.pw.toml"
@@ -2602,7 +2602,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "5a6acca2597461a51f97972f5baa621a52cfe92629c87e0dec9633a819a1caa2"
+hash = "db3b942e73e4cdb09e0337c465acde5e8acf474f04ae64d43cb183c7ebc89044"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2741,7 +2741,7 @@ hash = "af6358af4b3fd02bc875c4fbd3d5947e8da0ee41459f53c996546ea7739c7031"
 
 [[files]]
 file = "mods/dustydecorations-fabric-26.2-2.3.2.jar"
-hash = "481d5547db98e761627c2fbbc0683ca2064c5fe62c5ed8426a2be369e50214a5"
+hash = "92c990f831648173884471d948bb675478f5fa36b19a5b53358e40ae9c5bcfa1"
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
@@ -3014,7 +3014,7 @@ metafile = true
 
 [[files]]
 file = "mods/legendary_monsters-fabric-26.2-2.2.4.jar"
-hash = "c6bb1655976f41d7e056efbe87671580d13ddf951adca581f95b3220306111f3"
+hash = "2a8c328c402cc270b3021ef9de40d1ad54aba3df638a768c7ae13e6fd9a999e1"
 
 [[files]]
 file = "mods/lib-5555ff-v1.1.5.pw.toml"
@@ -3181,7 +3181,7 @@ metafile = true
 
 [[files]]
 file = "mods/mythsandlegends-fabric-26.2-1.1.0.jar"
-hash = "27ddba18ef5db0c97d7b5dbaf232145424836c95f0b6d426d94302bb9f7985e4"
+hash = "87c82809d6803080cb87351259e520b361516a217dc6c76a4098ceca69580f41"
 
 [[files]]
 file = "mods/natures-compass.pw.toml"
