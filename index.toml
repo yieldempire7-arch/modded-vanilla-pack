@@ -2981,11 +2981,6 @@ file = "mods/jacks-fullbright-fabric-26.2-v1.0.1.jar"
 hash = "d6937f295567dec796d037ccfae6389e4892137d96d14d8a953f88c15f47c487"
 
 [[files]]
-file = "mods/jamlib-fabric-2.3.1+26.2.x.pw.toml"
-hash = "5a1703b7ecf54d03dc35b5e1d5e1e4eb52d4bc194ee418b19e22b2e3a90cde2c"
-metafile = true
-
-[[files]]
 file = "mods/jamlib.pw.toml"
 hash = "5133ddba226df609dca4b5e2f6683d52bc6b96d63414c3c23cf81d9731095684"
 metafile = true
@@ -3666,10 +3661,6 @@ hash = "fee6ca98b87960284fe57d0359d4ed9756997c765725a450eea62bec5d9c5077"
 metafile = true
 
 [[files]]
-file = "mods/wet-sand-beta-0.0.2-26.2.jar"
-hash = "3036fc7ca250a0f45331c7d9518e64bfd46e6fc4059a0301f2b49eb1f2bce72a"
-
-[[files]]
 file = "mods/wet-sand.pw.toml"
 hash = "ca9a391dce62d0ac78d951f41c24a3d0cdcd1fad64adf859308fd36a0baabf61"
 metafile = true
@@ -3749,20 +3740,12 @@ file = "resourcepacks/Icon Xaeros 1.22.zip"
 hash = "97518b99e64c9ba02087baa5ab0d790b67f9c743d36e77b6465d1d8d163081ef"
 
 [[files]]
-file = "resourcepacks/Oaks Better Cactus [v1.0].zip"
-hash = "8c303c3198bc3da5a4250cd198eeb9e4b0d3a3270d3690f6de5a5e9b5fba05ed"
-
-[[files]]
 file = "resourcepacks/Social_Villagers_Voices_v1.0.zip"
 hash = "6a4bb9241299cba5ccffbf7eb601e95c8dbd523f2909be5579a2e40b06b37744"
 
 [[files]]
 file = "resourcepacks/Sulfur_Cinnabar_Mob_Variants.zip"
 hash = "61b946a224d049cbc3e07208c92ab862f516f11e00a8fb55b0d974d74b316ada"
-
-[[files]]
-file = "resourcepacks/Truly Connected.zip"
-hash = "164a1c95deae14899626b592cba3b2ecd561bfe578fe5616bcc2c5d92e6f3bc2"
 
 [[files]]
 file = "resourcepacks/oaks-better-cactus.pw.toml"
