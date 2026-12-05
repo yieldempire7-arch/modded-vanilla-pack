@@ -1829,7 +1829,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "e676db415a5a82d319734af103013d9577fe6d421221c53cf4e22aef4f1ae3b8"
+hash = "e10bc6db5f977ced11753a5b6a1460404693058fc6385adf14cf7fad7e848e8d"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2952,7 +2952,7 @@ hash = "97518b99e64c9ba02087baa5ab0d790b67f9c743d36e77b6465d1d8d163081ef"
 
 [[files]]
 file = "resourcepacks/Social_Villagers_Voices_v1.0.zip"
-hash = "6a4bb9241299cba5ccffbf7eb601e95c8dbd523f2909be5579a2e40b06b37744"
+hash = "fbd99888708730549030bf737993616adde94017af0ffca59d333a86075aab0d"
 
 [[files]]
 file = "resourcepacks/Sulfur_Cinnabar_Mob_Variants.zip"
