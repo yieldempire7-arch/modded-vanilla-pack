@@ -14,7 +14,7 @@ hash = "f4460521e10b2809520e67424a18a30a2e8df92ac3b691826496a4dcaae70820"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "3545dc574e11281020e72270def4b60251f3134af74bc5f00336e49122cbfa8e"
+hash = "b9ca1affa9a4e26a48f952af175e2585fc956d3a564e552abdcbb1bd97949734"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -1440,6 +1440,10 @@ hash = "8883ef88f49f0d1422b2227630380944904c89d9f7b645732fbd269b217f443f"
 metafile = true
 
 [[files]]
+file = "mods/Perception-FABRIC-0.1.6.1+26.2-compat.jar"
+hash = "6e8f6a7d78782cdaababf18025022581588862f8fb7641c650de4ac0c57aa439"
+
+[[files]]
 file = "mods/PermanentBabyVillagers-1.0.0-Fabric-MC26.2.pw.toml"
 hash = "329b374701c4411fc10c5bd1929102198d1bc9e70fe6c0ca5ed807b5ad2442f1"
 metafile = true
@@ -1829,7 +1833,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "e10bc6db5f977ced11753a5b6a1460404693058fc6385adf14cf7fad7e848e8d"
+hash = "7a8c13686329a3eed04de3d591ea2f836b77805a9cadac998c12a68e66a43f33"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2572,6 +2576,10 @@ hash = "43b4583ea1b8bc1dd8056086e4194c4f5e110a3359417c0ae9795b4f00c8529f"
 metafile = true
 
 [[files]]
+file = "mods/shatterlib-fabric-0.7.0-beta.1+26.2.jar"
+hash = "57149fccb81a1bc59230f57cadefad924ffbee17a528d0e0c38466eb73c70c8b"
+
+[[files]]
 file = "mods/shogi-fabric-26.2-26.2.0.8.jar"
 hash = "e618027cad37927ba9841474cbe9c9dc54f626f1e15d208c3872bb93205d63b3"
 
@@ -2924,11 +2932,11 @@ hash = "cbeeccd774f910ed270dbe9651d789a8f785d055499f846e466d86f9cae91e90"
 
 [[files]]
 file = "resourcepacks/FA+All_Extensions-v1.10.1.zip"
-hash = "0c125a108e9e7cf98efd33f41368d9e65d56120ff2c2540f37c07b3a21150b79"
+hash = "6a08c962955c2ba08422034f87a851a7000215d33b29396bc03c2e694f65763f"
 
 [[files]]
 file = "resourcepacks/FA+Details-v2.4.zip"
-hash = "b2130beea5d343f779866a4bba5741e9b9aff8ed0b649193a7240b5fc3ef3111"
+hash = "486ac7f0c0ca50b448c1add1991e5b0693d9ea4ad67d8be677f5a17763e9b7ce"
 
 [[files]]
 file = "resourcepacks/FA+Emissive-v1.7.zip"
