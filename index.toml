@@ -14,7 +14,7 @@ hash = "f4460521e10b2809520e67424a18a30a2e8df92ac3b691826496a4dcaae70820"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "b9ca1affa9a4e26a48f952af175e2585fc956d3a564e552abdcbb1bd97949734"
+hash = "1a553a607c1969292e852f0fe69200253252bfc6645d2339fb18f5d884b8023a"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -1833,7 +1833,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "7c826890aea2b953acb44e9cb132a8873b105fd654f278a7ec1a0f181e89ba26"
+hash = "69b165853c2ac76b9862ad54a109e12cf954bae1a2de3d4a22b9bfd174c62b01"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2957,10 +2957,6 @@ hash = "8df24af99d185e49612b16f8f7a5bfc637997728a8e9746d3349b1a44f901e05"
 [[files]]
 file = "resourcepacks/Icon Xaeros 1.22.zip"
 hash = "97518b99e64c9ba02087baa5ab0d790b67f9c743d36e77b6465d1d8d163081ef"
-
-[[files]]
-file = "resourcepacks/Social_Villagers_Voices_v1.0.zip"
-hash = "b2aa7f8f617bd4bbb78514b30487dacb3e3cf7ca7b8cbd1a0022cd35e5415fac"
 
 [[files]]
 file = "resourcepacks/Sulfur_Cinnabar_Mob_Variants.zip"
