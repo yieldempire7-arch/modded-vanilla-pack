@@ -14,7 +14,7 @@ hash = "f4460521e10b2809520e67424a18a30a2e8df92ac3b691826496a4dcaae70820"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "1a553a607c1969292e852f0fe69200253252bfc6645d2339fb18f5d884b8023a"
+hash = "37a21a21bc746a7ad4fde8067e4b57b393c748ad939565084f32646325df1bc6"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -1833,7 +1833,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "cf748ccd721f95569dee8c88c897e15ba08e7707df60c81aaacced0562306c0a"
+hash = "25bf9d3a78ef19dd7b633f8ca1bf03642bbb24c78f279b6fe48bfd6b1813dbf6"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2397,7 +2397,7 @@ metafile = true
 
 [[files]]
 file = "mods/more_critters-fabric-26.2-1.4.5.jar"
-hash = "a80a5552fc36b90f1f9d8feadeab3f41f8d7fa28923feceff904e6e4c48e9cab"
+hash = "78451766bff5f8787f413a208f3ba6aaa01a2677130abd8c62dc3c3e26a8d692"
 
 [[files]]
 file = "mods/moredelight-26.06.23-26.2-fabric.pw.toml"
