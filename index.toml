@@ -2397,7 +2397,7 @@ metafile = true
 
 [[files]]
 file = "mods/more_critters-fabric-26.2-1.4.5.jar"
-hash = "417801554ea4dc8850ef96cfc97dd0cfbbcaa2449707103036651d0e48bc4e2a"
+hash = "ed30f0d90acb0002cee576199270d23b70293de703279ea80647b2ef231e5717"
 
 [[files]]
 file = "mods/moredelight-26.06.23-26.2-fabric.pw.toml"
