@@ -2467,7 +2467,7 @@ metafile = true
 
 [[files]]
 file = "mods/petdoor-1.0.0-mc26.2-fabric.jar"
-hash = "6ec55e110e67e86f92f054d48aec2e28479636fa74cd8f4a895f245aa66536ab"
+hash = "0b7f751680c20dbdcaff4887be03b38cb04bf9ccffe36f909a200465098e4adf"
 
 [[files]]
 file = "mods/placeholder-api-3.1.0-beta.1+26.2.pw.toml"
