@@ -762,7 +762,7 @@ hash = "c67c48df20afbb88f50d132200bc617412faaab83269481145301c013148c003"
 
 [[files]]
 file = "config/punchy/punchy_config.json"
-hash = "a092ba6be8fca82c4a4907976d531ed693de0d71c1c1bef43d67f5a10250d2f5"
+hash = "3dd235a2f64d9fc13124018541f8016135335677e52905be5525ae73aab7a221"
 
 [[files]]
 file = "config/punchy/triggerable-keybindings.json"
@@ -1833,7 +1833,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "690ccedb9387179a005276a4e0b4b8eeba173ad069b5de1230c4b1e274c04f90"
+hash = "3109c9f6603d8c9c67141d631fedd58165d812d8d49a0d260ea9f9293c98d410"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
