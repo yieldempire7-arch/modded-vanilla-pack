@@ -1833,7 +1833,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "3cb097a13e01c4c0c85b756b9b4e3eebb368fcee10877a85303042f1c9b2ff41"
+hash = "572a61e23c59f930fd338d0d0f33092b08fe3af4c435b399c64e08b2c7e3df91"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2397,7 +2397,7 @@ metafile = true
 
 [[files]]
 file = "mods/more_critters-fabric-26.2-1.4.5.jar"
-hash = "d540d9b0cbafbc356ec50191cc7acf846df96c1a955075e2e1422fd416fb509a"
+hash = "d60fb7986d9b62b274d8925a627be2aad47c612139c75c75706a989a43969367"
 
 [[files]]
 file = "mods/moredelight-26.06.23-26.2-fabric.pw.toml"
