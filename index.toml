@@ -2442,6 +2442,11 @@ hash = "bb411d430a2a0c2edc0051380f81178158b49a6660c666ac5a7df82c9a1d3d48"
 metafile = true
 
 [[files]]
+file = "mods/offgrid.pw.toml"
+hash = "925082d50eb4f4ff203658e67e245ecbcaa2ef5dd161966e3508d1e0ebcc6b13"
+metafile = true
+
+[[files]]
 file = "mods/overworldpiglins-26.2.0-1.6.pw.toml"
 hash = "d21d2c59629077c918f24fae1c5ebdc321bd44c09c6ebc4a50cd316282a4ba7f"
 metafile = true
@@ -2459,6 +2464,10 @@ metafile = true
 file = "mods/peacefulaura-fabric-26.2-1.0.3.pw.toml"
 hash = "fe1698ae519e0c55741262d0f6f0d56f1b9fcc94a126018443d56b7186b76d06"
 metafile = true
+
+[[files]]
+file = "mods/petdoor-1.0.0-mc26.2-fabric.jar"
+hash = "6ec55e110e67e86f92f054d48aec2e28479636fa74cd8f4a895f245aa66536ab"
 
 [[files]]
 file = "mods/placeholder-api-3.1.0-beta.1+26.2.pw.toml"
@@ -2605,11 +2614,6 @@ metafile = true
 [[files]]
 file = "mods/skinned_lanterns-2.0.2+26.2.jar"
 hash = "d87fd6027a3c74a1f059e6b1dd92945354d9d3553c82368c3bd10b30a95649a6"
-
-[[files]]
-file = "mods/slabbed-0.5.2-alpha.10+26.2.pw.toml"
-hash = "502fe73bd72b53e674985c2ec908253b544aaaf463aa07921e633f041e778a80"
-metafile = true
 
 [[files]]
 file = "mods/slopstrocity-fabric-1.0.0+26.2-fabric.jar"
