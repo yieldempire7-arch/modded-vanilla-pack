@@ -2442,9 +2442,8 @@ hash = "bb411d430a2a0c2edc0051380f81178158b49a6660c666ac5a7df82c9a1d3d48"
 metafile = true
 
 [[files]]
-file = "mods/offgrid.pw.toml"
-hash = "925082d50eb4f4ff203658e67e245ecbcaa2ef5dd161966e3508d1e0ebcc6b13"
-metafile = true
+file = "mods/offgrid-fabric-1.0.7+26.2.jar"
+hash = "c7443a04a849382b3f78e4bc6e927246b7d6efe69a9917034ed736825787e20f"
 
 [[files]]
 file = "mods/overworldpiglins-26.2.0-1.6.pw.toml"
