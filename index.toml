@@ -762,7 +762,7 @@ hash = "c67c48df20afbb88f50d132200bc617412faaab83269481145301c013148c003"
 
 [[files]]
 file = "config/punchy/punchy_config.json"
-hash = "3dd235a2f64d9fc13124018541f8016135335677e52905be5525ae73aab7a221"
+hash = "c791c52f2e568e5989fd576e8e2b913cf60969d8fa10fa06468bb4fa968974a3"
 
 [[files]]
 file = "config/punchy/triggerable-keybindings.json"
