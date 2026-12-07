@@ -762,7 +762,7 @@ hash = "c67c48df20afbb88f50d132200bc617412faaab83269481145301c013148c003"
 
 [[files]]
 file = "config/punchy/punchy_config.json"
-hash = "66e11ed6478f9863c6853a19a4eb83bd7da46cfdc51430b0e588f3e04bf0bc3f"
+hash = "a092ba6be8fca82c4a4907976d531ed693de0d71c1c1bef43d67f5a10250d2f5"
 
 [[files]]
 file = "config/punchy/triggerable-keybindings.json"
@@ -1833,7 +1833,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "572a61e23c59f930fd338d0d0f33092b08fe3af4c435b399c64e08b2c7e3df91"
+hash = "690ccedb9387179a005276a4e0b4b8eeba173ad069b5de1230c4b1e274c04f90"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2397,7 +2397,7 @@ metafile = true
 
 [[files]]
 file = "mods/more_critters-fabric-26.2-1.4.5.jar"
-hash = "ed30f0d90acb0002cee576199270d23b70293de703279ea80647b2ef231e5717"
+hash = "44f895157d0102abd922d9ef43a750be45d52e822931f8feed35a79c599d8f1b"
 
 [[files]]
 file = "mods/moredelight-26.06.23-26.2-fabric.pw.toml"

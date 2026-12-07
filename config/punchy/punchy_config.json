@@ -35,7 +35,10 @@
   "enableBlurGlowAtDark": true,
   "firstPersonModelHideEnabled": true,
   "firstPersonModelHidePitch": 60.0,
-  "itemBlacklist": [],
+  "itemBlacklist": [
+    "minecraft:cake",
+    "amendments:directional_cake"
+  ],
   "blacklistApplyDualHanded": {},
   "animationPackSelections": {},
   "animationPackTypeSelections": {},
