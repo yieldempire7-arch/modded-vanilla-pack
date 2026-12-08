@@ -905,6 +905,10 @@ file = "config/stormiespiders/stormiespiders.json"
 hash = "c8c24b97720a02ec698726cac1147910dce5b685ce1b36c5050d442cdca4a4e7"
 
 [[files]]
+file = "config/streamsreflowing.properties"
+hash = "e3529e513c8798f312d9c349378f5d97d097a60a067f270175675d36606211c3"
+
+[[files]]
 file = "config/subtle_effects/blocks.toml"
 hash = "b6572f9ac6ab62067c26bfb695dfaa263609ac8955f855126eb79b9698b9d20f"
 
@@ -1833,7 +1837,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "10da97170f575f14a74dfc91fa052a1a9e2c3a6ac57fe4507dc853579e3d0af1"
+hash = "86fbc9a133e837b6d7446646d19864f09e0ec423e5f391f145abb75203fc5f01"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
