@@ -1833,7 +1833,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "9d8e20ea36242d13074086decfddc67b87f24e4958f774198358d1b57b86e607"
+hash = "e6bb336f0123ea64b459808e5a9e7f94bcfe02a7eab7784be434436236079c0a"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2524,7 +2524,7 @@ hash = "12e1b84cbddf89b8e1600e85e5dc98304080b1bbd15d6cf378068bf9f44b0d58"
 
 [[files]]
 file = "mods/rechiseled-1.2.5-fabric-mc26.2.jar"
-hash = "50785a8e1888d1272b185583bd219a80ae3565c3c8bdde144c7d61e8ee6273c1"
+hash = "ae82cad22fc5eaa8b5615e80ae936506c343db2d8447d868e1c16653d18ab62c"
 
 [[files]]
 file = "mods/refurbished_furniture-fabric-26.2-1.0.25.jar"
