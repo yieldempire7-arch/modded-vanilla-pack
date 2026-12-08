@@ -906,7 +906,7 @@ hash = "c8c24b97720a02ec698726cac1147910dce5b685ce1b36c5050d442cdca4a4e7"
 
 [[files]]
 file = "config/streamsreflowing.properties"
-hash = "e3529e513c8798f312d9c349378f5d97d097a60a067f270175675d36606211c3"
+hash = "3d75ba1f67449e8ceb61765fbfca84be7c3c7705f2e3f358cf25026cfb9fad6c"
 
 [[files]]
 file = "config/subtle_effects/blocks.toml"
@@ -1837,7 +1837,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "801e4b60249eda58bc03e5783bf1329668cabff1936d8eddd324f39e23366e42"
+hash = "575e6387a6877768538b4997a887ed4f9e15cf71dbe60536b0655550879d3976"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
