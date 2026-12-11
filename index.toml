@@ -2200,7 +2200,7 @@ metafile = true
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
-hash = "7b629f3a9ee61a3a05e24fc856fee5b9006fc45f5e658e84f81a4195e826e7f0"
+hash = "6eba79755130a75d8ad4d093166206357cde98df321e498ecbc4825042cdd91c"
 metafile = true
 
 [[files]]
