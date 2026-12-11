@@ -1837,7 +1837,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "34d0291ee7989a75fa5cfb2d406ffaeb996d5089806407974fe9f2b585e70b96"
+hash = "b2fcf1707116bb952e48c80d495390df746b1cd7cd27a38d3fad3fa8e5afd9ac"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2221,6 +2221,10 @@ metafile = true
 file = "mods/justzoom_fabric_2.1.5_MC_26.2.pw.toml"
 hash = "1491d5fe5fb45aafba5c86756a8faefaec5b4a07bf1b6ae7f792495c70e86e7d"
 metafile = true
+
+[[files]]
+file = "mods/kiss-mod-1.0.1-26.2.jar"
+hash = "ca81cae9056e214fcc223f20e1f3e3f31fe971b2134043c213061b89ea0513b6"
 
 [[files]]
 file = "mods/konfig.pw.toml"
