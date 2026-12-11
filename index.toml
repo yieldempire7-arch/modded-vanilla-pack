@@ -13,10 +13,6 @@ file = "config/ClickMobs/config.yml"
 hash = "f4460521e10b2809520e67424a18a30a2e8df92ac3b691826496a4dcaae70820"
 
 [[files]]
-file = "config/DistantHorizons.toml"
-hash = "b15c662f7126f7a9e7b6e8bb7518e35524319c371f3d5286b08449eaccf63181"
-
-[[files]]
 file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
