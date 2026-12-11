@@ -1,13 +1,13 @@
-name = "Field Guide"
-filename = "fieldguide-1.25.0+26.2-fabric.jar"
+﻿name = "Field Guide"
+filename = "fieldguide-1.27.2+26.2-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/72RRCWM6/versions/8Mz83VNC/fieldguide-1.25.0%2B26.2-fabric.jar"
+url = "https://cdn.modrinth.com/data/72RRCWM6/versions/32qPz2su/fieldguide-1.27.2%2B26.2-fabric.jar"
 hash-format = "sha512"
-hash = "efd9fef43e4341ae9be17c61f87f879181a725fa173c995c875336f9135b2a918ce16c5ddda0e144ad6878a46549262785a774a1b379f4be000ea32d0d3528d8"
+hash = "ec1cc186e1a5788e82a2d96372a1a09af74c2642f73bcebb41e119f0d2c897b86c55a03e75de80c811bde52362e7cdd96f68deba8c6751b5f89cff970ea0d50f"
 
 [update]
 [update.modrinth]
 mod-id = "72RRCWM6"
-version = "8Mz83VNC"
+version = "32qPz2su"

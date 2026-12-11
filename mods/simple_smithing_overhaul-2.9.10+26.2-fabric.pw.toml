@@ -1,13 +1,13 @@
-name = "2.9.10 for Fabric 26.2"
-filename = "simple_smithing_overhaul-fabric-2.10.3+26.2.jar"
+﻿name = "2.9.10 for Fabric 26.2"
+filename = "simple_smithing_overhaul-fabric-2.11.0+26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/U5TJjZc3/versions/cKBipITl/simple_smithing_overhaul-fabric-2.10.3%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/U5TJjZc3/versions/jCepZcxI/simple_smithing_overhaul-fabric-2.11.0%2B26.2.jar"
 hash-format = "sha512"
-hash = "636ff84a80366ad89a23473dc638d86efedb633ac3e6f8e412785183d9357e1aea8613e3fa9c74889458c7e89065fca35131fabaf24d1e491e34898990ea74cc"
+hash = "010387d36f969bf370b4634401edb4ad4b441d20f699f4f5c59141ce8fc2b212ab6e4b9b8688f3ec90cf937773e634bcb9e6bef5198dac1da8a4d6394ab308b6"
 
 [update]
 [update.modrinth]
 mod-id = "U5TJjZc3"
-version = "cKBipITl"
+version = "jCepZcxI"

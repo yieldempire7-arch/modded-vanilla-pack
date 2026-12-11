@@ -1,13 +1,13 @@
-name = "Essential 1.4.1.1"
-filename = "Essential_1-5-2_fabric_26-2.jar"
+﻿name = "Essential 1.4.1.1"
+filename = "Essential_1-5-3_fabric_26-2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/k2ZPuTBm/versions/8NXblvQG/Essential_1-5-2_fabric_26-2.jar"
+url = "https://cdn.modrinth.com/data/k2ZPuTBm/versions/UGwZn2mi/Essential_1-5-3_fabric_26-2.jar"
 hash-format = "sha512"
-hash = "30a25d0dffef004291bdd17aa25a8956587fb9513d3f0d6507bbb3d760185898f48ed78d31e3ac75eb81bb3034e8a74ecd00a1dcc609a735ea8848e2698a5174"
+hash = "b2c286a3188f282e1af6c8d8dff5fc8fe46c89ca8d06cf45d9fbdf942c08576b372c9aeab9da465c6c849c1a96eacd9e458189a5a5dca37b5150ecac3531173c"
 
 [update]
 [update.modrinth]
 mod-id = "k2ZPuTBm"
-version = "8NXblvQG"
+version = "UGwZn2mi"

@@ -1,13 +1,13 @@
-name = "Liteminer"
-filename = "liteminer-fabric-4.5.2+26.2.jar"
+﻿name = "Liteminer"
+filename = "liteminer-fabric-4.8.0+26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/VTnHoofC/versions/VUG9kERo/liteminer-fabric-4.5.2%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/VTnHoofC/versions/GOKYYXu7/liteminer-fabric-4.8.0%2B26.2.jar"
 hash-format = "sha512"
-hash = "d7697bb4f1f3f1feabddb16a916aceb6086d45d2acdfaf1c055780bcd6f818927164a9da6d4924e3925987c3365d9abf014d849e76f34abf20c8148431219e1b"
+hash = "769781b2a95fdf55a0c5b09e81ca5adefceb8fdb0e97361f972caadc2cc4da8869bd109aa7a426b0691a95a075736f136d4752f78f54bb28bd79997b326cc3ed"
 
 [update]
 [update.modrinth]
 mod-id = "VTnHoofC"
-version = "VUG9kERo"
+version = "GOKYYXu7"

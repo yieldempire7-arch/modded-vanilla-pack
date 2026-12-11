@@ -1,13 +1,13 @@
-name = "Iris Shader Folder 1.4.1-fabric"
-filename = "iris_shader_folder-1.4.3-fabric.jar"
+﻿name = "Iris Shader Folder 1.4.1-fabric"
+filename = "iris_shader_folder-1.4.5-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/yv6sGJzN/versions/OIwEzCdD/iris_shader_folder-1.4.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/yv6sGJzN/versions/s3yMnDJf/iris_shader_folder-1.4.5-fabric.jar"
 hash-format = "sha512"
-hash = "42d12f132f6de43978f61adde174cf5557fd684cdd381087a58cefc3c5cc9bbed4c46d10a88cae63ce37cc55f072cd40802ce55b1f0d4e66ec646460acbe99c4"
+hash = "293893c84c85c5d7700107eb9c1619890b53e6331dcfcf2741a12d21954ab8c9c6c7a203abd22055e9266d10647cb0a26248b4eaeda3fbad5ac798d7dff2134b"
 
 [update]
 [update.modrinth]
 mod-id = "yv6sGJzN"
-version = "OIwEzCdD"
+version = "s3yMnDJf"

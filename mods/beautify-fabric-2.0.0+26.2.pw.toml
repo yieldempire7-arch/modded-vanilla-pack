@@ -1,13 +1,13 @@
-name = "[Fabric 26.2] v2.0.0"
-filename = "beautify-3.7.0-fabric+26.2.jar"
+﻿name = "[Fabric 26.2] v2.0.0"
+filename = "beautify-3.7.5-fabric+26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/DhSSvaxs/versions/QRE1LG7d/beautify-3.7.0-fabric%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/DhSSvaxs/versions/bsaXUzKF/beautify-3.7.5-fabric%2B26.2.jar"
 hash-format = "sha512"
-hash = "0ecdb78ab9d91968f9e4dab3f12ab043430d35779478e3437b159930f685a3ac5052872e730827b02c09953e48aa130f89c48a2f64952fe9c9e38944a1d4279e"
+hash = "455246f2e7fc285efcc4d3e946c5132f83d741afb67ffda73c3f9298ae1d932d6643aa2475d89569d99575da13261ee5e637fb7b3262f09f75bdc7b5a5e381a5"
 
 [update]
 [update.modrinth]
 mod-id = "DhSSvaxs"
-version = "QRE1LG7d"
+version = "bsaXUzKF"

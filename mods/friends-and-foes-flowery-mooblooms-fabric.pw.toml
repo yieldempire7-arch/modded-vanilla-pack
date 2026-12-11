@@ -1,13 +1,13 @@
-name = "Friends&Foes - Flowery Mooblooms (Fabric/Quilt)"
-filename = "flowerymooblooms-fabric-3.0.3+mc26.2.jar"
+﻿name = "Friends&Foes - Flowery Mooblooms (Fabric/Quilt)"
+filename = "flowerymooblooms-fabric-3.0.4+mc26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ECOSu6pa/versions/W6rSTIw9/flowerymooblooms-fabric-3.0.3%2Bmc26.2.jar"
+url = "https://cdn.modrinth.com/data/ECOSu6pa/versions/8JJlny2O/flowerymooblooms-fabric-3.0.4%2Bmc26.2.jar"
 hash-format = "sha512"
-hash = "d4fe9628e889dcc171c8b8eba07285ccad138da251a1cc98eef3d03908fdda4d65e3ca10629648f3388698df23e677992faa54b0cff9f4f16368f48f45f41be8"
+hash = "0d44c3e1c763cc10850e58511e5af0df0ff890540de3d2a0d5cb54e760ca7fa94c25f8f5f7afe4fbda5c6762f2e98b250df7a46cbb119f504d63e9cd86d0ac34"
 
 [update]
 [update.modrinth]
 mod-id = "ECOSu6pa"
-version = "W6rSTIw9"
+version = "8JJlny2O"

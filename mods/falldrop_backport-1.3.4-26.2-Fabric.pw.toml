@@ -1,13 +1,13 @@
-name = "Falldrop Backport 1.3.4-26.2-Fabric"
-filename = "falldrop_backport-1.4.1.1-26.2-Fabric.jar"
+﻿name = "Falldrop Backport 1.3.4-26.2-Fabric"
+filename = "falldrop_backport-fabric-26.2-1.5.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/uigvLKK4/versions/1KW6YNHj/falldrop_backport-1.4.1.1-26.2-Fabric.jar"
+url = "https://cdn.modrinth.com/data/uigvLKK4/versions/AgzAvX1y/falldrop_backport-fabric-26.2-1.5.1.jar"
 hash-format = "sha512"
-hash = "efb77f2f79cebcee39ad474fcfe353c2a58625cfdf544364db92a146a995f59b7ce88ba6de44e89e885328d58a8c800bb3ae13425b62f70f4db8503df5ff8847"
+hash = "57927955d8ef79608ad61494a3980c0520fec709f66d4bef2e31fe3c326d36490a7419eddd22847fe0ed397e080991c16c0eef991eb05ded59defa0520b30eef"
 
 [update]
 [update.modrinth]
 mod-id = "uigvLKK4"
-version = "1KW6YNHj"
+version = "AgzAvX1y"
