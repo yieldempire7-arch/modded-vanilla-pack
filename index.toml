@@ -1868,7 +1868,7 @@ metafile = true
 
 [[files]]
 file = "mods/deimos-26.2-fabric-2.7.pw.toml"
-hash = "4000db3a80fc0cd165cbcad8b9cc0e472ee837da8dae87972910023d758a7fdf"
+hash = "c6bdd068567909b4215e05d7b0fc746d3cb5e0fdc6b05890e0ab6a7a73789e11"
 metafile = true
 
 [[files]]
@@ -2078,7 +2078,7 @@ metafile = true
 
 [[files]]
 file = "mods/falldrop_backport-1.3.4-26.2-Fabric.pw.toml"
-hash = "144d5941e6875966558d5ce86c63f841ab104151c68e75b608eb3594ce3c6ba4"
+hash = "b349ee4c556409427fbd72e7e1f3e9bb6d55731b085e0ee88459e927cc757b4e"
 metafile = true
 
 [[files]]
@@ -2110,12 +2110,12 @@ hash = "71a3790ae072073c93367722e94c3d91b8463ac35f576cb0d1ec9bf909faae4c"
 
 [[files]]
 file = "mods/friends-and-foes-beekeeper-hut-fabric.pw.toml"
-hash = "7b0a0a2f809e0a514035e74ee8a378eea1d26b1c96347a1e8c19d9e645453e6a"
+hash = "529e0ff761d050b9a9229637660881eaddddcf4b860525be3347a035baf9805d"
 metafile = true
 
 [[files]]
 file = "mods/friends-and-foes-flowery-mooblooms-fabric.pw.toml"
-hash = "ed002802e12f7a13c775b3abfb18ff5ac94cffd2fd7f5b3ee1181c1279609080"
+hash = "26b11055b85b13d3f1bbfba66f4ebfd4a51e4b1e8e83695bf31a45eea6b2d0d9"
 metafile = true
 
 [[files]]
@@ -2615,7 +2615,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple_smithing_overhaul-2.9.10+26.2-fabric.pw.toml"
-hash = "01c6b39ae3e7adda0041e0dd1e8e1275d0a9527398501be6fcff6dfc2294ca9d"
+hash = "007cad5ea75b14523b3ff4f688746797a391554320fa49d7c9024d57c3d03674"
 metafile = true
 
 [[files]]
