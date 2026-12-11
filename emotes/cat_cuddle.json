@@ -1,0 +1,77 @@
+{
+  "name": "Cat Cuddle",
+  "author": "Modded Vanilla",
+  "description": "Gently cradling and swaying with a cozy cat!",
+  "uuid": "dded7e1e-c7da-5e28-9f5c-0224d12fab4b",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 6,
+    "beginTick": 0,
+    "endTick": 32,
+    "stopTick": 38,
+    "degrees": true,
+    "previewTick": 10,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "InOutSine",
+        "torso": {
+          "roll": -6,
+          "pitch": 8
+        },
+        "head": {
+          "pitch": 22,
+          "roll": -8
+        },
+        "rightArm": {
+          "pitch": -72,
+          "yaw": -40
+        },
+        "leftArm": {
+          "pitch": -68,
+          "yaw": 40
+        }
+      },
+      {
+        "tick": 19,
+        "easing": "InOutSine",
+        "torso": {
+          "roll": 6,
+          "pitch": 8
+        },
+        "head": {
+          "pitch": 22,
+          "roll": 8
+        },
+        "rightArm": {
+          "pitch": -68,
+          "yaw": -40
+        },
+        "leftArm": {
+          "pitch": -72,
+          "yaw": 40
+        }
+      },
+      {
+        "tick": 32,
+        "easing": "InOutSine",
+        "torso": {
+          "roll": -6,
+          "pitch": 8
+        },
+        "head": {
+          "pitch": 22,
+          "roll": -8
+        },
+        "rightArm": {
+          "pitch": -72,
+          "yaw": -40
+        },
+        "leftArm": {
+          "pitch": -68,
+          "yaw": 40
+        }
+      }
+    ]
+  }
+}

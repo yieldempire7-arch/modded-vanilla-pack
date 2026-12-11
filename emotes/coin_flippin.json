@@ -1,0 +1,80 @@
+{
+  "name": "Coin Flippin",
+  "author": "Modded Vanilla",
+  "description": "Cool casual repeated coin flipping!",
+  "uuid": "329b6801-040c-5980-a051-65cc0e866bb0",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 22,
+    "stopTick": 28,
+    "degrees": true,
+    "previewTick": 7,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "InOutSine",
+        "torso": {
+          "roll": 6
+        },
+        "head": {
+          "roll": -6
+        },
+        "rightArm": {
+          "pitch": -62,
+          "roll": 12
+        },
+        "leftArm": {
+          "pitch": 12,
+          "roll": -14
+        }
+      },
+      {
+        "tick": 6,
+        "easing": "OutExpo",
+        "torso": {
+          "roll": 6
+        },
+        "head": {
+          "roll": -6,
+          "pitch": -14
+        },
+        "rightArm": {
+          "pitch": -95,
+          "roll": 15
+        }
+      },
+      {
+        "tick": 14,
+        "easing": "InOutSine",
+        "torso": {
+          "roll": 6
+        },
+        "head": {
+          "roll": -6,
+          "pitch": -8
+        },
+        "rightArm": {
+          "pitch": -60,
+          "roll": 12
+        }
+      },
+      {
+        "tick": 22,
+        "easing": "InOutSine",
+        "torso": {
+          "roll": 6
+        },
+        "head": {
+          "roll": -6,
+          "pitch": 0
+        },
+        "rightArm": {
+          "pitch": -62,
+          "roll": 12
+        }
+      }
+    ]
+  }
+}

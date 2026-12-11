@@ -1,0 +1,101 @@
+{
+  "name": "Want a Cat?",
+  "author": "Modded Vanilla",
+  "description": "Pspsps... coaxing a cute kitty over!",
+  "uuid": "e3987905-b0d4-5123-99ce-6a8edf6701be",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 6,
+    "beginTick": 0,
+    "endTick": 28,
+    "stopTick": 34,
+    "degrees": true,
+    "previewTick": 9,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "InOutSine",
+        "body": {
+          "y": -3.5
+        },
+        "torso": {
+          "pitch": 28
+        },
+        "head": {
+          "pitch": -12,
+          "roll": 10
+        },
+        "rightArm": {
+          "pitch": -65,
+          "yaw": -12
+        },
+        "leftArm": {
+          "pitch": -65,
+          "yaw": 12
+        },
+        "rightLeg": {
+          "pitch": -30
+        },
+        "leftLeg": {
+          "pitch": -25
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "InOutSine",
+        "body": {
+          "y": -3.5
+        },
+        "torso": {
+          "pitch": 30
+        },
+        "head": {
+          "pitch": -10,
+          "roll": -10
+        },
+        "rightArm": {
+          "pitch": -72,
+          "yaw": -18
+        },
+        "leftArm": {
+          "pitch": -72,
+          "yaw": 18
+        },
+        "rightLeg": {
+          "pitch": -30
+        },
+        "leftLeg": {
+          "pitch": -25
+        }
+      },
+      {
+        "tick": 28,
+        "easing": "InOutSine",
+        "body": {
+          "y": -3.5
+        },
+        "torso": {
+          "pitch": 28
+        },
+        "head": {
+          "pitch": -12,
+          "roll": 10
+        },
+        "rightArm": {
+          "pitch": -65,
+          "yaw": -12
+        },
+        "leftArm": {
+          "pitch": -65,
+          "yaw": 12
+        },
+        "rightLeg": {
+          "pitch": -30
+        },
+        "leftLeg": {
+          "pitch": -25
+        }
+      }
+    ]
+  }
+}

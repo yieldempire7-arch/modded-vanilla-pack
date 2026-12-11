@@ -1,0 +1,94 @@
+{
+  "name": "Kicking My Feet",
+  "author": "Modded Vanilla",
+  "description": "Lying on your belly kicking your feet happily!",
+  "uuid": "62ecce1e-d1a3-5ac7-bb5d-0d967a0a6f1e",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 6,
+    "beginTick": 0,
+    "endTick": 22,
+    "stopTick": 28,
+    "degrees": true,
+    "previewTick": 7,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "InOutSine",
+        "body": {
+          "pitch": 82,
+          "y": -11
+        },
+        "head": {
+          "pitch": -62
+        },
+        "rightArm": {
+          "pitch": -125,
+          "yaw": -22
+        },
+        "leftArm": {
+          "pitch": -125,
+          "yaw": 22
+        },
+        "rightLeg": {
+          "pitch": 55
+        },
+        "leftLeg": {
+          "pitch": 15
+        }
+      },
+      {
+        "tick": 14,
+        "easing": "InOutSine",
+        "body": {
+          "pitch": 82,
+          "y": -11
+        },
+        "head": {
+          "pitch": -58,
+          "roll": 6
+        },
+        "rightArm": {
+          "pitch": -125,
+          "yaw": -22
+        },
+        "leftArm": {
+          "pitch": -125,
+          "yaw": 22
+        },
+        "rightLeg": {
+          "pitch": 15
+        },
+        "leftLeg": {
+          "pitch": 60
+        }
+      },
+      {
+        "tick": 22,
+        "easing": "InOutSine",
+        "body": {
+          "pitch": 82,
+          "y": -11
+        },
+        "head": {
+          "pitch": -62,
+          "roll": -6
+        },
+        "rightArm": {
+          "pitch": -125,
+          "yaw": -22
+        },
+        "leftArm": {
+          "pitch": -125,
+          "yaw": 22
+        },
+        "rightLeg": {
+          "pitch": 60
+        },
+        "leftLeg": {
+          "pitch": 15
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Acting Devious",
+  "author": "Modded Vanilla",
+  "description": "Rubbing hands together with a devious scheme!",
+  "uuid": "3f0d2c0c-959d-55a6-8396-312ddcd69964",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 6,
+    "beginTick": 0,
+    "endTick": 24,
+    "stopTick": 30,
+    "degrees": true,
+    "previewTick": 8,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 20
+        },
+        "head": {
+          "pitch": 14,
+          "yaw": -12
+        },
+        "rightArm": {
+          "pitch": -72,
+          "yaw": -38
+        },
+        "leftArm": {
+          "pitch": -64,
+          "yaw": 38
+        }
+      },
+      {
+        "tick": 12,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 22
+        },
+        "head": {
+          "pitch": 16,
+          "yaw": 12
+        },
+        "rightArm": {
+          "pitch": -64,
+          "yaw": -38
+        },
+        "leftArm": {
+          "pitch": -72,
+          "yaw": 38
+        }
+      },
+      {
+        "tick": 18,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 20
+        },
+        "head": {
+          "pitch": 14,
+          "yaw": -12
+        },
+        "rightArm": {
+          "pitch": -72,
+          "yaw": -38
+        },
+        "leftArm": {
+          "pitch": -64,
+          "yaw": 38
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 22
+        },
+        "head": {
+          "pitch": 16,
+          "yaw": 12
+        },
+        "rightArm": {
+          "pitch": -64,
+          "yaw": -38
+        },
+        "leftArm": {
+          "pitch": -72,
+          "yaw": 38
+        }
+      }
+    ]
+  }
+}

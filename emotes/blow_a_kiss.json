@@ -1,0 +1,81 @@
+{
+  "name": "Blow a Kiss",
+  "author": "Modded Vanilla",
+  "description": "Mwah! Blow a sweet kiss.",
+  "uuid": "b144e108-f686-5a21-9afb-7022c1bd5836",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 30,
+    "stopTick": 36,
+    "degrees": true,
+    "previewTick": 10,
+    "moves": [
+      {
+        "tick": 8,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": 6,
+          "roll": 8
+        },
+        "torso": {
+          "yaw": -6
+        },
+        "rightArm": {
+          "pitch": -115,
+          "yaw": -35,
+          "roll": 10
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "OutExpo",
+        "head": {
+          "pitch": -6,
+          "roll": -10
+        },
+        "torso": {
+          "yaw": 8
+        },
+        "rightArm": {
+          "pitch": -90,
+          "yaw": 12,
+          "roll": 28
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": -4,
+          "roll": -8
+        },
+        "torso": {
+          "yaw": 6
+        },
+        "rightArm": {
+          "pitch": -85,
+          "yaw": 15,
+          "roll": 25
+        }
+      },
+      {
+        "tick": 30,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": 0,
+          "roll": 0
+        },
+        "torso": {
+          "yaw": 0
+        },
+        "rightArm": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      }
+    ]
+  }
+}

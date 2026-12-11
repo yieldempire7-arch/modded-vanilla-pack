@@ -1,0 +1,73 @@
+{
+  "name": "Nose Boop",
+  "author": "Modded Vanilla",
+  "description": "Boop! Gentle playful nose boop.",
+  "uuid": "c51b4193-ab9d-5218-bdbd-7137c0643a19",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 24,
+    "stopTick": 30,
+    "degrees": true,
+    "previewTick": 8,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 12
+        },
+        "head": {
+          "roll": 10
+        },
+        "rightArm": {
+          "pitch": -88,
+          "yaw": -10
+        }
+      },
+      {
+        "tick": 11,
+        "easing": "OutBack",
+        "torso": {
+          "pitch": 18
+        },
+        "head": {
+          "roll": 12
+        },
+        "rightArm": {
+          "pitch": -95,
+          "yaw": -6
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 10
+        },
+        "head": {
+          "roll": 8
+        },
+        "rightArm": {
+          "pitch": -82,
+          "yaw": -10
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 0
+        },
+        "head": {
+          "roll": 0
+        },
+        "rightArm": {
+          "pitch": 0,
+          "yaw": 0
+        }
+      }
+    ]
+  }
+}

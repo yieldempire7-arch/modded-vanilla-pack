@@ -1,0 +1,69 @@
+{
+  "name": "Sit",
+  "author": "Modded Vanilla",
+  "description": "Relax and take a seat!",
+  "uuid": "da9c2143-9c15-58db-88f8-b857da21560d",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 8,
+    "beginTick": 0,
+    "endTick": 24,
+    "stopTick": 30,
+    "degrees": true,
+    "previewTick": 8,
+    "moves": [
+      {
+        "tick": 8,
+        "easing": "InOutSine",
+        "body": {
+          "y": -6.0
+        },
+        "torso": {
+          "pitch": 4
+        },
+        "rightArm": {
+          "pitch": -28,
+          "roll": 10
+        },
+        "leftArm": {
+          "pitch": -28,
+          "roll": -10
+        },
+        "rightLeg": {
+          "pitch": -84,
+          "yaw": 10
+        },
+        "leftLeg": {
+          "pitch": -84,
+          "yaw": -10
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "Linear",
+        "body": {
+          "y": -6.0
+        },
+        "torso": {
+          "pitch": 4
+        },
+        "rightArm": {
+          "pitch": -28,
+          "roll": 10
+        },
+        "leftArm": {
+          "pitch": -28,
+          "roll": -10
+        },
+        "rightLeg": {
+          "pitch": -84,
+          "yaw": 10
+        },
+        "leftLeg": {
+          "pitch": -84,
+          "yaw": -10
+        }
+      }
+    ]
+  }
+}

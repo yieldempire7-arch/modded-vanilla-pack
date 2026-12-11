@@ -1,0 +1,98 @@
+{
+  "name": "Anime Run",
+  "author": "Modded Vanilla",
+  "description": "Classic anime sprint with arms swept straight back!",
+  "uuid": "30ad904a-3e7e-548c-8ff6-1096a9cb06e6",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 14,
+    "stopTick": 20,
+    "degrees": true,
+    "previewTick": 4,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "InOutSine",
+        "body": {
+          "y": -1.0
+        },
+        "torso": {
+          "pitch": 42
+        },
+        "head": {
+          "pitch": -32
+        },
+        "rightArm": {
+          "pitch": 68,
+          "roll": 14
+        },
+        "leftArm": {
+          "pitch": 68,
+          "roll": -14
+        },
+        "rightLeg": {
+          "pitch": -55
+        },
+        "leftLeg": {
+          "pitch": 55
+        }
+      },
+      {
+        "tick": 7,
+        "easing": "InOutSine",
+        "body": {
+          "y": -0.5
+        },
+        "torso": {
+          "pitch": 42
+        },
+        "head": {
+          "pitch": -32
+        },
+        "rightArm": {
+          "pitch": 72,
+          "roll": 14
+        },
+        "leftArm": {
+          "pitch": 72,
+          "roll": -14
+        },
+        "rightLeg": {
+          "pitch": 55
+        },
+        "leftLeg": {
+          "pitch": -55
+        }
+      },
+      {
+        "tick": 14,
+        "easing": "InOutSine",
+        "body": {
+          "y": -1.0
+        },
+        "torso": {
+          "pitch": 42
+        },
+        "head": {
+          "pitch": -32
+        },
+        "rightArm": {
+          "pitch": 68,
+          "roll": 14
+        },
+        "leftArm": {
+          "pitch": 68,
+          "roll": -14
+        },
+        "rightLeg": {
+          "pitch": -55
+        },
+        "leftLeg": {
+          "pitch": 55
+        }
+      }
+    ]
+  }
+}

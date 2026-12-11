@@ -1,0 +1,77 @@
+{
+  "name": "Pet",
+  "author": "Modded Vanilla",
+  "description": "Gentle affectionate head pats!",
+  "uuid": "9712b422-ad91-5a2f-8fd3-c66abcb7e87f",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 6,
+    "beginTick": 0,
+    "endTick": 24,
+    "stopTick": 30,
+    "degrees": true,
+    "previewTick": 8,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 14
+        },
+        "head": {
+          "pitch": 10,
+          "roll": 8
+        },
+        "rightArm": {
+          "pitch": -78,
+          "yaw": -12
+        }
+      },
+      {
+        "tick": 12,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 16
+        },
+        "head": {
+          "pitch": 12,
+          "roll": 8
+        },
+        "rightArm": {
+          "pitch": -64,
+          "yaw": -12
+        }
+      },
+      {
+        "tick": 18,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 14
+        },
+        "head": {
+          "pitch": 10,
+          "roll": 8
+        },
+        "rightArm": {
+          "pitch": -78,
+          "yaw": -12
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 16
+        },
+        "head": {
+          "pitch": 12,
+          "roll": 8
+        },
+        "rightArm": {
+          "pitch": -64,
+          "yaw": -12
+        }
+      }
+    ]
+  }
+}

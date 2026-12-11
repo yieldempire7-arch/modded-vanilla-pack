@@ -1,0 +1,79 @@
+{
+  "name": "Heads or Tails",
+  "author": "Modded Vanilla",
+  "description": "Flip a coin high and slap it onto your hand!",
+  "uuid": "b469d671-486c-55d2-95f9-672467835244",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 36,
+    "stopTick": 42,
+    "degrees": true,
+    "previewTick": 12,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "InQuad",
+        "rightArm": {
+          "pitch": -60,
+          "yaw": -10
+        },
+        "head": {
+          "pitch": 10
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OutExpo",
+        "rightArm": {
+          "pitch": -130,
+          "yaw": -5
+        },
+        "head": {
+          "pitch": -35
+        }
+      },
+      {
+        "tick": 20,
+        "easing": "InOutSine",
+        "rightArm": {
+          "pitch": -105
+        },
+        "head": {
+          "pitch": -40
+        }
+      },
+      {
+        "tick": 26,
+        "easing": "OutExpo",
+        "rightArm": {
+          "pitch": -75,
+          "yaw": -35
+        },
+        "leftArm": {
+          "pitch": -75,
+          "yaw": 35
+        },
+        "head": {
+          "pitch": 20
+        }
+      },
+      {
+        "tick": 36,
+        "easing": "InOutSine",
+        "rightArm": {
+          "pitch": -90,
+          "yaw": -10
+        },
+        "leftArm": {
+          "pitch": -75,
+          "yaw": 30
+        },
+        "head": {
+          "pitch": 24
+        }
+      }
+    ]
+  }
+}

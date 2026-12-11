@@ -1,0 +1,71 @@
+{
+  "name": "Bow Down",
+  "author": "Modded Vanilla",
+  "description": "A respectful formal bow.",
+  "uuid": "1a7eb7b6-6141-5867-a8a7-f1284e65e84a",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 34,
+    "stopTick": 40,
+    "degrees": true,
+    "previewTick": 11,
+    "moves": [
+      {
+        "tick": 10,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 48
+        },
+        "head": {
+          "pitch": 25
+        },
+        "rightArm": {
+          "pitch": -55,
+          "yaw": -45
+        },
+        "leftArm": {
+          "pitch": 35,
+          "roll": -20
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 48
+        },
+        "head": {
+          "pitch": 25
+        },
+        "rightArm": {
+          "pitch": -55,
+          "yaw": -45
+        },
+        "leftArm": {
+          "pitch": 35,
+          "roll": -20
+        }
+      },
+      {
+        "tick": 34,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 0
+        },
+        "head": {
+          "pitch": 0
+        },
+        "rightArm": {
+          "pitch": 0,
+          "yaw": 0
+        },
+        "leftArm": {
+          "pitch": 0,
+          "roll": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "name": "Catch Some Zs",
+  "author": "Modded Vanilla",
+  "description": "Lie back and catch some peaceful Zs.",
+  "uuid": "a5027815-3e97-5220-8c77-b0a50d71d6b2",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 10,
+    "beginTick": 0,
+    "endTick": 40,
+    "stopTick": 46,
+    "degrees": true,
+    "previewTick": 13,
+    "moves": [
+      {
+        "tick": 10,
+        "easing": "InOutSine",
+        "body": {
+          "pitch": -88,
+          "y": -11.0
+        },
+        "head": {
+          "pitch": 12,
+          "roll": 15
+        },
+        "rightArm": {
+          "pitch": -20,
+          "roll": 28
+        },
+        "leftArm": {
+          "pitch": -115,
+          "yaw": 25
+        },
+        "rightLeg": {
+          "roll": 6
+        },
+        "leftLeg": {
+          "roll": -6
+        }
+      },
+      {
+        "tick": 25,
+        "easing": "InOutSine",
+        "body": {
+          "pitch": -88,
+          "y": -10.6
+        },
+        "head": {
+          "pitch": 10,
+          "roll": 18
+        },
+        "rightArm": {
+          "pitch": -22,
+          "roll": 30
+        },
+        "leftArm": {
+          "pitch": -115,
+          "yaw": 25
+        },
+        "rightLeg": {
+          "roll": 6
+        },
+        "leftLeg": {
+          "roll": -6
+        }
+      },
+      {
+        "tick": 40,
+        "easing": "InOutSine",
+        "body": {
+          "pitch": -88,
+          "y": -11.0
+        },
+        "head": {
+          "pitch": 12,
+          "roll": 15
+        },
+        "rightArm": {
+          "pitch": -20,
+          "roll": 28
+        },
+        "leftArm": {
+          "pitch": -115,
+          "yaw": 25
+        },
+        "rightLeg": {
+          "roll": 6
+        },
+        "leftLeg": {
+          "roll": -6
+        }
+      }
+    ]
+  }
+}

@@ -1173,6 +1173,242 @@ file = "config/yacl.json5"
 hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
+file = "emotes/acting_devious.json"
+hash = "766d2160f6acdf99b16bd31176ae5d2a9942b52be858d43c351e731444620a33"
+
+[[files]]
+file = "emotes/anime_blush.json"
+hash = "848f31199ffec4f40e93b8ee89f0d469fe6a16152be35cd4f3af5ca9ab3dc5c4"
+
+[[files]]
+file = "emotes/anime_furious.json"
+hash = "a2e75f20641ff4e5b00ca47b59abbae00d00a168b7daeadaa3b056acd21cd362"
+
+[[files]]
+file = "emotes/anime_run.json"
+hash = "f781e6df7ee6aeed65e924533e58afc3be56797003196761c548f5ab6b5f6132"
+
+[[files]]
+file = "emotes/around_the_world.json"
+hash = "1584e01bf85b6b0cf6840f70b2f5cb2fd22658386b7473439aa45d8f5eee8d58"
+
+[[files]]
+file = "emotes/blade_challenge.json"
+hash = "91f28e1305e3dc1f72490006affe3b774448bfd0849ce4697c9203193c286b9e"
+
+[[files]]
+file = "emotes/blade_drag.json"
+hash = "945dd1b47e85dafddef6fcc01e85ffafa24df72b4fae976b614abbd9370ea173"
+
+[[files]]
+file = "emotes/blow_a_kiss.json"
+hash = "fc0b5bbb78f25b4b76e6db5153c060e48d95062a6d049432c688b64dd9db22d0"
+
+[[files]]
+file = "emotes/boba_sip.json"
+hash = "b888d8812b154357043f9fee9c19103d6609a30327dac1adcacc7ccacd6324ed"
+
+[[files]]
+file = "emotes/book_worm.json"
+hash = "4c0c1c7ab73d117decc447d35ff6c7b147d9a8e430369f65849c521e0b5d265b"
+
+[[files]]
+file = "emotes/bow_down.json"
+hash = "c32be4bcf71825a7596fc574d873f605bb155ab8638eec09a157987ff0749458"
+
+[[files]]
+file = "emotes/broomstick_flight.json"
+hash = "4be58b86afda331e074e3a9c0f544eb62d8f86573bc44bc9e64fad035ec12cf9"
+
+[[files]]
+file = "emotes/cartwheel.json"
+hash = "65e1e712dcbb6afb38865c9736824b96fc6ae92e9ada76b766ed0e58e197d912"
+
+[[files]]
+file = "emotes/cat_cuddle.json"
+hash = "9898d2550735ba88d69a14f69e262353d2c52256a31fe3caece24754f279160c"
+
+[[files]]
+file = "emotes/catch_some_zs.json"
+hash = "f9594f54275983c8339d06162c5055bb44a3b6c343c256844be57b61632af6df"
+
+[[files]]
+file = "emotes/chocolate_lover.json"
+hash = "10b8a4cbee209fe4f2220f1e818340e9a38d879733f307b23135b142e1276da9"
+
+[[files]]
+file = "emotes/coin_flippin.json"
+hash = "df7f84a43f4b1cc4f6ce9a9a605f37ed7f317f1996b4fd0cdfc00abfbea9c98a"
+
+[[files]]
+file = "emotes/corrupted_walk.json"
+hash = "5dc1816779201c57bb48e8c972c31daa9afbf854ce8b89eeed9a6678decc8962"
+
+[[files]]
+file = "emotes/cozy_gaming.json"
+hash = "fffdefe4391e3d19d5bcb8d6c7c52a0dfaa4cdc2bd8d7f31f8429d0cd10bb684"
+
+[[files]]
+file = "emotes/criss_cross.json"
+hash = "6537b19a54b339ef570bd4a3896f35cd549fff0bb5c5ff7f3e3988a856cd9492"
+
+[[files]]
+file = "emotes/dab.json"
+hash = "54818d32361081eac19012d346f8a06601eeba3c639370cdd7b759696cdc2ac5"
+
+[[files]]
+file = "emotes/death_drop.json"
+hash = "ae393a299c608cc5f74803dcb2250cebd74cf807f97c996fb270999e9bc957d7"
+
+[[files]]
+file = "emotes/doomscrollin.json"
+hash = "0c15f16c8514d6963231c1bd9f8a1fa7554e8eb0720cd541403a09530a57cb8e"
+
+[[files]]
+file = "emotes/ear_scratch.json"
+hash = "fd8166e8dc39db31d6e48e7e182596345aa50f16be10c5678f79cbbfdfd8d97b"
+
+[[files]]
+file = "emotes/emote_67.json"
+hash = "8dfbb0c1605c165f5949f088b34c1f24f68d5adea51a20dbf8bf80062a32df73"
+
+[[files]]
+file = "emotes/evil_laugh.json"
+hash = "3722f36d878f93916a6a9d9671c7c310b683abd38a8b583e2873b29e0202d550"
+
+[[files]]
+file = "emotes/exclaimed_point.json"
+hash = "a7adce4b0efb473c8bcd8940058feb5851ad6fdcdb815a2e60c2f2a374dc5c85"
+
+[[files]]
+file = "emotes/flop.json"
+hash = "7a8c6a48ec40c9f4391b1a179d2cbfa1d5f7628dbe881305f8157c13f738a536"
+
+[[files]]
+file = "emotes/flustered.json"
+hash = "ccd31a95d8c24361e2d12bcff13963f0bc843969a3cdd62898c2616df6ef4df2"
+
+[[files]]
+file = "emotes/happy_clap.json"
+hash = "38862e4270a0fbe4d3e616e35147659e5eafc481161827045591c922d4268c1e"
+
+[[files]]
+file = "emotes/hardstyle_dance.json"
+hash = "7ee59de7e12e2b5babe0a921b50c03aa7b45b9d8ecb7fa43d0a31f4257a43d05"
+
+[[files]]
+file = "emotes/heads_or_tails.json"
+hash = "339977109c57feac9f75c729ea384e6d8bfb3e67148c387a2d678e3f239ccfde"
+
+[[files]]
+file = "emotes/horror_chase.json"
+hash = "c2179f0559dace5c1b331bf067a92d37648655903f32589f7393f7e240c84f97"
+
+[[files]]
+file = "emotes/howlin.json"
+hash = "a2460855a4066ed4cae894efd20e602511eec3858844ea0e785fafabe1e64496"
+
+[[files]]
+file = "emotes/huh.json"
+hash = "0a5ad4ec1f18a1dfe63e2cb1879aa0b3e38d82aa4cbfc1ce194e6322348075d5"
+
+[[files]]
+file = "emotes/jumpscare.json"
+hash = "0da178081f6cb54f7e296ca8a8111d1d1025270dd32af1c9c3ebc6bbc8093908"
+
+[[files]]
+file = "emotes/kicking_my_feet.json"
+hash = "7d7312b2fc0900e7079ffcc12c02d4ff857c894901a98c023d726ed95255f17d"
+
+[[files]]
+file = "emotes/knuckle_running.json"
+hash = "0a1cdb76449e6b611695adbd26723787626dba6d5e1edd24652182e1bc8b8a9e"
+
+[[files]]
+file = "emotes/loaf_mode.json"
+hash = "a8c8254b549f71efd82c50ec0cfa2553af8fa12e5154110807a7668233fdd4c1"
+
+[[files]]
+file = "emotes/meditation_mode.json"
+hash = "534b62b6fd41ebf5e47ba410fa4334cbc38087dac75a2fad0d309f97f7bda88b"
+
+[[files]]
+file = "emotes/mukbang.json"
+hash = "f679d3112ea8f578bb5337e550005d3c790071f192f6bdac2d92896f312d8297"
+
+[[files]]
+file = "emotes/mv_clap.json"
+hash = "ba7b29c98dcb776634a7df46a653084b096df7f8112fbac3e62ce8696581deb6"
+
+[[files]]
+file = "emotes/mv_no.json"
+hash = "c220b1afbe37fa33652365499949822ba22f4f74bb0980a4462e9b80ec1ec1e4"
+
+[[files]]
+file = "emotes/mv_wave.json"
+hash = "91b7817ac5ad68519c28a99e808fcc99501bcd900318e1ba887d48bc88b2eb04"
+
+[[files]]
+file = "emotes/mv_yes.json"
+hash = "c03efe9e5996ef476c3d01b47c38b329fe02dfb30f513851025c8e5acc5a08d8"
+
+[[files]]
+file = "emotes/nose_boop.json"
+hash = "dda90a6fab9291a2f737512b41aeeda41f7b6dd0d71f0b42a1572c33a8c3fa81"
+
+[[files]]
+file = "emotes/pet.json"
+hash = "4dcd3cd36c9740c9df4b900f6b1480cbc14e6acc7c758077f7f273cd2d2b8359"
+
+[[files]]
+file = "emotes/possessed.json"
+hash = "f2fc7e6180a25beee4311be87be80524f7767bca720d1e4de9a0780ffb819b20"
+
+[[files]]
+file = "emotes/roller_skating.json"
+hash = "ab18e2e370c0ebd9d1edb55177f30d9935f0497d782200842742f8303a918939"
+
+[[files]]
+file = "emotes/running.json"
+hash = "cb0aa91b08c0252c56cc7e9ab19c52ea59778f837c0b057f373b4f93a296a43b"
+
+[[files]]
+file = "emotes/scout_kneel.json"
+hash = "2f2db17aa705ace14e8469971deefb0ad73d11d34fea55b7fce74e2cfe7a2973"
+
+[[files]]
+file = "emotes/sit.json"
+hash = "7c8befa9f7a6f28f01abf588ae53c4bb9452ca3c9d7d3e52900cf9bb196a6578"
+
+[[files]]
+file = "emotes/sparkle_reveal.json"
+hash = "6ae69b273accb88ab06b7af67bb7eea50103e4e9ee501d28a1be631c59993b31"
+
+[[files]]
+file = "emotes/spider_crawl.json"
+hash = "bf2949bc8c1b0a047c53f9ea354bed6706a0d2801b3384826818aa6ad88d5a14"
+
+[[files]]
+file = "emotes/the_griddy.json"
+hash = "1d50287a8b377cfbbdc2b25d945146750205b9d842e9d1904cc2d4fbb293b3af"
+
+[[files]]
+file = "emotes/two_apple.json"
+hash = "934640d57c2474feaa10655d4b26fa8e7b326d2d4ec964d5d0d0f669254172bf"
+
+[[files]]
+file = "emotes/want_a_cat.json"
+hash = "e5a297544332b76984a0e70e458dd5dcb9df2c3c44724bf55cdc73549272dd1a"
+
+[[files]]
+file = "emotes/whew.json"
+hash = "2e83e6c029db687cbcf63a0674a2c4117cf615d8cc82b5a2b2ba73871cc72efa"
+
+[[files]]
+file = "emotes/worship.json"
+hash = "aeee860d6f55bca2fa92bd707b5cfcbc76a9f02963efa0ff2a85acfa92d16857"
+
+[[files]]
 file = "mods/Adorn-9.0.0+26.2-fabric.jar"
 hash = "fd1754b1600ba61bd9b63872206ec83904e44e09fc536885a261ffe404463e1f"
 

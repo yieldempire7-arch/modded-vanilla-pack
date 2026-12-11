@@ -1,0 +1,74 @@
+{
+  "name": "Huh?",
+  "author": "Modded Vanilla",
+  "description": "Wait... huh?! Confused head tilt and shrug.",
+  "uuid": "13218acc-e34d-5485-bd53-63a221fe0bb6",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 28,
+    "stopTick": 34,
+    "degrees": true,
+    "previewTick": 9,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "OutBack",
+        "head": {
+          "roll": 24,
+          "pitch": -6
+        },
+        "torso": {
+          "roll": -5
+        },
+        "rightArm": {
+          "pitch": -65,
+          "roll": 40
+        },
+        "leftArm": {
+          "pitch": -35,
+          "roll": -30
+        }
+      },
+      {
+        "tick": 22,
+        "easing": "InOutSine",
+        "head": {
+          "roll": 26,
+          "pitch": -6
+        },
+        "torso": {
+          "roll": -5
+        },
+        "rightArm": {
+          "pitch": -68,
+          "roll": 42
+        },
+        "leftArm": {
+          "pitch": -35,
+          "roll": -30
+        }
+      },
+      {
+        "tick": 28,
+        "easing": "InOutSine",
+        "head": {
+          "roll": 0,
+          "pitch": 0
+        },
+        "torso": {
+          "roll": 0
+        },
+        "rightArm": {
+          "pitch": 0,
+          "roll": 0
+        },
+        "leftArm": {
+          "pitch": 0,
+          "roll": 0
+        }
+      }
+    ]
+  }
+}

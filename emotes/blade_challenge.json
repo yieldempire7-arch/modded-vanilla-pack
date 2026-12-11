@@ -1,0 +1,108 @@
+{
+  "name": "Blade Challenge",
+  "author": "Modded Vanilla",
+  "description": "Dramatic anime blade draw and spin flourish!",
+  "uuid": "3c2a8324-2bcd-5779-8474-dec0c185c248",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 34,
+    "stopTick": 40,
+    "degrees": true,
+    "previewTick": 11,
+    "moves": [
+      {
+        "tick": 5,
+        "easing": "InQuad",
+        "body": {
+          "y": -2
+        },
+        "torso": {
+          "pitch": 16,
+          "yaw": 35
+        },
+        "head": {
+          "yaw": -30
+        },
+        "rightArm": {
+          "pitch": -30,
+          "yaw": -45
+        },
+        "leftArm": {
+          "pitch": -45,
+          "yaw": 30
+        }
+      },
+      {
+        "tick": 12,
+        "easing": "OutExpo",
+        "body": {
+          "y": 0
+        },
+        "torso": {
+          "pitch": 8,
+          "yaw": -45
+        },
+        "head": {
+          "yaw": 40
+        },
+        "rightArm": {
+          "pitch": -115,
+          "roll": 65,
+          "yaw": 30
+        },
+        "leftArm": {
+          "pitch": 20,
+          "roll": -35
+        }
+      },
+      {
+        "tick": 22,
+        "easing": "InOutSine",
+        "body": {
+          "y": -1
+        },
+        "torso": {
+          "pitch": 10,
+          "yaw": -20
+        },
+        "head": {
+          "yaw": 18
+        },
+        "rightArm": {
+          "pitch": -95,
+          "yaw": -15,
+          "roll": 10
+        },
+        "leftArm": {
+          "pitch": -75,
+          "yaw": 25
+        }
+      },
+      {
+        "tick": 34,
+        "easing": "InOutSine",
+        "body": {
+          "y": -1
+        },
+        "torso": {
+          "pitch": 10,
+          "yaw": -20
+        },
+        "head": {
+          "yaw": 18
+        },
+        "rightArm": {
+          "pitch": -95,
+          "yaw": -15,
+          "roll": 10
+        },
+        "leftArm": {
+          "pitch": -75,
+          "yaw": 25
+        }
+      }
+    ]
+  }
+}

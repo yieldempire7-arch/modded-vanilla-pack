@@ -1,0 +1,98 @@
+{
+  "name": "Roller Skating",
+  "author": "Modded Vanilla",
+  "description": "Smooth groovy roller-skating glide!",
+  "uuid": "24c8ba70-a81d-50f2-91a5-f242e4db8799",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 28,
+    "stopTick": 34,
+    "degrees": true,
+    "previewTick": 9,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 14,
+          "roll": -12
+        },
+        "head": {
+          "roll": 8
+        },
+        "rightArm": {
+          "pitch": -35,
+          "roll": 35
+        },
+        "leftArm": {
+          "pitch": 30,
+          "roll": -25
+        },
+        "rightLeg": {
+          "pitch": -25,
+          "roll": 18
+        },
+        "leftLeg": {
+          "pitch": 35,
+          "roll": -10
+        }
+      },
+      {
+        "tick": 14,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 14,
+          "roll": 12
+        },
+        "head": {
+          "roll": -8
+        },
+        "rightArm": {
+          "pitch": 30,
+          "roll": 25
+        },
+        "leftArm": {
+          "pitch": -35,
+          "roll": -35
+        },
+        "rightLeg": {
+          "pitch": 35,
+          "roll": 10
+        },
+        "leftLeg": {
+          "pitch": -25,
+          "roll": -18
+        }
+      },
+      {
+        "tick": 28,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 14,
+          "roll": -12
+        },
+        "head": {
+          "roll": 8
+        },
+        "rightArm": {
+          "pitch": -35,
+          "roll": 35
+        },
+        "leftArm": {
+          "pitch": 30,
+          "roll": -25
+        },
+        "rightLeg": {
+          "pitch": -25,
+          "roll": 18
+        },
+        "leftLeg": {
+          "pitch": 35,
+          "roll": -10
+        }
+      }
+    ]
+  }
+}

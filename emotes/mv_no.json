@@ -1,0 +1,72 @@
+{
+  "name": "No",
+  "author": "Modded Vanilla",
+  "description": "Firm head shake and waving no!",
+  "uuid": "074137d0-7464-5915-bb56-3cb3927de0f4",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 26,
+    "stopTick": 32,
+    "degrees": true,
+    "previewTick": 8,
+    "moves": [
+      {
+        "tick": 5,
+        "easing": "InOutSine",
+        "head": {
+          "yaw": -32
+        },
+        "rightArm": {
+          "pitch": -82,
+          "roll": 12
+        }
+      },
+      {
+        "tick": 11,
+        "easing": "InOutSine",
+        "head": {
+          "yaw": 32
+        },
+        "rightArm": {
+          "pitch": -82,
+          "roll": -12
+        }
+      },
+      {
+        "tick": 17,
+        "easing": "InOutSine",
+        "head": {
+          "yaw": -32
+        },
+        "rightArm": {
+          "pitch": -82,
+          "roll": 12
+        }
+      },
+      {
+        "tick": 22,
+        "easing": "InOutSine",
+        "head": {
+          "yaw": 24
+        },
+        "rightArm": {
+          "pitch": -82,
+          "roll": -8
+        }
+      },
+      {
+        "tick": 26,
+        "easing": "InOutSine",
+        "head": {
+          "yaw": 0
+        },
+        "rightArm": {
+          "pitch": 0,
+          "roll": 0
+        }
+      }
+    ]
+  }
+}

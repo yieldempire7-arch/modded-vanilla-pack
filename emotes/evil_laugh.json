@@ -1,0 +1,111 @@
+{
+  "name": "Evil Laugh",
+  "author": "Modded Vanilla",
+  "description": "MWAHAHAHA!! Classic villainous laughter!",
+  "uuid": "0d196536-c41c-5478-8df8-c29f4d24e392",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 4,
+    "beginTick": 0,
+    "endTick": 24,
+    "stopTick": 30,
+    "degrees": true,
+    "previewTick": 8,
+    "moves": [
+      {
+        "tick": 4,
+        "easing": "OutQuad",
+        "torso": {
+          "pitch": -14
+        },
+        "head": {
+          "pitch": -35
+        },
+        "rightArm": {
+          "pitch": -15,
+          "roll": 38
+        },
+        "leftArm": {
+          "pitch": -15,
+          "roll": -38
+        }
+      },
+      {
+        "tick": 9,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": -20
+        },
+        "head": {
+          "pitch": -44,
+          "roll": 8
+        },
+        "rightArm": {
+          "pitch": -15,
+          "roll": 42
+        },
+        "leftArm": {
+          "pitch": -15,
+          "roll": -42
+        }
+      },
+      {
+        "tick": 14,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": -14
+        },
+        "head": {
+          "pitch": -34,
+          "roll": -8
+        },
+        "rightArm": {
+          "pitch": -15,
+          "roll": 38
+        },
+        "leftArm": {
+          "pitch": -15,
+          "roll": -38
+        }
+      },
+      {
+        "tick": 19,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": -20
+        },
+        "head": {
+          "pitch": -44,
+          "roll": 8
+        },
+        "rightArm": {
+          "pitch": -15,
+          "roll": 42
+        },
+        "leftArm": {
+          "pitch": -15,
+          "roll": -42
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": -14
+        },
+        "head": {
+          "pitch": -35,
+          "roll": 0
+        },
+        "rightArm": {
+          "pitch": -15,
+          "roll": 38
+        },
+        "leftArm": {
+          "pitch": -15,
+          "roll": -38
+        }
+      }
+    ]
+  }
+}

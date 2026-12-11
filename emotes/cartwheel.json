@@ -1,0 +1,125 @@
+{
+  "name": "Cartwheel",
+  "author": "Modded Vanilla",
+  "description": "Full 360-degree cartwheel!",
+  "uuid": "d519cf03-6abe-5ba8-90ee-b3aae245a612",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 26,
+    "stopTick": 32,
+    "degrees": true,
+    "previewTick": 8,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "InQuad",
+        "body": {
+          "roll": 0,
+          "y": 0
+        },
+        "rightArm": {
+          "roll": 145
+        },
+        "leftArm": {
+          "roll": -145
+        }
+      },
+      {
+        "tick": 6,
+        "easing": "Linear",
+        "body": {
+          "roll": 90,
+          "y": 2.0
+        },
+        "rightArm": {
+          "roll": 165
+        },
+        "leftArm": {
+          "roll": -165
+        },
+        "rightLeg": {
+          "roll": 28
+        },
+        "leftLeg": {
+          "roll": -28
+        }
+      },
+      {
+        "tick": 12,
+        "easing": "Linear",
+        "body": {
+          "roll": 180,
+          "y": 3.5
+        },
+        "rightArm": {
+          "roll": 170
+        },
+        "leftArm": {
+          "roll": -170
+        },
+        "rightLeg": {
+          "roll": 40
+        },
+        "leftLeg": {
+          "roll": -40
+        }
+      },
+      {
+        "tick": 18,
+        "easing": "Linear",
+        "body": {
+          "roll": 270,
+          "y": 2.0
+        },
+        "rightArm": {
+          "roll": 165
+        },
+        "leftArm": {
+          "roll": -165
+        },
+        "rightLeg": {
+          "roll": 28
+        },
+        "leftLeg": {
+          "roll": -28
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "OutQuad",
+        "body": {
+          "roll": 360,
+          "y": 0
+        },
+        "rightArm": {
+          "roll": 20
+        },
+        "leftArm": {
+          "roll": -20
+        },
+        "rightLeg": {
+          "roll": 0
+        },
+        "leftLeg": {
+          "roll": 0
+        }
+      },
+      {
+        "tick": 26,
+        "easing": "Linear",
+        "body": {
+          "roll": 0,
+          "y": 0
+        },
+        "rightArm": {
+          "roll": 0
+        },
+        "leftArm": {
+          "roll": 0
+        }
+      }
+    ]
+  }
+}

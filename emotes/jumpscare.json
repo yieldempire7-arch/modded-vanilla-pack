@@ -1,0 +1,116 @@
+{
+  "name": "Jumpscare",
+  "author": "Modded Vanilla",
+  "description": "BOO!! Sudden explosive jumpscare lunge!",
+  "uuid": "0e0e8c47-9a00-539c-a9ee-306e2265fe7a",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 24,
+    "stopTick": 30,
+    "degrees": true,
+    "previewTick": 8,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "InQuad",
+        "body": {
+          "y": -4
+        },
+        "torso": {
+          "pitch": 25
+        },
+        "head": {
+          "pitch": 20
+        },
+        "rightArm": {
+          "pitch": -20,
+          "roll": -10
+        },
+        "leftArm": {
+          "pitch": -20,
+          "roll": 10
+        },
+        "rightLeg": {
+          "pitch": -35
+        },
+        "leftLeg": {
+          "pitch": -35
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OutExpo",
+        "body": {
+          "y": 2.5
+        },
+        "torso": {
+          "pitch": -12
+        },
+        "head": {
+          "pitch": -18,
+          "roll": 12
+        },
+        "rightArm": {
+          "pitch": -135,
+          "roll": 65
+        },
+        "leftArm": {
+          "pitch": -135,
+          "roll": -65
+        },
+        "rightLeg": {
+          "pitch": 15
+        },
+        "leftLeg": {
+          "pitch": 15
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "InOutSine",
+        "body": {
+          "y": 2.0
+        },
+        "torso": {
+          "pitch": -10
+        },
+        "head": {
+          "pitch": -15,
+          "roll": -12
+        },
+        "rightArm": {
+          "pitch": -125,
+          "roll": 55
+        },
+        "leftArm": {
+          "pitch": -125,
+          "roll": -55
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0
+        },
+        "torso": {
+          "pitch": 0
+        },
+        "head": {
+          "pitch": 0,
+          "roll": 0
+        },
+        "rightArm": {
+          "pitch": 0,
+          "roll": 0
+        },
+        "leftArm": {
+          "pitch": 0,
+          "roll": 0
+        }
+      }
+    ]
+  }
+}

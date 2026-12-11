@@ -1,0 +1,112 @@
+{
+  "name": "Happy Clap",
+  "author": "Modded Vanilla",
+  "description": "Bouncy joyful clapping!",
+  "uuid": "f3d61942-af17-55d8-8f0e-029cb78d44d6",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 16,
+    "stopTick": 22,
+    "degrees": true,
+    "previewTick": 5,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "OutQuad",
+        "body": {
+          "y": 1.2
+        },
+        "head": {
+          "pitch": -8,
+          "roll": 6
+        },
+        "rightArm": {
+          "pitch": -85,
+          "yaw": -10
+        },
+        "leftArm": {
+          "pitch": -85,
+          "yaw": 10
+        }
+      },
+      {
+        "tick": 4,
+        "easing": "InQuad",
+        "body": {
+          "y": 0.0
+        },
+        "head": {
+          "pitch": 4,
+          "roll": -4
+        },
+        "rightArm": {
+          "pitch": -85,
+          "yaw": -38
+        },
+        "leftArm": {
+          "pitch": -85,
+          "yaw": 38
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "OutQuad",
+        "body": {
+          "y": 1.2
+        },
+        "head": {
+          "pitch": -8,
+          "roll": -6
+        },
+        "rightArm": {
+          "pitch": -85,
+          "yaw": -10
+        },
+        "leftArm": {
+          "pitch": -85,
+          "yaw": 10
+        }
+      },
+      {
+        "tick": 12,
+        "easing": "InQuad",
+        "body": {
+          "y": 0.0
+        },
+        "head": {
+          "pitch": 4,
+          "roll": 4
+        },
+        "rightArm": {
+          "pitch": -85,
+          "yaw": -38
+        },
+        "leftArm": {
+          "pitch": -85,
+          "yaw": 38
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "OutQuad",
+        "body": {
+          "y": 1.2
+        },
+        "head": {
+          "pitch": -8,
+          "roll": 6
+        },
+        "rightArm": {
+          "pitch": -85,
+          "yaw": -10
+        },
+        "leftArm": {
+          "pitch": -85,
+          "yaw": 10
+        }
+      }
+    ]
+  }
+}

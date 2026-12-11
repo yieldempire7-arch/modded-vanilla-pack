@@ -1,0 +1,101 @@
+{
+  "name": "Flustered",
+  "author": "Modded Vanilla",
+  "description": "Frantically waving hands by your cheeks in flustered panic!",
+  "uuid": "dda39b1a-70d9-574a-a570-b22a75748255",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 4,
+    "beginTick": 0,
+    "endTick": 24,
+    "stopTick": 30,
+    "degrees": true,
+    "previewTick": 8,
+    "moves": [
+      {
+        "tick": 4,
+        "easing": "InOutSine",
+        "head": {
+          "yaw": -16,
+          "pitch": 8
+        },
+        "torso": {
+          "roll": -5
+        },
+        "rightArm": {
+          "pitch": -115,
+          "yaw": -30,
+          "roll": 18
+        },
+        "leftArm": {
+          "pitch": -100,
+          "yaw": 30,
+          "roll": -12
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "InOutSine",
+        "head": {
+          "yaw": 16,
+          "pitch": 10
+        },
+        "torso": {
+          "roll": 5
+        },
+        "rightArm": {
+          "pitch": -100,
+          "yaw": -25,
+          "roll": 12
+        },
+        "leftArm": {
+          "pitch": -115,
+          "yaw": 25,
+          "roll": -18
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "InOutSine",
+        "head": {
+          "yaw": -16,
+          "pitch": 8
+        },
+        "torso": {
+          "roll": -5
+        },
+        "rightArm": {
+          "pitch": -115,
+          "yaw": -30,
+          "roll": 18
+        },
+        "leftArm": {
+          "pitch": -100,
+          "yaw": 30,
+          "roll": -12
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "InOutSine",
+        "head": {
+          "yaw": 16,
+          "pitch": 10
+        },
+        "torso": {
+          "roll": 5
+        },
+        "rightArm": {
+          "pitch": -100,
+          "yaw": -25,
+          "roll": 12
+        },
+        "leftArm": {
+          "pitch": -115,
+          "yaw": 25,
+          "roll": -18
+        }
+      }
+    ]
+  }
+}

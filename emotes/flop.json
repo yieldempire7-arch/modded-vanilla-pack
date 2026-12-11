@@ -1,0 +1,83 @@
+{
+  "name": "Flop",
+  "author": "Modded Vanilla",
+  "description": "Dramatically flop flat onto the ground.",
+  "uuid": "0c281037-1b84-5701-abc1-559d954257ad",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 10,
+    "beginTick": 0,
+    "endTick": 26,
+    "stopTick": 32,
+    "degrees": true,
+    "previewTick": 8,
+    "moves": [
+      {
+        "tick": 4,
+        "easing": "InQuad",
+        "body": {
+          "pitch": 20,
+          "y": 1
+        },
+        "rightArm": {
+          "roll": 50
+        },
+        "leftArm": {
+          "roll": -50
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OutBounce",
+        "body": {
+          "pitch": 88,
+          "y": -11.5
+        },
+        "head": {
+          "pitch": -20,
+          "yaw": 35
+        },
+        "rightArm": {
+          "pitch": -140,
+          "roll": 45
+        },
+        "leftArm": {
+          "pitch": -135,
+          "roll": -50
+        },
+        "rightLeg": {
+          "roll": 12
+        },
+        "leftLeg": {
+          "roll": -12
+        }
+      },
+      {
+        "tick": 26,
+        "easing": "Linear",
+        "body": {
+          "pitch": 88,
+          "y": -11.5
+        },
+        "head": {
+          "pitch": -20,
+          "yaw": 35
+        },
+        "rightArm": {
+          "pitch": -140,
+          "roll": 45
+        },
+        "leftArm": {
+          "pitch": -135,
+          "roll": -50
+        },
+        "rightLeg": {
+          "roll": 12
+        },
+        "leftLeg": {
+          "roll": -12
+        }
+      }
+    ]
+  }
+}

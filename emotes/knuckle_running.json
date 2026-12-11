@@ -1,0 +1,98 @@
+{
+  "name": "Knuckle Running",
+  "author": "Modded Vanilla",
+  "description": "Feral low-slung knuckle-running gallop!",
+  "uuid": "825fcd9f-bc55-58ce-9687-d6c7febc1454",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 16,
+    "stopTick": 22,
+    "degrees": true,
+    "previewTick": 5,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "InOutSine",
+        "body": {
+          "y": -3.5
+        },
+        "torso": {
+          "pitch": 48
+        },
+        "head": {
+          "pitch": -35
+        },
+        "rightArm": {
+          "pitch": -75,
+          "roll": 15
+        },
+        "leftArm": {
+          "pitch": -15,
+          "roll": -15
+        },
+        "rightLeg": {
+          "pitch": 35
+        },
+        "leftLeg": {
+          "pitch": -45
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "InOutSine",
+        "body": {
+          "y": -2.5
+        },
+        "torso": {
+          "pitch": 48
+        },
+        "head": {
+          "pitch": -35
+        },
+        "rightArm": {
+          "pitch": -15,
+          "roll": 15
+        },
+        "leftArm": {
+          "pitch": -75,
+          "roll": -15
+        },
+        "rightLeg": {
+          "pitch": -45
+        },
+        "leftLeg": {
+          "pitch": 35
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "InOutSine",
+        "body": {
+          "y": -3.5
+        },
+        "torso": {
+          "pitch": 48
+        },
+        "head": {
+          "pitch": -35
+        },
+        "rightArm": {
+          "pitch": -75,
+          "roll": 15
+        },
+        "leftArm": {
+          "pitch": -15,
+          "roll": -15
+        },
+        "rightLeg": {
+          "pitch": 35
+        },
+        "leftLeg": {
+          "pitch": -45
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "name": "Blade Drag",
+  "author": "Modded Vanilla",
+  "description": "Menacing slow walk dragging a heavy blade behind you.",
+  "uuid": "ae269727-7f10-5996-be10-4757c80c2c9f",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 28,
+    "stopTick": 34,
+    "degrees": true,
+    "previewTick": 9,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 18,
+          "yaw": -16
+        },
+        "head": {
+          "yaw": 16,
+          "pitch": 8
+        },
+        "rightArm": {
+          "pitch": 42,
+          "roll": 18
+        },
+        "leftArm": {
+          "pitch": -22,
+          "roll": -12
+        },
+        "rightLeg": {
+          "pitch": -24
+        },
+        "leftLeg": {
+          "pitch": 24
+        }
+      },
+      {
+        "tick": 14,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 20,
+          "yaw": -10
+        },
+        "head": {
+          "yaw": 10,
+          "pitch": 10
+        },
+        "rightArm": {
+          "pitch": 46,
+          "roll": 22
+        },
+        "leftArm": {
+          "pitch": -10,
+          "roll": -12
+        },
+        "rightLeg": {
+          "pitch": 24
+        },
+        "leftLeg": {
+          "pitch": -24
+        }
+      },
+      {
+        "tick": 28,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 18,
+          "yaw": -16
+        },
+        "head": {
+          "yaw": 16,
+          "pitch": 8
+        },
+        "rightArm": {
+          "pitch": 42,
+          "roll": 18
+        },
+        "leftArm": {
+          "pitch": -22,
+          "roll": -12
+        },
+        "rightLeg": {
+          "pitch": -24
+        },
+        "leftLeg": {
+          "pitch": 24
+        }
+      }
+    ]
+  }
+}

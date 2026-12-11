@@ -1,0 +1,77 @@
+{
+  "name": "Clap",
+  "author": "Modded Vanilla",
+  "description": "Classic friendly applause!",
+  "uuid": "4ebc85f4-fc79-57a7-a8cc-34b2d8065835",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 16,
+    "stopTick": 22,
+    "degrees": true,
+    "previewTick": 5,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "InOutSine",
+        "rightArm": {
+          "pitch": -80,
+          "yaw": -14
+        },
+        "leftArm": {
+          "pitch": -80,
+          "yaw": 14
+        }
+      },
+      {
+        "tick": 4,
+        "easing": "InOutSine",
+        "rightArm": {
+          "pitch": -80,
+          "yaw": -38
+        },
+        "leftArm": {
+          "pitch": -80,
+          "yaw": 38
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "InOutSine",
+        "rightArm": {
+          "pitch": -80,
+          "yaw": -14
+        },
+        "leftArm": {
+          "pitch": -80,
+          "yaw": 14
+        }
+      },
+      {
+        "tick": 12,
+        "easing": "InOutSine",
+        "rightArm": {
+          "pitch": -80,
+          "yaw": -38
+        },
+        "leftArm": {
+          "pitch": -80,
+          "yaw": 38
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "InOutSine",
+        "rightArm": {
+          "pitch": -80,
+          "yaw": -14
+        },
+        "leftArm": {
+          "pitch": -80,
+          "yaw": 14
+        }
+      }
+    ]
+  }
+}

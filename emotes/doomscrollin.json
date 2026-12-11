@@ -1,0 +1,89 @@
+{
+  "name": "Doomscrollin",
+  "author": "Modded Vanilla",
+  "description": "Endlessly scrolling on your phone...",
+  "uuid": "32a0d8e3-9a40-5ee8-93f0-1852ee8bb02c",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 6,
+    "beginTick": 0,
+    "endTick": 26,
+    "stopTick": 32,
+    "degrees": true,
+    "previewTick": 8,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 14
+        },
+        "head": {
+          "pitch": 36
+        },
+        "leftArm": {
+          "pitch": -65,
+          "yaw": 25
+        },
+        "rightArm": {
+          "pitch": -68,
+          "yaw": -22
+        }
+      },
+      {
+        "tick": 12,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 14
+        },
+        "head": {
+          "pitch": 38
+        },
+        "leftArm": {
+          "pitch": -65,
+          "yaw": 25
+        },
+        "rightArm": {
+          "pitch": -76,
+          "yaw": -22
+        }
+      },
+      {
+        "tick": 18,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 14
+        },
+        "head": {
+          "pitch": 36
+        },
+        "leftArm": {
+          "pitch": -65,
+          "yaw": 25
+        },
+        "rightArm": {
+          "pitch": -66,
+          "yaw": -22
+        }
+      },
+      {
+        "tick": 26,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 14
+        },
+        "head": {
+          "pitch": 38
+        },
+        "leftArm": {
+          "pitch": -65,
+          "yaw": 25
+        },
+        "rightArm": {
+          "pitch": -76,
+          "yaw": -22
+        }
+      }
+    ]
+  }
+}

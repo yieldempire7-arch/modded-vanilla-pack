@@ -1,0 +1,112 @@
+{
+  "name": "67",
+  "author": "Modded Vanilla",
+  "description": "6-7!! Alternating balancing palms groove!",
+  "uuid": "c8a81baa-50ee-56c3-b2a7-faaa799d6520",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 20,
+    "stopTick": 26,
+    "degrees": true,
+    "previewTick": 6,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "InOutSine",
+        "torso": {
+          "roll": -6
+        },
+        "head": {
+          "roll": 8,
+          "pitch": 6
+        },
+        "rightArm": {
+          "pitch": -95,
+          "roll": 22
+        },
+        "leftArm": {
+          "pitch": -52,
+          "roll": -22
+        }
+      },
+      {
+        "tick": 5,
+        "easing": "InOutSine",
+        "torso": {
+          "roll": 6
+        },
+        "head": {
+          "roll": -8,
+          "pitch": -4
+        },
+        "rightArm": {
+          "pitch": -52,
+          "roll": 22
+        },
+        "leftArm": {
+          "pitch": -95,
+          "roll": -22
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "InOutSine",
+        "torso": {
+          "roll": -6
+        },
+        "head": {
+          "roll": 8,
+          "pitch": 6
+        },
+        "rightArm": {
+          "pitch": -95,
+          "roll": 22
+        },
+        "leftArm": {
+          "pitch": -52,
+          "roll": -22
+        }
+      },
+      {
+        "tick": 15,
+        "easing": "InOutSine",
+        "torso": {
+          "roll": 6
+        },
+        "head": {
+          "roll": -8,
+          "pitch": -4
+        },
+        "rightArm": {
+          "pitch": -52,
+          "roll": 22
+        },
+        "leftArm": {
+          "pitch": -95,
+          "roll": -22
+        }
+      },
+      {
+        "tick": 20,
+        "easing": "InOutSine",
+        "torso": {
+          "roll": -6
+        },
+        "head": {
+          "roll": 8,
+          "pitch": 6
+        },
+        "rightArm": {
+          "pitch": -95,
+          "roll": 22
+        },
+        "leftArm": {
+          "pitch": -52,
+          "roll": -22
+        }
+      }
+    ]
+  }
+}

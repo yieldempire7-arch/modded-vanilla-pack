@@ -1,0 +1,69 @@
+{
+  "name": "Wave",
+  "author": "Modded Vanilla",
+  "description": "Friendly cheerful wave!",
+  "uuid": "53c26e20-4bb5-53a2-9255-bdcd0ff83542",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 28,
+    "stopTick": 34,
+    "degrees": true,
+    "previewTick": 9,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "InOutSine",
+        "torso": {
+          "roll": 6
+        },
+        "head": {
+          "roll": -6
+        },
+        "rightArm": {
+          "pitch": -155,
+          "roll": 25
+        }
+      },
+      {
+        "tick": 11,
+        "easing": "InOutSine",
+        "rightArm": {
+          "pitch": -155,
+          "roll": 62
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "InOutSine",
+        "rightArm": {
+          "pitch": -155,
+          "roll": 22
+        }
+      },
+      {
+        "tick": 21,
+        "easing": "InOutSine",
+        "rightArm": {
+          "pitch": -155,
+          "roll": 62
+        }
+      },
+      {
+        "tick": 28,
+        "easing": "InOutSine",
+        "torso": {
+          "roll": 0
+        },
+        "head": {
+          "roll": 0
+        },
+        "rightArm": {
+          "pitch": 0,
+          "roll": 0
+        }
+      }
+    ]
+  }
+}

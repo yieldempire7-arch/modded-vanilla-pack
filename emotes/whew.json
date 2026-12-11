@@ -1,0 +1,78 @@
+{
+  "name": "Whew",
+  "author": "Modded Vanilla",
+  "description": "Wipe the sweat off your brow \u2014 close one!",
+  "uuid": "9a150eeb-bbea-51db-90b0-527ca17fafbf",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 30,
+    "stopTick": 36,
+    "degrees": true,
+    "previewTick": 10,
+    "moves": [
+      {
+        "tick": 7,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": -8,
+          "yaw": -10
+        },
+        "torso": {
+          "pitch": 6
+        },
+        "rightArm": {
+          "pitch": -128,
+          "yaw": -36,
+          "roll": 15
+        }
+      },
+      {
+        "tick": 15,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": 8,
+          "yaw": 12
+        },
+        "torso": {
+          "pitch": 14
+        },
+        "rightArm": {
+          "pitch": -115,
+          "yaw": 12,
+          "roll": 45
+        }
+      },
+      {
+        "tick": 23,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": 12,
+          "yaw": 0
+        },
+        "torso": {
+          "pitch": 10
+        },
+        "rightArm": {
+          "pitch": -20,
+          "roll": 20
+        }
+      },
+      {
+        "tick": 30,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": 0
+        },
+        "torso": {
+          "pitch": 0
+        },
+        "rightArm": {
+          "pitch": 0,
+          "roll": 0
+        }
+      }
+    ]
+  }
+}

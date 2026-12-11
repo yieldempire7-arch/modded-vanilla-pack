@@ -1,0 +1,116 @@
+{
+  "name": "Meditation Mode",
+  "author": "Modded Vanilla",
+  "description": "Levitate peacefully in serene meditation.",
+  "uuid": "89deff19-17d2-595d-a3ca-2e9844c236bf",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 10,
+    "beginTick": 0,
+    "endTick": 40,
+    "stopTick": 46,
+    "degrees": true,
+    "previewTick": 13,
+    "moves": [
+      {
+        "tick": 10,
+        "easing": "InOutSine",
+        "body": {
+          "y": 3.5
+        },
+        "torso": {
+          "pitch": 0
+        },
+        "head": {
+          "pitch": 6
+        },
+        "rightArm": {
+          "pitch": -48,
+          "roll": 35,
+          "yaw": -18
+        },
+        "leftArm": {
+          "pitch": -48,
+          "roll": -35,
+          "yaw": 18
+        },
+        "rightLeg": {
+          "pitch": -82,
+          "yaw": 42,
+          "roll": -18
+        },
+        "leftLeg": {
+          "pitch": -82,
+          "yaw": -42,
+          "roll": 18
+        }
+      },
+      {
+        "tick": 25,
+        "easing": "InOutSine",
+        "body": {
+          "y": 5.5
+        },
+        "torso": {
+          "pitch": 0
+        },
+        "head": {
+          "pitch": 4
+        },
+        "rightArm": {
+          "pitch": -48,
+          "roll": 38,
+          "yaw": -18
+        },
+        "leftArm": {
+          "pitch": -48,
+          "roll": -38,
+          "yaw": 18
+        },
+        "rightLeg": {
+          "pitch": -82,
+          "yaw": 42,
+          "roll": -18
+        },
+        "leftLeg": {
+          "pitch": -82,
+          "yaw": -42,
+          "roll": 18
+        }
+      },
+      {
+        "tick": 40,
+        "easing": "InOutSine",
+        "body": {
+          "y": 3.5
+        },
+        "torso": {
+          "pitch": 0
+        },
+        "head": {
+          "pitch": 6
+        },
+        "rightArm": {
+          "pitch": -48,
+          "roll": 35,
+          "yaw": -18
+        },
+        "leftArm": {
+          "pitch": -48,
+          "roll": -35,
+          "yaw": 18
+        },
+        "rightLeg": {
+          "pitch": -82,
+          "yaw": 42,
+          "roll": -18
+        },
+        "leftLeg": {
+          "pitch": -82,
+          "yaw": -42,
+          "roll": 18
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Scout Kneel",
+  "author": "Modded Vanilla",
+  "description": "Tactical kneel scanning the horizon.",
+  "uuid": "4504ff94-a644-5f7d-9b36-8989bec161a5",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 8,
+    "beginTick": 0,
+    "endTick": 36,
+    "stopTick": 42,
+    "degrees": true,
+    "previewTick": 12,
+    "moves": [
+      {
+        "tick": 8,
+        "easing": "InOutSine",
+        "body": {
+          "y": -4.5
+        },
+        "torso": {
+          "pitch": 12
+        },
+        "head": {
+          "yaw": -22,
+          "pitch": -6
+        },
+        "rightArm": {
+          "pitch": -128,
+          "yaw": -35,
+          "roll": 18
+        },
+        "leftArm": {
+          "pitch": -40,
+          "yaw": 10
+        },
+        "rightLeg": {
+          "pitch": -78
+        },
+        "leftLeg": {
+          "pitch": 45
+        }
+      },
+      {
+        "tick": 22,
+        "easing": "InOutSine",
+        "body": {
+          "y": -4.5
+        },
+        "torso": {
+          "pitch": 12
+        },
+        "head": {
+          "yaw": 22,
+          "pitch": -6
+        },
+        "rightArm": {
+          "pitch": -128,
+          "yaw": -35,
+          "roll": 18
+        },
+        "leftArm": {
+          "pitch": -40,
+          "yaw": 10
+        },
+        "rightLeg": {
+          "pitch": -78
+        },
+        "leftLeg": {
+          "pitch": 45
+        }
+      },
+      {
+        "tick": 36,
+        "easing": "InOutSine",
+        "body": {
+          "y": -4.5
+        },
+        "torso": {
+          "pitch": 12
+        },
+        "head": {
+          "yaw": -22,
+          "pitch": -6
+        },
+        "rightArm": {
+          "pitch": -128,
+          "yaw": -35,
+          "roll": 18
+        },
+        "leftArm": {
+          "pitch": -40,
+          "yaw": 10
+        },
+        "rightLeg": {
+          "pitch": -78
+        },
+        "leftLeg": {
+          "pitch": 45
+        }
+      }
+    ]
+  }
+}

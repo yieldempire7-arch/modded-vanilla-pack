@@ -1,0 +1,72 @@
+{
+  "name": "Yes",
+  "author": "Modded Vanilla",
+  "description": "Enthusiastic yes nod and fist pump!",
+  "uuid": "d028e64d-e93e-5b6f-90c0-1492116fba5f",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 24,
+    "stopTick": 30,
+    "degrees": true,
+    "previewTick": 8,
+    "moves": [
+      {
+        "tick": 4,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": 24
+        },
+        "rightArm": {
+          "pitch": -110,
+          "roll": 15
+        }
+      },
+      {
+        "tick": 9,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": -10
+        },
+        "rightArm": {
+          "pitch": -75,
+          "roll": 10
+        }
+      },
+      {
+        "tick": 14,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": 24
+        },
+        "rightArm": {
+          "pitch": -115,
+          "roll": 18
+        }
+      },
+      {
+        "tick": 19,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": -6
+        },
+        "rightArm": {
+          "pitch": -80,
+          "roll": 10
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": 0
+        },
+        "rightArm": {
+          "pitch": 0,
+          "roll": 0
+        }
+      }
+    ]
+  }
+}

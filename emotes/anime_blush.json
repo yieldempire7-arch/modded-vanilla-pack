@@ -1,0 +1,92 @@
+{
+  "name": "Anime Blush",
+  "author": "Modded Vanilla",
+  "description": "Shy \ud83d\udc49\ud83d\udc48 poking fingers together!",
+  "uuid": "48717a93-7653-5ddc-8c44-dc89ad87945c",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 6,
+    "beginTick": 0,
+    "endTick": 28,
+    "stopTick": 34,
+    "degrees": true,
+    "previewTick": 9,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 8
+        },
+        "head": {
+          "pitch": 18,
+          "roll": 10
+        },
+        "rightArm": {
+          "pitch": -62,
+          "yaw": -36
+        },
+        "leftArm": {
+          "pitch": -62,
+          "yaw": 36
+        },
+        "rightLeg": {
+          "yaw": -18
+        },
+        "leftLeg": {
+          "yaw": 18
+        }
+      },
+      {
+        "tick": 14,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 8
+        },
+        "head": {
+          "pitch": 20,
+          "roll": -10
+        },
+        "rightArm": {
+          "pitch": -66,
+          "yaw": -42
+        },
+        "leftArm": {
+          "pitch": -66,
+          "yaw": 42
+        },
+        "rightLeg": {
+          "yaw": -18
+        },
+        "leftLeg": {
+          "yaw": 18
+        }
+      },
+      {
+        "tick": 28,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 8
+        },
+        "head": {
+          "pitch": 18,
+          "roll": 10
+        },
+        "rightArm": {
+          "pitch": -62,
+          "yaw": -36
+        },
+        "leftArm": {
+          "pitch": -62,
+          "yaw": 36
+        },
+        "rightLeg": {
+          "yaw": -18
+        },
+        "leftLeg": {
+          "yaw": 18
+        }
+      }
+    ]
+  }
+}

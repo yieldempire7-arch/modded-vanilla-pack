@@ -1,0 +1,156 @@
+{
+  "name": "The Griddy",
+  "author": "Modded Vanilla",
+  "description": "Hit the Griddy with heel taps and B-eyes!",
+  "uuid": "ad716213-84b2-5cde-8c9f-b2b384a62bd9",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 24,
+    "stopTick": 30,
+    "degrees": true,
+    "previewTick": 8,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.6
+        },
+        "torso": {
+          "pitch": 15
+        },
+        "head": {
+          "pitch": -8
+        },
+        "rightArm": {
+          "pitch": 40,
+          "roll": 18
+        },
+        "leftArm": {
+          "pitch": 40,
+          "roll": -18
+        },
+        "rightLeg": {
+          "pitch": -35
+        },
+        "leftLeg": {
+          "pitch": 20
+        }
+      },
+      {
+        "tick": 6,
+        "easing": "InOutSine",
+        "body": {
+          "y": -0.8
+        },
+        "torso": {
+          "pitch": 18
+        },
+        "head": {
+          "pitch": -10
+        },
+        "rightArm": {
+          "pitch": -85,
+          "roll": 12
+        },
+        "leftArm": {
+          "pitch": -85,
+          "roll": -12
+        },
+        "rightLeg": {
+          "pitch": 20
+        },
+        "leftLeg": {
+          "pitch": -35
+        }
+      },
+      {
+        "tick": 12,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.6
+        },
+        "torso": {
+          "pitch": 15
+        },
+        "head": {
+          "pitch": -8
+        },
+        "rightArm": {
+          "pitch": -125,
+          "yaw": -28,
+          "roll": 25
+        },
+        "leftArm": {
+          "pitch": -125,
+          "yaw": 28,
+          "roll": -25
+        },
+        "rightLeg": {
+          "pitch": -35
+        },
+        "leftLeg": {
+          "pitch": 20
+        }
+      },
+      {
+        "tick": 18,
+        "easing": "InOutSine",
+        "body": {
+          "y": -0.8
+        },
+        "torso": {
+          "pitch": 18
+        },
+        "head": {
+          "pitch": -10
+        },
+        "rightArm": {
+          "pitch": -125,
+          "yaw": -28,
+          "roll": 25
+        },
+        "leftArm": {
+          "pitch": -125,
+          "yaw": 28,
+          "roll": -25
+        },
+        "rightLeg": {
+          "pitch": 20
+        },
+        "leftLeg": {
+          "pitch": -35
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.6
+        },
+        "torso": {
+          "pitch": 15
+        },
+        "head": {
+          "pitch": -8
+        },
+        "rightArm": {
+          "pitch": 40,
+          "roll": 18
+        },
+        "leftArm": {
+          "pitch": 40,
+          "roll": -18
+        },
+        "rightLeg": {
+          "pitch": -35
+        },
+        "leftLeg": {
+          "pitch": 20
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "name": "Cozy Gaming",
+  "author": "Modded Vanilla",
+  "description": "Leaning in with a controller for a cozy gaming session!",
+  "uuid": "eb3474a6-b605-53f0-9ce1-d55e2f2b8d7e",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 6,
+    "beginTick": 0,
+    "endTick": 28,
+    "stopTick": 34,
+    "degrees": true,
+    "previewTick": 9,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "InOutSine",
+        "body": {
+          "y": -5.5
+        },
+        "torso": {
+          "pitch": 18
+        },
+        "head": {
+          "pitch": 10
+        },
+        "rightArm": {
+          "pitch": -62,
+          "yaw": -26
+        },
+        "leftArm": {
+          "pitch": -62,
+          "yaw": 26
+        },
+        "rightLeg": {
+          "pitch": -82,
+          "yaw": 12
+        },
+        "leftLeg": {
+          "pitch": -82,
+          "yaw": -12
+        }
+      },
+      {
+        "tick": 14,
+        "easing": "InOutSine",
+        "body": {
+          "y": -5.5
+        },
+        "torso": {
+          "pitch": 22,
+          "roll": -8
+        },
+        "head": {
+          "pitch": 8,
+          "roll": -6
+        },
+        "rightArm": {
+          "pitch": -68,
+          "yaw": -30
+        },
+        "leftArm": {
+          "pitch": -58,
+          "yaw": 24
+        },
+        "rightLeg": {
+          "pitch": -82,
+          "yaw": 12
+        },
+        "leftLeg": {
+          "pitch": -82,
+          "yaw": -12
+        }
+      },
+      {
+        "tick": 22,
+        "easing": "InOutSine",
+        "body": {
+          "y": -5.5
+        },
+        "torso": {
+          "pitch": 22,
+          "roll": 8
+        },
+        "head": {
+          "pitch": 8,
+          "roll": 6
+        },
+        "rightArm": {
+          "pitch": -58,
+          "yaw": -24
+        },
+        "leftArm": {
+          "pitch": -68,
+          "yaw": 30
+        },
+        "rightLeg": {
+          "pitch": -82,
+          "yaw": 12
+        },
+        "leftLeg": {
+          "pitch": -82,
+          "yaw": -12
+        }
+      },
+      {
+        "tick": 28,
+        "easing": "InOutSine",
+        "body": {
+          "y": -5.5
+        },
+        "torso": {
+          "pitch": 18
+        },
+        "head": {
+          "pitch": 10
+        },
+        "rightArm": {
+          "pitch": -62,
+          "yaw": -26
+        },
+        "leftArm": {
+          "pitch": -62,
+          "yaw": 26
+        },
+        "rightLeg": {
+          "pitch": -82,
+          "yaw": 12
+        },
+        "leftLeg": {
+          "pitch": -82,
+          "yaw": -12
+        }
+      }
+    ]
+  }
+}

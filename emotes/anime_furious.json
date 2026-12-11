@@ -1,0 +1,147 @@
+{
+  "name": "Anime Furious",
+  "author": "Modded Vanilla",
+  "description": "Trembling with comical anime fury!",
+  "uuid": "fdd00e61-a354-51ad-9147-8ded35a613c6",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 16,
+    "stopTick": 22,
+    "degrees": true,
+    "previewTick": 5,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "Linear",
+        "body": {
+          "y": -0.5
+        },
+        "torso": {
+          "pitch": 12,
+          "roll": -4
+        },
+        "head": {
+          "pitch": 12,
+          "roll": 6
+        },
+        "rightArm": {
+          "pitch": -35,
+          "roll": 28
+        },
+        "leftArm": {
+          "pitch": -35,
+          "roll": -28
+        },
+        "rightLeg": {
+          "pitch": -18
+        }
+      },
+      {
+        "tick": 4,
+        "easing": "Linear",
+        "body": {
+          "y": 0.4
+        },
+        "torso": {
+          "pitch": 14,
+          "roll": 4
+        },
+        "head": {
+          "pitch": 14,
+          "roll": -6
+        },
+        "rightArm": {
+          "pitch": -42,
+          "roll": 34
+        },
+        "leftArm": {
+          "pitch": -42,
+          "roll": -34
+        },
+        "rightLeg": {
+          "pitch": 0
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "Linear",
+        "body": {
+          "y": -0.5
+        },
+        "torso": {
+          "pitch": 12,
+          "roll": -4
+        },
+        "head": {
+          "pitch": 12,
+          "roll": 6
+        },
+        "rightArm": {
+          "pitch": -35,
+          "roll": 28
+        },
+        "leftArm": {
+          "pitch": -35,
+          "roll": -28
+        },
+        "leftLeg": {
+          "pitch": -18
+        }
+      },
+      {
+        "tick": 12,
+        "easing": "Linear",
+        "body": {
+          "y": 0.4
+        },
+        "torso": {
+          "pitch": 14,
+          "roll": 4
+        },
+        "head": {
+          "pitch": 14,
+          "roll": -6
+        },
+        "rightArm": {
+          "pitch": -42,
+          "roll": 34
+        },
+        "leftArm": {
+          "pitch": -42,
+          "roll": -34
+        },
+        "leftLeg": {
+          "pitch": 0
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "Linear",
+        "body": {
+          "y": -0.5
+        },
+        "torso": {
+          "pitch": 12,
+          "roll": -4
+        },
+        "head": {
+          "pitch": 12,
+          "roll": 6
+        },
+        "rightArm": {
+          "pitch": -35,
+          "roll": 28
+        },
+        "leftArm": {
+          "pitch": -35,
+          "roll": -28
+        },
+        "rightLeg": {
+          "pitch": -18
+        }
+      }
+    ]
+  }
+}

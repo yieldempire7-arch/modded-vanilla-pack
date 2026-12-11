@@ -1,0 +1,93 @@
+{
+  "name": "Book Worm",
+  "author": "Modded Vanilla",
+  "description": "Cozying up with a good book!",
+  "uuid": "23b88891-7d6a-5b8f-aa87-03dd85793884",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 8,
+    "beginTick": 0,
+    "endTick": 36,
+    "stopTick": 42,
+    "degrees": true,
+    "previewTick": 12,
+    "moves": [
+      {
+        "tick": 8,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 8
+        },
+        "head": {
+          "pitch": 28,
+          "yaw": -8
+        },
+        "rightArm": {
+          "pitch": -62,
+          "yaw": -22
+        },
+        "leftArm": {
+          "pitch": -62,
+          "yaw": 22
+        }
+      },
+      {
+        "tick": 20,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 8
+        },
+        "head": {
+          "pitch": 28,
+          "yaw": 8
+        },
+        "rightArm": {
+          "pitch": -62,
+          "yaw": -22
+        },
+        "leftArm": {
+          "pitch": -62,
+          "yaw": 22
+        }
+      },
+      {
+        "tick": 26,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 8
+        },
+        "head": {
+          "pitch": 26,
+          "yaw": 0
+        },
+        "rightArm": {
+          "pitch": -74,
+          "yaw": -5
+        },
+        "leftArm": {
+          "pitch": -62,
+          "yaw": 22
+        }
+      },
+      {
+        "tick": 36,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": 8
+        },
+        "head": {
+          "pitch": 28,
+          "yaw": -8
+        },
+        "rightArm": {
+          "pitch": -62,
+          "yaw": -22
+        },
+        "leftArm": {
+          "pitch": -62,
+          "yaw": 22
+        }
+      }
+    ]
+  }
+}

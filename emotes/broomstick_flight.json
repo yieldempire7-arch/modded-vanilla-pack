@@ -1,0 +1,100 @@
+{
+  "name": "Broomstick Flight",
+  "author": "Modded Vanilla",
+  "description": "Soaring high on a witch's broomstick!",
+  "uuid": "e7a42aa6-a647-531b-8f64-9c5d38057d1f",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 8,
+    "beginTick": 0,
+    "endTick": 32,
+    "stopTick": 38,
+    "degrees": true,
+    "previewTick": 10,
+    "moves": [
+      {
+        "tick": 8,
+        "easing": "InOutSine",
+        "body": {
+          "y": 6.5,
+          "pitch": 16
+        },
+        "head": {
+          "pitch": -14
+        },
+        "rightArm": {
+          "pitch": -68,
+          "yaw": -22
+        },
+        "leftArm": {
+          "pitch": -68,
+          "yaw": 22
+        },
+        "rightLeg": {
+          "pitch": 38,
+          "roll": 12
+        },
+        "leftLeg": {
+          "pitch": 42,
+          "roll": -12
+        }
+      },
+      {
+        "tick": 20,
+        "easing": "InOutSine",
+        "body": {
+          "y": 8.0,
+          "pitch": 12,
+          "roll": 6
+        },
+        "head": {
+          "pitch": -10
+        },
+        "rightArm": {
+          "pitch": -65,
+          "yaw": -22
+        },
+        "leftArm": {
+          "pitch": -65,
+          "yaw": 22
+        },
+        "rightLeg": {
+          "pitch": 45,
+          "roll": 12
+        },
+        "leftLeg": {
+          "pitch": 38,
+          "roll": -12
+        }
+      },
+      {
+        "tick": 32,
+        "easing": "InOutSine",
+        "body": {
+          "y": 6.5,
+          "pitch": 16,
+          "roll": -6
+        },
+        "head": {
+          "pitch": -14
+        },
+        "rightArm": {
+          "pitch": -68,
+          "yaw": -22
+        },
+        "leftArm": {
+          "pitch": -68,
+          "yaw": 22
+        },
+        "rightLeg": {
+          "pitch": 38,
+          "roll": 12
+        },
+        "leftLeg": {
+          "pitch": 42,
+          "roll": -12
+        }
+      }
+    ]
+  }
+}

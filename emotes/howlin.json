@@ -1,0 +1,101 @@
+{
+  "name": "Howlin",
+  "author": "Modded Vanilla",
+  "description": "Awoooo!! Howl up at the moon!",
+  "uuid": "d5c2b142-1fe6-5c91-a20a-b883b12746b2",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 38,
+    "stopTick": 44,
+    "degrees": true,
+    "previewTick": 12,
+    "moves": [
+      {
+        "tick": 8,
+        "easing": "InOutSine",
+        "body": {
+          "y": -1.5
+        },
+        "torso": {
+          "pitch": 18
+        },
+        "head": {
+          "pitch": 15
+        },
+        "rightArm": {
+          "pitch": -25,
+          "roll": 18
+        },
+        "leftArm": {
+          "pitch": -25,
+          "roll": -18
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "OutBack",
+        "body": {
+          "y": 0.5
+        },
+        "torso": {
+          "pitch": -22
+        },
+        "head": {
+          "pitch": -68
+        },
+        "rightArm": {
+          "pitch": 25,
+          "roll": 55
+        },
+        "leftArm": {
+          "pitch": 25,
+          "roll": -55
+        }
+      },
+      {
+        "tick": 32,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.5
+        },
+        "torso": {
+          "pitch": -20
+        },
+        "head": {
+          "pitch": -65
+        },
+        "rightArm": {
+          "pitch": 20,
+          "roll": 50
+        },
+        "leftArm": {
+          "pitch": 20,
+          "roll": -50
+        }
+      },
+      {
+        "tick": 38,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0
+        },
+        "torso": {
+          "pitch": 0
+        },
+        "head": {
+          "pitch": 0
+        },
+        "rightArm": {
+          "pitch": 0,
+          "roll": 0
+        },
+        "leftArm": {
+          "pitch": 0,
+          "roll": 0
+        }
+      }
+    ]
+  }
+}

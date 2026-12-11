@@ -1,0 +1,98 @@
+{
+  "name": "Worship",
+  "author": "Modded Vanilla",
+  "description": "We're not worthy!! Comedic rhythmic bowing worship.",
+  "uuid": "29fb0118-3e37-5d10-84f9-8d3f55ac5852",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 6,
+    "beginTick": 0,
+    "endTick": 24,
+    "stopTick": 30,
+    "degrees": true,
+    "previewTick": 8,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "InOutSine",
+        "body": {
+          "y": -5.5
+        },
+        "torso": {
+          "pitch": 10
+        },
+        "head": {
+          "pitch": -20
+        },
+        "rightArm": {
+          "pitch": -145,
+          "roll": 15
+        },
+        "leftArm": {
+          "pitch": -145,
+          "roll": -15
+        },
+        "rightLeg": {
+          "pitch": -82
+        },
+        "leftLeg": {
+          "pitch": -82
+        }
+      },
+      {
+        "tick": 14,
+        "easing": "InOutSine",
+        "body": {
+          "y": -6.5
+        },
+        "torso": {
+          "pitch": 62
+        },
+        "head": {
+          "pitch": 35
+        },
+        "rightArm": {
+          "pitch": -95,
+          "roll": 10
+        },
+        "leftArm": {
+          "pitch": -95,
+          "roll": -10
+        },
+        "rightLeg": {
+          "pitch": -82
+        },
+        "leftLeg": {
+          "pitch": -82
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "InOutSine",
+        "body": {
+          "y": -5.5
+        },
+        "torso": {
+          "pitch": 10
+        },
+        "head": {
+          "pitch": -20
+        },
+        "rightArm": {
+          "pitch": -145,
+          "roll": 15
+        },
+        "leftArm": {
+          "pitch": -145,
+          "roll": -15
+        },
+        "rightLeg": {
+          "pitch": -82
+        },
+        "leftLeg": {
+          "pitch": -82
+        }
+      }
+    ]
+  }
+}

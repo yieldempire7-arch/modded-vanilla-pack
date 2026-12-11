@@ -1,0 +1,81 @@
+{
+  "name": "Boba Sip",
+  "author": "Modded Vanilla",
+  "description": "Sipping a delicious boba tea!",
+  "uuid": "af1550c9-6998-5052-b652-8261ece94694",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 8,
+    "beginTick": 0,
+    "endTick": 32,
+    "stopTick": 38,
+    "degrees": true,
+    "previewTick": 10,
+    "moves": [
+      {
+        "tick": 8,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": 12,
+          "roll": 5
+        },
+        "rightArm": {
+          "pitch": -95,
+          "yaw": -32
+        },
+        "leftArm": {
+          "pitch": -92,
+          "yaw": 32
+        }
+      },
+      {
+        "tick": 18,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": 6,
+          "roll": -4
+        },
+        "rightArm": {
+          "pitch": -102,
+          "yaw": -34
+        },
+        "leftArm": {
+          "pitch": -98,
+          "yaw": 34
+        }
+      },
+      {
+        "tick": 26,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": -6,
+          "roll": 6
+        },
+        "rightArm": {
+          "pitch": -75,
+          "yaw": -24
+        },
+        "leftArm": {
+          "pitch": -75,
+          "yaw": 24
+        }
+      },
+      {
+        "tick": 32,
+        "easing": "InOutSine",
+        "head": {
+          "pitch": 12,
+          "roll": 5
+        },
+        "rightArm": {
+          "pitch": -95,
+          "yaw": -32
+        },
+        "leftArm": {
+          "pitch": -92,
+          "yaw": 32
+        }
+      }
+    ]
+  }
+}

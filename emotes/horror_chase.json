@@ -1,0 +1,101 @@
+{
+  "name": "Horror Chase",
+  "author": "Modded Vanilla",
+  "description": "Frantic panic sprint looking over your shoulder!",
+  "uuid": "67b2439f-2417-5e18-9eba-bf34a0303508",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 16,
+    "stopTick": 22,
+    "degrees": true,
+    "previewTick": 5,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.8
+        },
+        "torso": {
+          "pitch": 24
+        },
+        "head": {
+          "yaw": 55,
+          "pitch": -8
+        },
+        "rightArm": {
+          "pitch": -115,
+          "roll": 35
+        },
+        "leftArm": {
+          "pitch": -80,
+          "roll": -40
+        },
+        "rightLeg": {
+          "pitch": -55
+        },
+        "leftLeg": {
+          "pitch": 50
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.8
+        },
+        "torso": {
+          "pitch": 24
+        },
+        "head": {
+          "yaw": -55,
+          "pitch": -8
+        },
+        "rightArm": {
+          "pitch": -80,
+          "roll": 40
+        },
+        "leftArm": {
+          "pitch": -115,
+          "roll": -35
+        },
+        "rightLeg": {
+          "pitch": 50
+        },
+        "leftLeg": {
+          "pitch": -55
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.8
+        },
+        "torso": {
+          "pitch": 24
+        },
+        "head": {
+          "yaw": 55,
+          "pitch": -8
+        },
+        "rightArm": {
+          "pitch": -115,
+          "roll": 35
+        },
+        "leftArm": {
+          "pitch": -80,
+          "roll": -40
+        },
+        "rightLeg": {
+          "pitch": -55
+        },
+        "leftLeg": {
+          "pitch": 50
+        }
+      }
+    ]
+  }
+}
