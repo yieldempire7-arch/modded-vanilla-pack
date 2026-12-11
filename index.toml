@@ -14,7 +14,7 @@ hash = "f4460521e10b2809520e67424a18a30a2e8df92ac3b691826496a4dcaae70820"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "37a21a21bc746a7ad4fde8067e4b57b393c748ad939565084f32646325df1bc6"
+hash = "b15c662f7126f7a9e7b6e8bb7518e35524319c371f3d5286b08449eaccf63181"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -1837,7 +1837,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "02fa1cb8f79a782bcd15d90d95d3340d86b48c02fb54c85ab0894beeff85e4c2"
+hash = "91da729fab6c789ac0b8198907750125ec639e551bb4eedb0d95ab6e35a86596"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
