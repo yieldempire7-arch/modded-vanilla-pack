@@ -2015,6 +2015,11 @@ file = "mods/effective-restock_1.0.0_fabric_26.2.jar"
 hash = "dc3446d462da37b4cdacc46cce9db6167e7cc81aa748015ca52ede1d513bb910"
 
 [[files]]
+file = "mods/emotecraft.pw.toml"
+hash = "68a7d2befb562731053ae9e0757cec18b74d39749f92153fa8ea0348305e7f62"
+metafile = true
+
+[[files]]
 file = "mods/emvfabric-26.2-1.0.0.jar"
 hash = "ddd7e2b9d2797497daa9a5efe099aefaa903f533390bca1af4650f083f46395e"
 
@@ -2479,6 +2484,11 @@ hash = "0b7f751680c20dbdcaff4887be03b38cb04bf9ccffe36f909a200465098e4adf"
 [[files]]
 file = "mods/placeholder-api-3.1.0-beta.1+26.2.pw.toml"
 hash = "2bb411b21305e1b43bf369cd10bc40726e7e205983246757a4ac66643b29f397"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-library.pw.toml"
+hash = "201f2a7a86ff43555627b411ca4f7bd0718cc784c4ea2a3f616bb7e77ba41ef6"
 metafile = true
 
 [[files]]
