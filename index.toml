@@ -398,7 +398,7 @@ hash = "07ad4ad48d524e4fa13cccff9875182e8f21cb0a2d08b997f852d137f509ab02"
 
 [[files]]
 file = "config/enderscape.json5"
-hash = "a4506d3607141ed706769dde7e5bd908a0f157ccc64e1fb52fe070863910dc1c"
+hash = "0397efe0ec6de5560bc6ed8f8956feca00d69bc48acd415fe9794828c9a019f4"
 
 [[files]]
 file = "config/entity_model_features.json"
@@ -678,7 +678,7 @@ hash = "3ca4af27f8cbc1d0274667e806a2cae3e4e08495bd6b0728a32d033f9375f55e"
 
 [[files]]
 file = "config/liteminer/liteminer-common.toml"
-hash = "254374d02b9804a66453c32adea051d30d706b9aee642453374d29d3f6ca9d91"
+hash = "febe8b7713d6665129661d23d4e6086e7c954888c2b57c61e7222e219f97b67f"
 
 [[files]]
 file = "config/lithium.properties"
@@ -710,7 +710,7 @@ hash = "ed97c889f58f3bc04ab234e038ad5755622ad1774e7a7b735430cb4e5855a36f"
 
 [[files]]
 file = "config/modded_vanilla_rp_order.json"
-hash = "535859543728af7e4b846404eb7d8593b223e9ed17ea6eaf021644b9edf251a5"
+hash = "e6a2eb016e5a7f1c93f6594fcd5215ba7bcd501c060d91f20419c27434aa97fb"
 
 [[files]]
 file = "config/modmenu.json"
@@ -934,7 +934,7 @@ hash = "22452862fba7d0dc8cb33d1b197f9d971dd4c1ca439287391e72d1013b2e3812"
 
 [[files]]
 file = "config/supplementaries-common.json"
-hash = "2e28f42963188a90db93909c75928c986345103472b3ac227ab3048dac319416"
+hash = "ae077a8d039c0ade6dc7cafcea11f870c3ea70c5060bf240e35cc14a748ba204"
 
 [[files]]
 file = "config/swampier_swamps/Client.json5"
@@ -3495,7 +3495,7 @@ hash = "56838f6aee9a174d234e522fcab5ba99939ca8a8fb704795b22f40a08fdc9665"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.9.3.zip.txt"
-hash = "c18b53c0217af4d9b30ce10dbf92a8cf69065ce569108561bfb0bbfe7bfc89fc"
+hash = "40ef5cf17b66fd4e80799b7c708b00801d0780366fe2d73af34c3ca69c1cbfc6"
 
 [[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.9.3.zip"
@@ -3503,7 +3503,7 @@ hash = "26fe5b1fe776786d192316dbe8bc6476a85797ae4705f53e2725e2fdf3c6a7a3"
 
 [[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.9.3.zip.txt"
-hash = "c18b53c0217af4d9b30ce10dbf92a8cf69065ce569108561bfb0bbfe7bfc89fc"
+hash = "40ef5cf17b66fd4e80799b7c708b00801d0780366fe2d73af34c3ca69c1cbfc6"
 
 [[files]]
 file = "shaderpacks/Mellow v3.4.1.zip"
