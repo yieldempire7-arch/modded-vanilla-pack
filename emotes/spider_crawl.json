@@ -4,7 +4,7 @@
   "description": "Creepy all-fours spider crawl!",
   "uuid": "3b2f84fb-a7d3-559f-9613-f38593c744f2",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 4,
     "beginTick": 0,
     "endTick": 20,
@@ -16,7 +16,7 @@
         "tick": 4,
         "easing": "InOutSine",
         "body": {
-          "pitch": 78,
+          "pitch": -78,
           "y": -9.5
         },
         "head": {
@@ -43,7 +43,7 @@
         "tick": 12,
         "easing": "InOutSine",
         "body": {
-          "pitch": 78,
+          "pitch": -78,
           "y": -9.5
         },
         "head": {
@@ -70,7 +70,7 @@
         "tick": 20,
         "easing": "InOutSine",
         "body": {
-          "pitch": 78,
+          "pitch": -78,
           "y": -9.5
         },
         "head": {

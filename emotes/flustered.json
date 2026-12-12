@@ -4,7 +4,7 @@
   "description": "Frantically waving hands by your cheeks in flustered panic!",
   "uuid": "dda39b1a-70d9-574a-a570-b22a75748255",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 4,
     "beginTick": 0,
     "endTick": 24,

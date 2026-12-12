@@ -4,7 +4,7 @@
   "description": "Casual sheepish ear scratch.",
   "uuid": "6e3f3015-a4b0-5d7e-b7c0-958b833e194a",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 28,

@@ -4,7 +4,7 @@
   "description": "Leaning in with a controller for a cozy gaming session!",
   "uuid": "eb3474a6-b605-53f0-9ce1-d55e2f2b8d7e",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 6,
     "beginTick": 0,
     "endTick": 28,
@@ -19,7 +19,7 @@
           "y": -5.5
         },
         "torso": {
-          "pitch": 18
+          "pitch": -18
         },
         "head": {
           "pitch": 10
@@ -48,7 +48,7 @@
           "y": -5.5
         },
         "torso": {
-          "pitch": 22,
+          "pitch": -22,
           "roll": -8
         },
         "head": {
@@ -79,7 +79,7 @@
           "y": -5.5
         },
         "torso": {
-          "pitch": 22,
+          "pitch": -22,
           "roll": 8
         },
         "head": {
@@ -110,7 +110,7 @@
           "y": -5.5
         },
         "torso": {
-          "pitch": 18
+          "pitch": -18
         },
         "head": {
           "pitch": 10

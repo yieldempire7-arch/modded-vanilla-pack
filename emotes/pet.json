@@ -4,7 +4,7 @@
   "description": "Gentle affectionate head pats!",
   "uuid": "9712b422-ad91-5a2f-8fd3-c66abcb7e87f",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 6,
     "beginTick": 0,
     "endTick": 24,
@@ -16,7 +16,7 @@
         "tick": 6,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 14
+          "pitch": -14
         },
         "head": {
           "pitch": 10,
@@ -31,7 +31,7 @@
         "tick": 12,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 16
+          "pitch": -16
         },
         "head": {
           "pitch": 12,
@@ -46,7 +46,7 @@
         "tick": 18,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 14
+          "pitch": -14
         },
         "head": {
           "pitch": 10,
@@ -61,7 +61,7 @@
         "tick": 24,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 16
+          "pitch": -16
         },
         "head": {
           "pitch": 12,

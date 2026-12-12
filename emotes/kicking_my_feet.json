@@ -4,7 +4,7 @@
   "description": "Lying on your belly kicking your feet happily!",
   "uuid": "62ecce1e-d1a3-5ac7-bb5d-0d967a0a6f1e",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 6,
     "beginTick": 0,
     "endTick": 22,
@@ -16,7 +16,7 @@
         "tick": 6,
         "easing": "InOutSine",
         "body": {
-          "pitch": 82,
+          "pitch": -82,
           "y": -11
         },
         "head": {
@@ -41,7 +41,7 @@
         "tick": 14,
         "easing": "InOutSine",
         "body": {
-          "pitch": 82,
+          "pitch": -82,
           "y": -11
         },
         "head": {
@@ -67,7 +67,7 @@
         "tick": 22,
         "easing": "InOutSine",
         "body": {
-          "pitch": 82,
+          "pitch": -82,
           "y": -11
         },
         "head": {

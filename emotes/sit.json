@@ -4,7 +4,7 @@
   "description": "Relax and take a seat!",
   "uuid": "da9c2143-9c15-58db-88f8-b857da21560d",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 8,
     "beginTick": 0,
     "endTick": 24,
@@ -19,7 +19,7 @@
           "y": -6.0
         },
         "torso": {
-          "pitch": 4
+          "pitch": -4
         },
         "rightArm": {
           "pitch": -28,
@@ -45,7 +45,7 @@
           "y": -6.0
         },
         "torso": {
-          "pitch": 4
+          "pitch": -4
         },
         "rightArm": {
           "pitch": -28,

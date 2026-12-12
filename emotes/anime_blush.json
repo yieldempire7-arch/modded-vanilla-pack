@@ -4,7 +4,7 @@
   "description": "Shy \ud83d\udc49\ud83d\udc48 poking fingers together!",
   "uuid": "48717a93-7653-5ddc-8c44-dc89ad87945c",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 6,
     "beginTick": 0,
     "endTick": 28,
@@ -16,7 +16,7 @@
         "tick": 6,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 8
+          "pitch": -8
         },
         "head": {
           "pitch": 18,
@@ -41,7 +41,7 @@
         "tick": 14,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 8
+          "pitch": -8
         },
         "head": {
           "pitch": 20,
@@ -66,7 +66,7 @@
         "tick": 28,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 8
+          "pitch": -8
         },
         "head": {
           "pitch": 18,

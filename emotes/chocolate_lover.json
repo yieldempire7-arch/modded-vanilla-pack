@@ -4,7 +4,7 @@
   "description": "Savoring sweet chocolate with happy wiggles!",
   "uuid": "83f2c77e-e314-5a62-a9c1-30e96d5962a1",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 6,
     "beginTick": 0,
     "endTick": 28,

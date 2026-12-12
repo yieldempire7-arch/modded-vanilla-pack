@@ -4,7 +4,7 @@
   "description": "Boop! Gentle playful nose boop.",
   "uuid": "c51b4193-ab9d-5218-bdbd-7137c0643a19",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 24,
@@ -16,7 +16,7 @@
         "tick": 6,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 12
+          "pitch": -12
         },
         "head": {
           "roll": 10
@@ -30,7 +30,7 @@
         "tick": 11,
         "easing": "OutBack",
         "torso": {
-          "pitch": 18
+          "pitch": -18
         },
         "head": {
           "roll": 12
@@ -44,7 +44,7 @@
         "tick": 16,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 10
+          "pitch": -10
         },
         "head": {
           "roll": 8

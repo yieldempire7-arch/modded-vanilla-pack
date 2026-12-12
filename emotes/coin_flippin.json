@@ -4,7 +4,7 @@
   "description": "Cool casual repeated coin flipping!",
   "uuid": "329b6801-040c-5980-a051-65cc0e866bb0",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 22,

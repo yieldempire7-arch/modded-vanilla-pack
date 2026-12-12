@@ -4,7 +4,7 @@
   "description": "Smooth groovy roller-skating glide!",
   "uuid": "24c8ba70-a81d-50f2-91a5-f242e4db8799",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 28,
@@ -16,7 +16,7 @@
         "tick": 0,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 14,
+          "pitch": -14,
           "roll": -12
         },
         "head": {
@@ -43,7 +43,7 @@
         "tick": 14,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 14,
+          "pitch": -14,
           "roll": 12
         },
         "head": {
@@ -70,7 +70,7 @@
         "tick": 28,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 14,
+          "pitch": -14,
           "roll": -12
         },
         "head": {

@@ -4,7 +4,7 @@
   "description": "Hit a crisp dramatic dab!",
   "uuid": "8af077cb-283b-531d-8a05-f53df1f9612e",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 24,
@@ -16,7 +16,7 @@
         "tick": 6,
         "easing": "OutExpo",
         "torso": {
-          "pitch": 12,
+          "pitch": -12,
           "yaw": -18
         },
         "head": {
@@ -39,7 +39,7 @@
         "tick": 18,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 12,
+          "pitch": -12,
           "yaw": -18
         },
         "head": {

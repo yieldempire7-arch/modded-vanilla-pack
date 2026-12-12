@@ -4,7 +4,7 @@
   "description": "Friendly cheerful wave!",
   "uuid": "53c26e20-4bb5-53a2-9255-bdcd0ff83542",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 28,

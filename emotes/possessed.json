@@ -4,7 +4,7 @@
   "description": "Unnatural levitating possessed twitching!",
   "uuid": "68b050c4-cc9e-53d4-914a-2f3830762427",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 6,
     "beginTick": 0,
     "endTick": 24,
@@ -17,7 +17,7 @@
         "easing": "InOutSine",
         "body": {
           "y": 5.0,
-          "pitch": -18
+          "pitch": 18
         },
         "head": {
           "pitch": -55,
@@ -45,7 +45,7 @@
         "easing": "Linear",
         "body": {
           "y": 5.6,
-          "pitch": -22
+          "pitch": 22
         },
         "head": {
           "pitch": -60,
@@ -65,7 +65,7 @@
         "easing": "InOutSine",
         "body": {
           "y": 4.8,
-          "pitch": -16
+          "pitch": 16
         },
         "head": {
           "pitch": -50,
@@ -85,7 +85,7 @@
         "easing": "InOutSine",
         "body": {
           "y": 5.0,
-          "pitch": -18
+          "pitch": 18
         },
         "head": {
           "pitch": -55,

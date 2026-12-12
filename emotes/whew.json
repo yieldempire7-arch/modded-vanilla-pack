@@ -4,7 +4,7 @@
   "description": "Wipe the sweat off your brow \u2014 close one!",
   "uuid": "9a150eeb-bbea-51db-90b0-527ca17fafbf",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 30,
@@ -20,7 +20,7 @@
           "yaw": -10
         },
         "torso": {
-          "pitch": 6
+          "pitch": -6
         },
         "rightArm": {
           "pitch": -128,
@@ -36,7 +36,7 @@
           "yaw": 12
         },
         "torso": {
-          "pitch": 14
+          "pitch": -14
         },
         "rightArm": {
           "pitch": -115,
@@ -52,7 +52,7 @@
           "yaw": 0
         },
         "torso": {
-          "pitch": 10
+          "pitch": -10
         },
         "rightArm": {
           "pitch": -20,

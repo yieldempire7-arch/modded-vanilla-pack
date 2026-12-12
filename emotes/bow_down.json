@@ -4,7 +4,7 @@
   "description": "A respectful formal bow.",
   "uuid": "1a7eb7b6-6141-5867-a8a7-f1284e65e84a",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 34,
@@ -16,7 +16,7 @@
         "tick": 10,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 48
+          "pitch": -48
         },
         "head": {
           "pitch": 25
@@ -34,7 +34,7 @@
         "tick": 24,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 48
+          "pitch": -48
         },
         "head": {
           "pitch": 25

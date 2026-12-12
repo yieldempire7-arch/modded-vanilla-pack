@@ -4,7 +4,7 @@
   "description": "Tactical kneel scanning the horizon.",
   "uuid": "4504ff94-a644-5f7d-9b36-8989bec161a5",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 8,
     "beginTick": 0,
     "endTick": 36,
@@ -19,7 +19,7 @@
           "y": -4.5
         },
         "torso": {
-          "pitch": 12
+          "pitch": -12
         },
         "head": {
           "yaw": -22,
@@ -48,7 +48,7 @@
           "y": -4.5
         },
         "torso": {
-          "pitch": 12
+          "pitch": -12
         },
         "head": {
           "yaw": 22,
@@ -77,7 +77,7 @@
           "y": -4.5
         },
         "torso": {
-          "pitch": 12
+          "pitch": -12
         },
         "head": {
           "yaw": -22,

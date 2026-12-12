@@ -4,7 +4,7 @@
   "description": "Ta-da!! Dazzling sparkle reveal pose!",
   "uuid": "b6982266-2ca9-5a33-bc0a-2b2677d53e89",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 32,
@@ -16,7 +16,7 @@
         "tick": 8,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 8
+          "pitch": -8
         },
         "head": {
           "pitch": 14
@@ -37,7 +37,7 @@
           "y": 1.2
         },
         "torso": {
-          "pitch": -10
+          "pitch": 10
         },
         "head": {
           "pitch": -12,
@@ -59,7 +59,7 @@
           "y": 0.5
         },
         "torso": {
-          "pitch": -8
+          "pitch": 8
         },
         "head": {
           "pitch": -10,

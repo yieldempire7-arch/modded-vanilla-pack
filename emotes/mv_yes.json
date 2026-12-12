@@ -4,7 +4,7 @@
   "description": "Enthusiastic yes nod and fist pump!",
   "uuid": "d028e64d-e93e-5b6f-90c0-1492116fba5f",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 24,

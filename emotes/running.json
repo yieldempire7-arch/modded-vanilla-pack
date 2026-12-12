@@ -4,7 +4,7 @@
   "description": "Energetic athletic run!",
   "uuid": "4d8bcd09-153b-532a-9d9b-6a0f11a24ee1",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 16,
@@ -19,7 +19,7 @@
           "y": 0.6
         },
         "torso": {
-          "pitch": 16
+          "pitch": -16
         },
         "head": {
           "pitch": -8
@@ -44,7 +44,7 @@
           "y": 0.6
         },
         "torso": {
-          "pitch": 16
+          "pitch": -16
         },
         "head": {
           "pitch": -8
@@ -69,7 +69,7 @@
           "y": 0.6
         },
         "torso": {
-          "pitch": 16
+          "pitch": -16
         },
         "head": {
           "pitch": -8

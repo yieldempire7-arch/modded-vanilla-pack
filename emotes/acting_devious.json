@@ -1,91 +1,103 @@
 {
   "name": "Acting Devious",
   "author": "Modded Vanilla",
-  "description": "Rubbing hands together with a devious scheme!",
+  "description": "Hunched forward rubbing hands together with a devious scheme!",
   "uuid": "3f0d2c0c-959d-55a6-8396-312ddcd69964",
   "emote": {
-    "isLoop": "true",
-    "returnTick": 6,
+    "isLoop": true,
+    "returnTick": 4,
     "beginTick": 0,
-    "endTick": 24,
-    "stopTick": 30,
+    "endTick": 20,
+    "stopTick": 26,
     "degrees": true,
-    "previewTick": 8,
+    "previewTick": 6,
     "moves": [
       {
-        "tick": 6,
+        "tick": 4,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 20
+          "pitch": -22,
+          "yaw": -5
+        },
+        "head": {
+          "pitch": 12,
+          "yaw": -10
+        },
+        "rightArm": {
+          "pitch": -76,
+          "yaw": -42,
+          "roll": -6
+        },
+        "leftArm": {
+          "pitch": -62,
+          "yaw": 40,
+          "roll": 6
+        }
+      },
+      {
+        "tick": 9,
+        "easing": "InOutSine",
+        "torso": {
+          "pitch": -24,
+          "yaw": 5
         },
         "head": {
           "pitch": 14,
-          "yaw": -12
+          "yaw": 10
         },
         "rightArm": {
-          "pitch": -72,
-          "yaw": -38
+          "pitch": -62,
+          "yaw": -40,
+          "roll": -6
         },
         "leftArm": {
-          "pitch": -64,
-          "yaw": 38
+          "pitch": -76,
+          "yaw": 42,
+          "roll": 6
         }
       },
       {
-        "tick": 12,
+        "tick": 14,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 22
+          "pitch": -22,
+          "yaw": -5
         },
         "head": {
-          "pitch": 16,
-          "yaw": 12
+          "pitch": 12,
+          "yaw": -10
         },
         "rightArm": {
-          "pitch": -64,
-          "yaw": -38
+          "pitch": -76,
+          "yaw": -42,
+          "roll": -6
         },
         "leftArm": {
-          "pitch": -72,
-          "yaw": 38
+          "pitch": -62,
+          "yaw": 40,
+          "roll": 6
         }
       },
       {
-        "tick": 18,
+        "tick": 20,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 20
+          "pitch": -24,
+          "yaw": 5
         },
         "head": {
           "pitch": 14,
-          "yaw": -12
+          "yaw": 10
         },
         "rightArm": {
-          "pitch": -72,
-          "yaw": -38
+          "pitch": -62,
+          "yaw": -40,
+          "roll": -6
         },
         "leftArm": {
-          "pitch": -64,
-          "yaw": 38
-        }
-      },
-      {
-        "tick": 24,
-        "easing": "InOutSine",
-        "torso": {
-          "pitch": 22
-        },
-        "head": {
-          "pitch": 16,
-          "yaw": 12
-        },
-        "rightArm": {
-          "pitch": -64,
-          "yaw": -38
-        },
-        "leftArm": {
-          "pitch": -72,
-          "yaw": 38
+          "pitch": -76,
+          "yaw": 42,
+          "roll": 6
         }
       }
     ]

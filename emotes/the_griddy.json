@@ -4,7 +4,7 @@
   "description": "Hit the Griddy with heel taps and B-eyes!",
   "uuid": "ad716213-84b2-5cde-8c9f-b2b384a62bd9",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 24,
@@ -19,7 +19,7 @@
           "y": 0.6
         },
         "torso": {
-          "pitch": 15
+          "pitch": -15
         },
         "head": {
           "pitch": -8
@@ -46,7 +46,7 @@
           "y": -0.8
         },
         "torso": {
-          "pitch": 18
+          "pitch": -18
         },
         "head": {
           "pitch": -10
@@ -73,7 +73,7 @@
           "y": 0.6
         },
         "torso": {
-          "pitch": 15
+          "pitch": -15
         },
         "head": {
           "pitch": -8
@@ -102,7 +102,7 @@
           "y": -0.8
         },
         "torso": {
-          "pitch": 18
+          "pitch": -18
         },
         "head": {
           "pitch": -10
@@ -131,7 +131,7 @@
           "y": 0.6
         },
         "torso": {
-          "pitch": 15
+          "pitch": -15
         },
         "head": {
           "pitch": -8

@@ -1,10 +1,10 @@
 {
   "name": "Cat Cuddle",
   "author": "Modded Vanilla",
-  "description": "Gently cradling and swaying with a cozy cat!",
+  "description": "Gently cradling and swaying with a cozy baby cat!",
   "uuid": "dded7e1e-c7da-5e28-9f5c-0224d12fab4b",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 6,
     "beginTick": 0,
     "endTick": 32,
@@ -17,7 +17,7 @@
         "easing": "InOutSine",
         "torso": {
           "roll": -6,
-          "pitch": 8
+          "pitch": -8
         },
         "head": {
           "pitch": 22,
@@ -25,11 +25,11 @@
         },
         "rightArm": {
           "pitch": -72,
-          "yaw": -40
+          "yaw": -42
         },
         "leftArm": {
           "pitch": -68,
-          "yaw": 40
+          "yaw": 42
         }
       },
       {
@@ -37,7 +37,7 @@
         "easing": "InOutSine",
         "torso": {
           "roll": 6,
-          "pitch": 8
+          "pitch": -8
         },
         "head": {
           "pitch": 22,
@@ -45,11 +45,11 @@
         },
         "rightArm": {
           "pitch": -68,
-          "yaw": -40
+          "yaw": -42
         },
         "leftArm": {
           "pitch": -72,
-          "yaw": 40
+          "yaw": 42
         }
       },
       {
@@ -57,7 +57,7 @@
         "easing": "InOutSine",
         "torso": {
           "roll": -6,
-          "pitch": 8
+          "pitch": -8
         },
         "head": {
           "pitch": 22,
@@ -65,11 +65,11 @@
         },
         "rightArm": {
           "pitch": -72,
-          "yaw": -40
+          "yaw": -42
         },
         "leftArm": {
           "pitch": -68,
-          "yaw": 40
+          "yaw": 42
         }
       }
     ]

@@ -4,7 +4,7 @@
   "description": "Soaring high on a witch's broomstick!",
   "uuid": "e7a42aa6-a647-531b-8f64-9c5d38057d1f",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 8,
     "beginTick": 0,
     "endTick": 32,
@@ -17,7 +17,7 @@
         "easing": "InOutSine",
         "body": {
           "y": 6.5,
-          "pitch": 16
+          "pitch": -16
         },
         "head": {
           "pitch": -14
@@ -44,7 +44,7 @@
         "easing": "InOutSine",
         "body": {
           "y": 8.0,
-          "pitch": 12,
+          "pitch": -12,
           "roll": 6
         },
         "head": {
@@ -72,7 +72,7 @@
         "easing": "InOutSine",
         "body": {
           "y": 6.5,
-          "pitch": 16,
+          "pitch": -16,
           "roll": -6
         },
         "head": {

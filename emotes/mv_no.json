@@ -4,7 +4,7 @@
   "description": "Firm head shake and waving no!",
   "uuid": "074137d0-7464-5915-bb56-3cb3927de0f4",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 26,

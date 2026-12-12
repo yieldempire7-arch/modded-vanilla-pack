@@ -4,7 +4,7 @@
   "description": "Tuck everything in and become a cozy loaf.",
   "uuid": "d092228a-97d6-5579-a95e-8beab5de2f43",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 8,
     "beginTick": 0,
     "endTick": 28,
@@ -17,7 +17,7 @@
         "easing": "InOutSine",
         "body": {
           "y": -7.5,
-          "pitch": 18
+          "pitch": -18
         },
         "head": {
           "pitch": -14
@@ -44,7 +44,7 @@
         "easing": "InOutSine",
         "body": {
           "y": -7.8,
-          "pitch": 20
+          "pitch": -20
         },
         "head": {
           "pitch": -10,
@@ -72,7 +72,7 @@
         "easing": "InOutSine",
         "body": {
           "y": -7.5,
-          "pitch": 18
+          "pitch": -18
         },
         "head": {
           "pitch": -14,

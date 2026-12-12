@@ -4,7 +4,7 @@
   "description": "Dramatically flop flat onto the ground.",
   "uuid": "0c281037-1b84-5701-abc1-559d954257ad",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 10,
     "beginTick": 0,
     "endTick": 26,
@@ -16,7 +16,7 @@
         "tick": 4,
         "easing": "InQuad",
         "body": {
-          "pitch": 20,
+          "pitch": -20,
           "y": 1
         },
         "rightArm": {
@@ -30,7 +30,7 @@
         "tick": 10,
         "easing": "OutBounce",
         "body": {
-          "pitch": 88,
+          "pitch": -88,
           "y": -11.5
         },
         "head": {
@@ -56,7 +56,7 @@
         "tick": 26,
         "easing": "Linear",
         "body": {
-          "pitch": 88,
+          "pitch": -88,
           "y": -11.5
         },
         "head": {

@@ -4,7 +4,7 @@
   "description": "Bouncy joyful clapping!",
   "uuid": "f3d61942-af17-55d8-8f0e-029cb78d44d6",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 16,

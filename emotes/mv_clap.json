@@ -4,7 +4,7 @@
   "description": "Classic friendly applause!",
   "uuid": "4ebc85f4-fc79-57a7-a8cc-34b2d8065835",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 16,

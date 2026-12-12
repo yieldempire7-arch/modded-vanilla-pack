@@ -4,7 +4,7 @@
   "description": "Sit criss-cross applesauce!",
   "uuid": "5e6d9e70-ac52-53c1-95b2-1d8b07cb3081",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 8,
     "beginTick": 0,
     "endTick": 30,
@@ -19,7 +19,7 @@
           "y": -7.5
         },
         "torso": {
-          "pitch": 4
+          "pitch": -4
         },
         "head": {
           "pitch": 2
@@ -52,7 +52,7 @@
           "y": -7.5
         },
         "torso": {
-          "pitch": 4
+          "pitch": -4
         },
         "head": {
           "pitch": 2

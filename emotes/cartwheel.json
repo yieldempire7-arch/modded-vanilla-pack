@@ -4,7 +4,7 @@
   "description": "Full 360-degree cartwheel!",
   "uuid": "d519cf03-6abe-5ba8-90ee-b3aae245a612",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 26,

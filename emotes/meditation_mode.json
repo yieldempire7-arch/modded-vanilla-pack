@@ -4,7 +4,7 @@
   "description": "Levitate peacefully in serene meditation.",
   "uuid": "89deff19-17d2-595d-a3ca-2e9844c236bf",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 10,
     "beginTick": 0,
     "endTick": 40,

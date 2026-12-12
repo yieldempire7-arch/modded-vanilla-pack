@@ -4,7 +4,7 @@
   "description": "High-energy hardstyle stomping & pumping!",
   "uuid": "3d256c1a-15fb-5df4-969c-7bad8547b680",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 16,
@@ -19,7 +19,7 @@
           "y": 1.2
         },
         "torso": {
-          "pitch": 10,
+          "pitch": -10,
           "yaw": -12
         },
         "head": {
@@ -47,7 +47,7 @@
           "y": -1.0
         },
         "torso": {
-          "pitch": 6,
+          "pitch": -6,
           "yaw": 0
         },
         "head": {
@@ -75,7 +75,7 @@
           "y": 1.2
         },
         "torso": {
-          "pitch": 10,
+          "pitch": -10,
           "yaw": 12
         },
         "head": {
@@ -103,7 +103,7 @@
           "y": -1.0
         },
         "torso": {
-          "pitch": 6,
+          "pitch": -6,
           "yaw": 0
         },
         "head": {
@@ -131,7 +131,7 @@
           "y": 1.2
         },
         "torso": {
-          "pitch": 10,
+          "pitch": -10,
           "yaw": -12
         },
         "head": {

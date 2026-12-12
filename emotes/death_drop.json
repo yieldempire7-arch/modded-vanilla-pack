@@ -4,7 +4,7 @@
   "description": "Fierce vogue pose into a dramatic death drop!",
   "uuid": "44be5bea-9a1a-5cb7-860c-39e53acd7f0b",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 13,
     "beginTick": 0,
     "endTick": 36,
@@ -38,7 +38,7 @@
         "tick": 13,
         "easing": "InExpo",
         "body": {
-          "pitch": -84,
+          "pitch": 84,
           "y": -11.0,
           "roll": 10
         },
@@ -66,7 +66,7 @@
         "tick": 36,
         "easing": "Linear",
         "body": {
-          "pitch": -84,
+          "pitch": 84,
           "y": -11.0,
           "roll": 10
         },

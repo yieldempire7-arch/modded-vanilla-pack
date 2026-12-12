@@ -4,7 +4,7 @@
   "description": "Endlessly scrolling on your phone...",
   "uuid": "32a0d8e3-9a40-5ee8-93f0-1852ee8bb02c",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 6,
     "beginTick": 0,
     "endTick": 26,
@@ -16,7 +16,7 @@
         "tick": 6,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 14
+          "pitch": -14
         },
         "head": {
           "pitch": 36
@@ -34,7 +34,7 @@
         "tick": 12,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 14
+          "pitch": -14
         },
         "head": {
           "pitch": 38
@@ -52,7 +52,7 @@
         "tick": 18,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 14
+          "pitch": -14
         },
         "head": {
           "pitch": 36
@@ -70,7 +70,7 @@
         "tick": 26,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 14
+          "pitch": -14
         },
         "head": {
           "pitch": 38

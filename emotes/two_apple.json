@@ -4,7 +4,7 @@
   "description": "Hold an apple in both hands and ravenously eat them back and forth!",
   "uuid": "423a45f2-9e66-5f75-a379-f2a9fe941e2b",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 4,
     "beginTick": 0,
     "endTick": 52,
@@ -16,7 +16,7 @@
         "tick": 0,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 10
+          "pitch": -10
         },
         "head": {
           "pitch": 5
@@ -34,7 +34,7 @@
         "tick": 4,
         "easing": "OutBack",
         "torso": {
-          "pitch": 18,
+          "pitch": -18,
           "yaw": -6
         },
         "head": {
@@ -56,7 +56,7 @@
         "tick": 7,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 12,
+          "pitch": -12,
           "yaw": -2
         },
         "head": {
@@ -78,7 +78,7 @@
         "tick": 10,
         "easing": "OutBack",
         "torso": {
-          "pitch": 18,
+          "pitch": -18,
           "yaw": 6
         },
         "head": {
@@ -100,7 +100,7 @@
         "tick": 13,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 12,
+          "pitch": -12,
           "yaw": 2
         },
         "head": {
@@ -122,7 +122,7 @@
         "tick": 16,
         "easing": "OutBack",
         "torso": {
-          "pitch": 18,
+          "pitch": -18,
           "yaw": -6
         },
         "head": {
@@ -144,7 +144,7 @@
         "tick": 19,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 12,
+          "pitch": -12,
           "yaw": -2
         },
         "head": {
@@ -166,7 +166,7 @@
         "tick": 22,
         "easing": "OutBack",
         "torso": {
-          "pitch": 18,
+          "pitch": -18,
           "yaw": 6
         },
         "head": {
@@ -188,7 +188,7 @@
         "tick": 25,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 12,
+          "pitch": -12,
           "yaw": 2
         },
         "head": {
@@ -210,7 +210,7 @@
         "tick": 28,
         "easing": "OutBack",
         "torso": {
-          "pitch": 18,
+          "pitch": -18,
           "yaw": -6
         },
         "head": {
@@ -232,7 +232,7 @@
         "tick": 31,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 12,
+          "pitch": -12,
           "yaw": -2
         },
         "head": {
@@ -254,7 +254,7 @@
         "tick": 34,
         "easing": "OutBack",
         "torso": {
-          "pitch": 18,
+          "pitch": -18,
           "yaw": 6
         },
         "head": {
@@ -276,7 +276,7 @@
         "tick": 37,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 12,
+          "pitch": -12,
           "yaw": 2
         },
         "head": {
@@ -298,7 +298,7 @@
         "tick": 40,
         "easing": "OutBack",
         "torso": {
-          "pitch": 18,
+          "pitch": -18,
           "yaw": -6
         },
         "head": {
@@ -320,7 +320,7 @@
         "tick": 43,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 12,
+          "pitch": -12,
           "yaw": -2
         },
         "head": {
@@ -342,7 +342,7 @@
         "tick": 46,
         "easing": "OutBack",
         "torso": {
-          "pitch": 18,
+          "pitch": -18,
           "yaw": 6
         },
         "head": {
@@ -364,7 +364,7 @@
         "tick": 49,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 12,
+          "pitch": -12,
           "yaw": 2
         },
         "head": {

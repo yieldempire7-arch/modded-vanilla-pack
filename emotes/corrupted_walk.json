@@ -4,7 +4,7 @@
   "description": "Eerie twitching corrupted gait!",
   "uuid": "6b6a5f58-64ea-59a0-b0e0-958b880410fc",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 24,
@@ -16,7 +16,7 @@
         "tick": 0,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 18,
+          "pitch": -18,
           "roll": -14
         },
         "head": {
@@ -42,7 +42,7 @@
         "tick": 6,
         "easing": "Linear",
         "torso": {
-          "pitch": 22,
+          "pitch": -22,
           "roll": 8
         },
         "head": {
@@ -68,7 +68,7 @@
         "tick": 12,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 18,
+          "pitch": -18,
           "roll": 14
         },
         "head": {
@@ -94,7 +94,7 @@
         "tick": 18,
         "easing": "Linear",
         "torso": {
-          "pitch": 22,
+          "pitch": -22,
           "roll": -8
         },
         "head": {
@@ -120,7 +120,7 @@
         "tick": 24,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 18,
+          "pitch": -18,
           "roll": -14
         },
         "head": {

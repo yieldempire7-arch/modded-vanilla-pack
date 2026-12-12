@@ -4,7 +4,7 @@
   "description": "Frantic panic sprint looking over your shoulder!",
   "uuid": "67b2439f-2417-5e18-9eba-bf34a0303508",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 16,
@@ -19,7 +19,7 @@
           "y": 0.8
         },
         "torso": {
-          "pitch": 24
+          "pitch": -24
         },
         "head": {
           "yaw": 55,
@@ -47,7 +47,7 @@
           "y": 0.8
         },
         "torso": {
-          "pitch": 24
+          "pitch": -24
         },
         "head": {
           "yaw": -55,
@@ -75,7 +75,7 @@
           "y": 0.8
         },
         "torso": {
-          "pitch": 24
+          "pitch": -24
         },
         "head": {
           "yaw": 55,

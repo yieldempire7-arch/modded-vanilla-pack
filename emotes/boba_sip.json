@@ -4,7 +4,7 @@
   "description": "Sipping a delicious boba tea!",
   "uuid": "af1550c9-6998-5052-b652-8261ece94694",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 8,
     "beginTick": 0,
     "endTick": 32,

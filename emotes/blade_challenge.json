@@ -4,7 +4,7 @@
   "description": "Dramatic anime blade draw and spin flourish!",
   "uuid": "3c2a8324-2bcd-5779-8474-dec0c185c248",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 34,
@@ -19,7 +19,7 @@
           "y": -2
         },
         "torso": {
-          "pitch": 16,
+          "pitch": -16,
           "yaw": 35
         },
         "head": {
@@ -41,7 +41,7 @@
           "y": 0
         },
         "torso": {
-          "pitch": 8,
+          "pitch": -8,
           "yaw": -45
         },
         "head": {
@@ -64,7 +64,7 @@
           "y": -1
         },
         "torso": {
-          "pitch": 10,
+          "pitch": -10,
           "yaw": -20
         },
         "head": {
@@ -87,7 +87,7 @@
           "y": -1
         },
         "torso": {
-          "pitch": 10,
+          "pitch": -10,
           "yaw": -20
         },
         "head": {

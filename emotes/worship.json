@@ -4,7 +4,7 @@
   "description": "We're not worthy!! Comedic rhythmic bowing worship.",
   "uuid": "29fb0118-3e37-5d10-84f9-8d3f55ac5852",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 6,
     "beginTick": 0,
     "endTick": 24,
@@ -19,7 +19,7 @@
           "y": -5.5
         },
         "torso": {
-          "pitch": 10
+          "pitch": -10
         },
         "head": {
           "pitch": -20
@@ -46,7 +46,7 @@
           "y": -6.5
         },
         "torso": {
-          "pitch": 62
+          "pitch": -62
         },
         "head": {
           "pitch": 35
@@ -73,7 +73,7 @@
           "y": -5.5
         },
         "torso": {
-          "pitch": 10
+          "pitch": -10
         },
         "head": {
           "pitch": -20

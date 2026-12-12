@@ -4,7 +4,7 @@
   "description": "Mwah! Blow a sweet kiss.",
   "uuid": "b144e108-f686-5a21-9afb-7022c1bd5836",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 30,

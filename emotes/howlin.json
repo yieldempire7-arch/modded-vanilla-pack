@@ -4,7 +4,7 @@
   "description": "Awoooo!! Howl up at the moon!",
   "uuid": "d5c2b142-1fe6-5c91-a20a-b883b12746b2",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 38,
@@ -19,7 +19,7 @@
           "y": -1.5
         },
         "torso": {
-          "pitch": 18
+          "pitch": -18
         },
         "head": {
           "pitch": 15
@@ -40,7 +40,7 @@
           "y": 0.5
         },
         "torso": {
-          "pitch": -22
+          "pitch": 22
         },
         "head": {
           "pitch": -68
@@ -61,7 +61,7 @@
           "y": 0.5
         },
         "torso": {
-          "pitch": -20
+          "pitch": 20
         },
         "head": {
           "pitch": -65

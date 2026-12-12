@@ -4,7 +4,7 @@
   "description": "Flip a coin high and slap it onto your hand!",
   "uuid": "b469d671-486c-55d2-95f9-672467835244",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 36,

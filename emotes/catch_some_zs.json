@@ -4,7 +4,7 @@
   "description": "Lie back and catch some peaceful Zs.",
   "uuid": "a5027815-3e97-5220-8c77-b0a50d71d6b2",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 10,
     "beginTick": 0,
     "endTick": 40,
@@ -16,7 +16,7 @@
         "tick": 10,
         "easing": "InOutSine",
         "body": {
-          "pitch": -88,
+          "pitch": 88,
           "y": -11.0
         },
         "head": {
@@ -42,7 +42,7 @@
         "tick": 25,
         "easing": "InOutSine",
         "body": {
-          "pitch": -88,
+          "pitch": 88,
           "y": -10.6
         },
         "head": {
@@ -68,7 +68,7 @@
         "tick": 40,
         "easing": "InOutSine",
         "body": {
-          "pitch": -88,
+          "pitch": 88,
           "y": -11.0
         },
         "head": {

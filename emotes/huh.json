@@ -4,7 +4,7 @@
   "description": "Wait... huh?! Confused head tilt and shrug.",
   "uuid": "13218acc-e34d-5485-bd53-63a221fe0bb6",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 28,

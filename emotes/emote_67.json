@@ -4,7 +4,7 @@
   "description": "6-7!! Alternating balancing palms groove!",
   "uuid": "c8a81baa-50ee-56c3-b2a7-faaa799d6520",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 20,

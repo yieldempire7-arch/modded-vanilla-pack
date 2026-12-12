@@ -4,7 +4,7 @@
   "description": "Menacing slow walk dragging a heavy blade behind you.",
   "uuid": "ae269727-7f10-5996-be10-4757c80c2c9f",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 28,
@@ -16,7 +16,7 @@
         "tick": 0,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 18,
+          "pitch": -18,
           "yaw": -16
         },
         "head": {
@@ -42,7 +42,7 @@
         "tick": 14,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 20,
+          "pitch": -20,
           "yaw": -10
         },
         "head": {
@@ -68,7 +68,7 @@
         "tick": 28,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 18,
+          "pitch": -18,
           "yaw": -16
         },
         "head": {

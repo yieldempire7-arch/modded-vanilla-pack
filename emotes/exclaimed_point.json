@@ -4,7 +4,7 @@
   "description": "OBJECTION!! Dramatic exclaimed point!",
   "uuid": "bac4b747-0cd7-5242-ae01-8e377099c87b",
   "emote": {
-    "isLoop": "false",
+    "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 28,
@@ -16,7 +16,7 @@
         "tick": 5,
         "easing": "InQuad",
         "torso": {
-          "pitch": 10,
+          "pitch": -10,
           "yaw": -20
         },
         "rightArm": {
@@ -28,7 +28,7 @@
         "tick": 10,
         "easing": "OutExpo",
         "torso": {
-          "pitch": 14,
+          "pitch": -14,
           "yaw": 18
         },
         "head": {
@@ -47,7 +47,7 @@
         "tick": 24,
         "easing": "InOutSine",
         "torso": {
-          "pitch": 14,
+          "pitch": -14,
           "yaw": 18
         },
         "head": {

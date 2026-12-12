@@ -4,7 +4,7 @@
   "description": "Smooth rhythmic groove sway!",
   "uuid": "ad49dcdc-16c4-5ea8-8e1d-f0c0c0fc356b",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
     "endTick": 32,

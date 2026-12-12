@@ -4,7 +4,7 @@
   "description": "Pspsps... coaxing a cute kitty over!",
   "uuid": "e3987905-b0d4-5123-99ce-6a8edf6701be",
   "emote": {
-    "isLoop": "true",
+    "isLoop": true,
     "returnTick": 6,
     "beginTick": 0,
     "endTick": 28,
@@ -19,7 +19,7 @@
           "y": -3.5
         },
         "torso": {
-          "pitch": 28
+          "pitch": -28
         },
         "head": {
           "pitch": -12,
@@ -47,7 +47,7 @@
           "y": -3.5
         },
         "torso": {
-          "pitch": 30
+          "pitch": -30
         },
         "head": {
           "pitch": -10,
@@ -75,7 +75,7 @@
           "y": -3.5
         },
         "torso": {
-          "pitch": 28
+          "pitch": -28
         },
         "head": {
           "pitch": -12,
