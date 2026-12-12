@@ -1,7 +1,7 @@
 {
   "name": "Anime Furious",
   "author": "Modded Vanilla",
-  "description": "Hunched forward trembling with clenched fists in comical anime fury!",
+  "description": "Hunched forward trembling with clenched fists in comical fury!",
   "uuid": "fdd00e61-a354-51ad-9147-8ded35a613c6",
   "emote": {
     "isLoop": true,
@@ -16,15 +16,15 @@
         "tick": 0,
         "easing": "Linear",
         "body": {
-          "y": -0.6
+          "y": 0.0
         },
         "torso": {
-          "pitch": -18,
+          "pitch": 18,
           "roll": -5
         },
         "head": {
-          "pitch": 14,
-          "yaw": -10,
+          "pitch": 12,
+          "yaw": -8,
           "roll": 6
         },
         "rightArm": {
@@ -38,57 +38,65 @@
           "yaw": -12
         },
         "rightLeg": {
-          "roll": 8
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         },
         "leftLeg": {
-          "roll": -8
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
         "tick": 3,
         "easing": "Linear",
         "body": {
-          "y": -0.8
+          "y": 0.0
         },
         "torso": {
-          "pitch": -20,
+          "pitch": 20,
           "roll": 5
         },
         "head": {
-          "pitch": 16,
-          "yaw": 10,
+          "pitch": 14,
+          "yaw": 8,
           "roll": -6
         },
         "rightArm": {
           "pitch": -56,
-          "roll": 46,
+          "roll": 44,
           "yaw": 16
         },
         "leftArm": {
           "pitch": -56,
-          "roll": -46,
+          "roll": -44,
           "yaw": -16
         },
         "rightLeg": {
-          "roll": 8
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         },
         "leftLeg": {
-          "roll": -8
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
         "tick": 6,
         "easing": "Linear",
         "body": {
-          "y": -0.6
+          "y": 0.0
         },
         "torso": {
-          "pitch": -18,
+          "pitch": 18,
           "roll": -5
         },
         "head": {
-          "pitch": 14,
-          "yaw": -10,
+          "pitch": 12,
+          "yaw": -8,
           "roll": 6
         },
         "rightArm": {
@@ -102,57 +110,65 @@
           "yaw": -12
         },
         "rightLeg": {
-          "roll": 8
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         },
         "leftLeg": {
-          "roll": -8
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
         "tick": 9,
         "easing": "Linear",
         "body": {
-          "y": -0.8
+          "y": 0.0
         },
         "torso": {
-          "pitch": -20,
+          "pitch": 20,
           "roll": 5
         },
         "head": {
-          "pitch": 16,
-          "yaw": 10,
+          "pitch": 14,
+          "yaw": 8,
           "roll": -6
         },
         "rightArm": {
           "pitch": -56,
-          "roll": 46,
+          "roll": 44,
           "yaw": 16
         },
         "leftArm": {
           "pitch": -56,
-          "roll": -46,
+          "roll": -44,
           "yaw": -16
         },
         "rightLeg": {
-          "roll": 8
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         },
         "leftLeg": {
-          "roll": -8
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
         "tick": 12,
         "easing": "Linear",
         "body": {
-          "y": -0.6
+          "y": 0.0
         },
         "torso": {
-          "pitch": -18,
+          "pitch": 18,
           "roll": -5
         },
         "head": {
-          "pitch": 14,
-          "yaw": -10,
+          "pitch": 12,
+          "yaw": -8,
           "roll": 6
         },
         "rightArm": {
@@ -166,10 +182,14 @@
           "yaw": -12
         },
         "rightLeg": {
-          "roll": 8
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         },
         "leftLeg": {
-          "roll": -8
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       }
     ]

@@ -1,7 +1,7 @@
 {
   "name": "Knuckle Running",
   "author": "Modded Vanilla",
-  "description": "Feral low-slung knuckle-running gallop!",
+  "description": "Low beastly gorilla knuckle-run!",
   "uuid": "825fcd9f-bc55-58ce-9687-d6c7febc1454",
   "emote": {
     "isLoop": true,
@@ -16,24 +16,24 @@
         "tick": 0,
         "easing": "InOutSine",
         "body": {
-          "y": -3.5
+          "y": -0.22
         },
         "torso": {
-          "pitch": -48
+          "pitch": 52
         },
         "head": {
-          "pitch": -35
+          "pitch": -36
         },
         "rightArm": {
-          "pitch": -75,
-          "roll": 15
+          "pitch": -68,
+          "roll": 14
         },
         "leftArm": {
-          "pitch": -15,
-          "roll": -15
+          "pitch": 20,
+          "roll": -14
         },
         "rightLeg": {
-          "pitch": 35
+          "pitch": 25
         },
         "leftLeg": {
           "pitch": -45
@@ -43,51 +43,51 @@
         "tick": 8,
         "easing": "InOutSine",
         "body": {
-          "y": -2.5
+          "y": -0.18
         },
         "torso": {
-          "pitch": -48
+          "pitch": 52
         },
         "head": {
-          "pitch": -35
+          "pitch": -36
         },
         "rightArm": {
-          "pitch": -15,
-          "roll": 15
+          "pitch": 20,
+          "roll": 14
         },
         "leftArm": {
-          "pitch": -75,
-          "roll": -15
+          "pitch": -68,
+          "roll": -14
         },
         "rightLeg": {
           "pitch": -45
         },
         "leftLeg": {
-          "pitch": 35
+          "pitch": 25
         }
       },
       {
         "tick": 16,
         "easing": "InOutSine",
         "body": {
-          "y": -3.5
+          "y": -0.22
         },
         "torso": {
-          "pitch": -48
+          "pitch": 52
         },
         "head": {
-          "pitch": -35
+          "pitch": -36
         },
         "rightArm": {
-          "pitch": -75,
-          "roll": 15
+          "pitch": -68,
+          "roll": 14
         },
         "leftArm": {
-          "pitch": -15,
-          "roll": -15
+          "pitch": 20,
+          "roll": -14
         },
         "rightLeg": {
-          "pitch": 35
+          "pitch": 25
         },
         "leftLeg": {
           "pitch": -45

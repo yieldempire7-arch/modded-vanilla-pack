@@ -1,7 +1,7 @@
 {
   "name": "Blade Drag",
   "author": "Modded Vanilla",
-  "description": "Menacing slow walk dragging a heavy blade behind you.",
+  "description": "Slow menacing walk dragging a heavy blade along the ground.",
   "uuid": "ae269727-7f10-5996-be10-4757c80c2c9f",
   "emote": {
     "isLoop": true,
@@ -15,79 +15,88 @@
       {
         "tick": 0,
         "easing": "InOutSine",
+        "body": {
+          "y": -0.04
+        },
         "torso": {
-          "pitch": -18,
-          "yaw": -16
+          "pitch": 16,
+          "yaw": -10
         },
         "head": {
-          "yaw": 16,
-          "pitch": 8
+          "pitch": 10,
+          "yaw": 8
         },
         "rightArm": {
-          "pitch": 42,
-          "roll": 18
+          "pitch": 28,
+          "roll": 16
         },
         "leftArm": {
-          "pitch": -22,
+          "pitch": -18,
           "roll": -12
         },
         "rightLeg": {
-          "pitch": -24
+          "pitch": -28
         },
         "leftLeg": {
-          "pitch": 24
+          "pitch": 26
         }
       },
       {
         "tick": 14,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "torso": {
-          "pitch": -20,
-          "yaw": -10
+          "pitch": 18,
+          "yaw": -6
         },
         "head": {
-          "yaw": 10,
-          "pitch": 10
+          "pitch": 12,
+          "yaw": 6
         },
         "rightArm": {
-          "pitch": 46,
-          "roll": 22
+          "pitch": 34,
+          "roll": 18
         },
         "leftArm": {
-          "pitch": -10,
-          "roll": -12
+          "pitch": 16,
+          "roll": -10
         },
         "rightLeg": {
-          "pitch": 24
+          "pitch": 26
         },
         "leftLeg": {
-          "pitch": -24
+          "pitch": -28
         }
       },
       {
         "tick": 28,
         "easing": "InOutSine",
+        "body": {
+          "y": -0.04
+        },
         "torso": {
-          "pitch": -18,
-          "yaw": -16
+          "pitch": 16,
+          "yaw": -10
         },
         "head": {
-          "yaw": 16,
-          "pitch": 8
+          "pitch": 10,
+          "yaw": 8
         },
         "rightArm": {
-          "pitch": 42,
-          "roll": 18
+          "pitch": 28,
+          "roll": 16
         },
         "leftArm": {
-          "pitch": -22,
+          "pitch": -18,
           "roll": -12
         },
         "rightLeg": {
-          "pitch": -24
+          "pitch": -28
         },
         "leftLeg": {
-          "pitch": 24
+          "pitch": 26
         }
       }
     ]

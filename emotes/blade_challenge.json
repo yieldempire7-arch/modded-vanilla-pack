@@ -1,11 +1,11 @@
 {
   "name": "Blade Challenge",
   "author": "Modded Vanilla",
-  "description": "Dramatic anime blade draw and spin flourish!",
+  "description": "Dramatic katana draw & flourish stance!",
   "uuid": "3c2a8324-2bcd-5779-8474-dec0c185c248",
   "emote": {
-    "isLoop": false,
-    "returnTick": 0,
+    "isLoop": true,
+    "returnTick": 18,
     "beginTick": 0,
     "endTick": 34,
     "stopTick": 40,
@@ -13,94 +13,122 @@
     "previewTick": 11,
     "moves": [
       {
-        "tick": 5,
-        "easing": "InQuad",
-        "body": {
-          "y": -2
-        },
-        "torso": {
-          "pitch": -16,
-          "yaw": 35
-        },
-        "head": {
-          "yaw": -30
-        },
-        "rightArm": {
-          "pitch": -30,
-          "yaw": -45
-        },
-        "leftArm": {
-          "pitch": -45,
-          "yaw": 30
-        }
-      },
-      {
-        "tick": 12,
-        "easing": "OutExpo",
-        "body": {
-          "y": 0
-        },
-        "torso": {
-          "pitch": -8,
-          "yaw": -45
-        },
-        "head": {
-          "yaw": 40
-        },
-        "rightArm": {
-          "pitch": -115,
-          "roll": 65,
-          "yaw": 30
-        },
-        "leftArm": {
-          "pitch": 20,
-          "roll": -35
-        }
-      },
-      {
-        "tick": 22,
+        "tick": 0,
         "easing": "InOutSine",
         "body": {
-          "y": -1
+          "y": 0.0
         },
         "torso": {
-          "pitch": -10,
+          "pitch": 6,
+          "yaw": 24
+        },
+        "head": {
           "yaw": -20
+        },
+        "rightArm": {
+          "pitch": -45,
+          "yaw": 40
+        },
+        "leftArm": {
+          "pitch": -50,
+          "yaw": 15
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "OutExpo",
+        "body": {
+          "y": 0.0
+        },
+        "torso": {
+          "pitch": 10,
+          "yaw": -22
         },
         "head": {
           "yaw": 18
         },
         "rightArm": {
-          "pitch": -95,
-          "yaw": -15,
+          "pitch": -110,
+          "yaw": -20,
+          "roll": 16
+        },
+        "leftArm": {
+          "pitch": -68,
+          "yaw": 24
+        },
+        "rightLeg": {
+          "pitch": -18
+        },
+        "leftLeg": {
+          "pitch": 16
+        }
+      },
+      {
+        "tick": 18,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "torso": {
+          "pitch": 8,
+          "yaw": -16
+        },
+        "head": {
+          "yaw": 14
+        },
+        "rightArm": {
+          "pitch": -90,
+          "yaw": -14,
           "roll": 10
         },
         "leftArm": {
-          "pitch": -75,
-          "yaw": 25
+          "pitch": -72,
+          "yaw": 22
+        },
+        "rightLeg": {
+          "pitch": -18
+        },
+        "leftLeg": {
+          "pitch": 16
         }
       },
       {
         "tick": 34,
         "easing": "InOutSine",
         "body": {
-          "y": -1
+          "y": 0.0
         },
         "torso": {
-          "pitch": -10,
-          "yaw": -20
+          "pitch": 8,
+          "yaw": -16
         },
         "head": {
-          "yaw": 18
+          "yaw": 14
         },
         "rightArm": {
-          "pitch": -95,
-          "yaw": -15,
+          "pitch": -90,
+          "yaw": -14,
           "roll": 10
         },
         "leftArm": {
-          "pitch": -75,
-          "yaw": 25
+          "pitch": -72,
+          "yaw": 22
+        },
+        "rightLeg": {
+          "pitch": -18
+        },
+        "leftLeg": {
+          "pitch": 16
         }
       }
     ]

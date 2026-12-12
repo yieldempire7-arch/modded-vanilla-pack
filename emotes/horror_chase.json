@@ -1,99 +1,99 @@
 {
   "name": "Horror Chase",
   "author": "Modded Vanilla",
-  "description": "Frantic panic sprint looking over your shoulder!",
+  "description": "Frantic terrified sprint looking over your shoulder!",
   "uuid": "67b2439f-2417-5e18-9eba-bf34a0303508",
   "emote": {
     "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
-    "endTick": 16,
-    "stopTick": 22,
+    "endTick": 14,
+    "stopTick": 20,
     "degrees": true,
-    "previewTick": 5,
+    "previewTick": 4,
     "moves": [
       {
         "tick": 0,
         "easing": "InOutSine",
         "body": {
-          "y": 0.8
+          "y": 0.02
         },
         "torso": {
-          "pitch": -24
+          "pitch": 18,
+          "yaw": -14
         },
         "head": {
-          "yaw": 55,
-          "pitch": -8
+          "yaw": 48
         },
         "rightArm": {
-          "pitch": -115,
-          "roll": 35
+          "pitch": -78,
+          "roll": 24
         },
         "leftArm": {
-          "pitch": -80,
-          "roll": -40
+          "pitch": 45,
+          "roll": -18
         },
         "rightLeg": {
-          "pitch": -55
+          "pitch": -52
         },
         "leftLeg": {
-          "pitch": 50
+          "pitch": 48
         }
       },
       {
-        "tick": 8,
+        "tick": 7,
         "easing": "InOutSine",
         "body": {
-          "y": 0.8
+          "y": -0.03
         },
         "torso": {
-          "pitch": -24
+          "pitch": 18,
+          "yaw": 14
         },
         "head": {
-          "yaw": -55,
-          "pitch": -8
+          "yaw": -48
         },
         "rightArm": {
-          "pitch": -80,
-          "roll": 40
+          "pitch": 45,
+          "roll": 18
         },
         "leftArm": {
-          "pitch": -115,
-          "roll": -35
+          "pitch": -78,
+          "roll": -24
         },
         "rightLeg": {
-          "pitch": 50
+          "pitch": 48
         },
         "leftLeg": {
-          "pitch": -55
+          "pitch": -52
         }
       },
       {
-        "tick": 16,
+        "tick": 14,
         "easing": "InOutSine",
         "body": {
-          "y": 0.8
+          "y": 0.02
         },
         "torso": {
-          "pitch": -24
+          "pitch": 18,
+          "yaw": -14
         },
         "head": {
-          "yaw": 55,
-          "pitch": -8
+          "yaw": 48
         },
         "rightArm": {
-          "pitch": -115,
-          "roll": 35
+          "pitch": -78,
+          "roll": 24
         },
         "leftArm": {
-          "pitch": -80,
-          "roll": -40
+          "pitch": 45,
+          "roll": -18
         },
         "rightLeg": {
-          "pitch": -55
+          "pitch": -52
         },
         "leftLeg": {
-          "pitch": 50
+          "pitch": 48
         }
       }
     ]

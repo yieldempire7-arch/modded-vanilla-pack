@@ -1,0 +1,97 @@
+{
+  "name": "Yes",
+  "author": "Modded Vanilla",
+  "description": "Enthusiastic double nod!",
+  "uuid": "24bb0214-090b-5f6a-8a07-d4bb5e7ed9d8",
+  "emote": {
+    "isLoop": false,
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 20,
+    "stopTick": 26,
+    "degrees": true,
+    "previewTick": 6,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "head": {
+          "pitch": 26
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 6,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "head": {
+          "pitch": -10
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 12,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "head": {
+          "pitch": 26
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 20,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "head": {
+          "pitch": 0
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      }
+    ]
+  }
+}

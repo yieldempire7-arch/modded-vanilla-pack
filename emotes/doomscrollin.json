@@ -1,87 +1,139 @@
 {
   "name": "Doomscrollin",
   "author": "Modded Vanilla",
-  "description": "Endlessly scrolling on your phone...",
+  "description": "Staring down and endlessly thumb-scrolling your phone.",
   "uuid": "32a0d8e3-9a40-5ee8-93f0-1852ee8bb02c",
   "emote": {
     "isLoop": true,
-    "returnTick": 6,
+    "returnTick": 0,
     "beginTick": 0,
-    "endTick": 26,
-    "stopTick": 32,
+    "endTick": 24,
+    "stopTick": 30,
     "degrees": true,
     "previewTick": 8,
     "moves": [
       {
-        "tick": 6,
+        "tick": 0,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "torso": {
-          "pitch": -14
+          "pitch": 12
         },
         "head": {
-          "pitch": 36
+          "pitch": 28
         },
         "leftArm": {
-          "pitch": -65,
-          "yaw": 25
+          "pitch": -78,
+          "yaw": 28
         },
         "rightArm": {
-          "pitch": -68,
-          "yaw": -22
+          "pitch": -82,
+          "yaw": -30
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 12,
+        "tick": 8,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "torso": {
-          "pitch": -14
+          "pitch": 12
         },
         "head": {
-          "pitch": 38
+          "pitch": 30
         },
         "leftArm": {
-          "pitch": -65,
-          "yaw": 25
+          "pitch": -78,
+          "yaw": 28
         },
         "rightArm": {
-          "pitch": -76,
-          "yaw": -22
+          "pitch": -92,
+          "yaw": -30
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 18,
+        "tick": 16,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "torso": {
-          "pitch": -14
+          "pitch": 12
         },
         "head": {
-          "pitch": 36
+          "pitch": 28
         },
         "leftArm": {
-          "pitch": -65,
-          "yaw": 25
+          "pitch": -78,
+          "yaw": 28
         },
         "rightArm": {
-          "pitch": -66,
-          "yaw": -22
+          "pitch": -80,
+          "yaw": -30
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 26,
+        "tick": 24,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "torso": {
-          "pitch": -14
+          "pitch": 12
         },
         "head": {
-          "pitch": 38
+          "pitch": 28
         },
         "leftArm": {
-          "pitch": -65,
-          "yaw": 25
+          "pitch": -78,
+          "yaw": 28
         },
         "rightArm": {
-          "pitch": -76,
-          "yaw": -22
+          "pitch": -82,
+          "yaw": -30
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       }
     ]

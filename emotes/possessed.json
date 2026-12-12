@@ -1,111 +1,93 @@
 {
   "name": "Possessed",
   "author": "Modded Vanilla",
-  "description": "Unnatural levitating possessed twitching!",
+  "description": "Eerily levitating off the ground with twitching head!",
   "uuid": "68b050c4-cc9e-53d4-914a-2f3830762427",
   "emote": {
     "isLoop": true,
-    "returnTick": 6,
+    "returnTick": 0,
     "beginTick": 0,
-    "endTick": 24,
-    "stopTick": 30,
+    "endTick": 28,
+    "stopTick": 34,
     "degrees": true,
-    "previewTick": 8,
+    "previewTick": 9,
     "moves": [
       {
-        "tick": 6,
+        "tick": 0,
         "easing": "InOutSine",
         "body": {
-          "y": 5.0,
-          "pitch": 18
+          "y": 0.34,
+          "pitch": -14
         },
         "head": {
-          "pitch": -55,
-          "roll": 35
+          "pitch": -38,
+          "roll": 26
         },
         "rightArm": {
-          "pitch": 25,
-          "roll": 45
-        },
-        "leftArm": {
-          "pitch": 25,
-          "roll": -45
-        },
-        "rightLeg": {
-          "pitch": 20,
-          "roll": 10
-        },
-        "leftLeg": {
-          "pitch": 25,
-          "roll": -10
-        }
-      },
-      {
-        "tick": 10,
-        "easing": "Linear",
-        "body": {
-          "y": 5.6,
-          "pitch": 22
-        },
-        "head": {
-          "pitch": -60,
-          "roll": -42
-        },
-        "rightArm": {
-          "pitch": 35,
-          "roll": 55
+          "pitch": 15,
+          "roll": 26
         },
         "leftArm": {
           "pitch": 15,
-          "roll": -35
-        }
-      },
-      {
-        "tick": 16,
-        "easing": "InOutSine",
-        "body": {
-          "y": 4.8,
-          "pitch": 16
-        },
-        "head": {
-          "pitch": -50,
-          "roll": 28
-        },
-        "rightArm": {
-          "pitch": 20,
-          "roll": 40
-        },
-        "leftArm": {
-          "pitch": 30,
-          "roll": -50
-        }
-      },
-      {
-        "tick": 24,
-        "easing": "InOutSine",
-        "body": {
-          "y": 5.0,
-          "pitch": 18
-        },
-        "head": {
-          "pitch": -55,
-          "roll": 35
-        },
-        "rightArm": {
-          "pitch": 25,
-          "roll": 45
-        },
-        "leftArm": {
-          "pitch": 25,
-          "roll": -45
+          "roll": -26
         },
         "rightLeg": {
-          "pitch": 20,
-          "roll": 10
+          "pitch": 14
         },
         "leftLeg": {
-          "pitch": 25,
-          "roll": -10
+          "pitch": 22
+        }
+      },
+      {
+        "tick": 14,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.48,
+          "pitch": -18
+        },
+        "head": {
+          "pitch": -42,
+          "roll": -26
+        },
+        "rightArm": {
+          "pitch": 20,
+          "roll": 34
+        },
+        "leftArm": {
+          "pitch": 20,
+          "roll": -34
+        },
+        "rightLeg": {
+          "pitch": 22
+        },
+        "leftLeg": {
+          "pitch": 14
+        }
+      },
+      {
+        "tick": 28,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.34,
+          "pitch": -14
+        },
+        "head": {
+          "pitch": -38,
+          "roll": 26
+        },
+        "rightArm": {
+          "pitch": 15,
+          "roll": 26
+        },
+        "leftArm": {
+          "pitch": 15,
+          "roll": -26
+        },
+        "rightLeg": {
+          "pitch": 14
+        },
+        "leftLeg": {
+          "pitch": 22
         }
       }
     ]

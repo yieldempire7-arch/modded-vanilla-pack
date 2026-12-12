@@ -1,11 +1,11 @@
 {
   "name": "Cat Cuddle",
   "author": "Modded Vanilla",
-  "description": "Gently cradling and swaying with a cozy baby cat!",
+  "description": "Gently cradling and swaying with a cozy tabby cat!",
   "uuid": "dded7e1e-c7da-5e28-9f5c-0224d12fab4b",
   "emote": {
     "isLoop": true,
-    "returnTick": 6,
+    "returnTick": 0,
     "beginTick": 0,
     "endTick": 32,
     "stopTick": 38,
@@ -13,14 +13,17 @@
     "previewTick": 10,
     "moves": [
       {
-        "tick": 6,
+        "tick": 0,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "torso": {
           "roll": -6,
-          "pitch": -8
+          "pitch": 8
         },
         "head": {
-          "pitch": 22,
+          "pitch": 20,
           "roll": -8
         },
         "rightArm": {
@@ -30,17 +33,30 @@
         "leftArm": {
           "pitch": -68,
           "yaw": 42
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 19,
+        "tick": 16,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "torso": {
           "roll": 6,
-          "pitch": -8
+          "pitch": 8
         },
         "head": {
-          "pitch": 22,
+          "pitch": 20,
           "roll": 8
         },
         "rightArm": {
@@ -50,17 +66,30 @@
         "leftArm": {
           "pitch": -72,
           "yaw": 42
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
         "tick": 32,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "torso": {
           "roll": -6,
-          "pitch": -8
+          "pitch": 8
         },
         "head": {
-          "pitch": 22,
+          "pitch": 20,
           "roll": -8
         },
         "rightArm": {
@@ -70,6 +99,16 @@
         "leftArm": {
           "pitch": -68,
           "yaw": 42
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       }
     ]

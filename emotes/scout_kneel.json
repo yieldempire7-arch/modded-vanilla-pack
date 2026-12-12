@@ -1,102 +1,102 @@
 {
   "name": "Scout Kneel",
   "author": "Modded Vanilla",
-  "description": "Tactical kneel scanning the horizon.",
+  "description": "Tactical one-knee scout crouch scanning the horizon.",
   "uuid": "4504ff94-a644-5f7d-9b36-8989bec161a5",
   "emote": {
     "isLoop": true,
     "returnTick": 8,
     "beginTick": 0,
-    "endTick": 36,
-    "stopTick": 42,
+    "endTick": 32,
+    "stopTick": 38,
     "degrees": true,
-    "previewTick": 12,
+    "previewTick": 10,
     "moves": [
       {
         "tick": 8,
         "easing": "InOutSine",
         "body": {
-          "y": -4.5
+          "y": -0.26
         },
         "torso": {
-          "pitch": -12
+          "pitch": 12
         },
         "head": {
-          "yaw": -22,
+          "yaw": -20,
           "pitch": -6
         },
         "rightArm": {
-          "pitch": -128,
-          "yaw": -35,
-          "roll": 18
+          "pitch": -125,
+          "yaw": -32,
+          "roll": 16
         },
         "leftArm": {
           "pitch": -40,
           "yaw": 10
         },
         "rightLeg": {
-          "pitch": -78
+          "pitch": -74
         },
         "leftLeg": {
-          "pitch": 45
+          "pitch": 42
         }
       },
       {
-        "tick": 22,
+        "tick": 20,
         "easing": "InOutSine",
         "body": {
-          "y": -4.5
+          "y": -0.26
         },
         "torso": {
-          "pitch": -12
+          "pitch": 12
         },
         "head": {
-          "yaw": 22,
+          "yaw": 20,
           "pitch": -6
         },
         "rightArm": {
-          "pitch": -128,
-          "yaw": -35,
-          "roll": 18
+          "pitch": -125,
+          "yaw": -32,
+          "roll": 16
         },
         "leftArm": {
           "pitch": -40,
           "yaw": 10
         },
         "rightLeg": {
-          "pitch": -78
+          "pitch": -74
         },
         "leftLeg": {
-          "pitch": 45
+          "pitch": 42
         }
       },
       {
-        "tick": 36,
+        "tick": 32,
         "easing": "InOutSine",
         "body": {
-          "y": -4.5
+          "y": -0.26
         },
         "torso": {
-          "pitch": -12
+          "pitch": 12
         },
         "head": {
-          "yaw": -22,
+          "yaw": -20,
           "pitch": -6
         },
         "rightArm": {
-          "pitch": -128,
-          "yaw": -35,
-          "roll": 18
+          "pitch": -125,
+          "yaw": -32,
+          "roll": 16
         },
         "leftArm": {
           "pitch": -40,
           "yaw": 10
         },
         "rightLeg": {
-          "pitch": -78
+          "pitch": -74
         },
         "leftLeg": {
-          "pitch": 45
+          "pitch": 42
         }
       }
     ]

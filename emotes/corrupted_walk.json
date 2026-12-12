@@ -1,7 +1,7 @@
 {
   "name": "Corrupted Walk",
   "author": "Modded Vanilla",
-  "description": "Eerie twitching corrupted gait!",
+  "description": "Eerie hunched twitching corrupted shamble.",
   "uuid": "6b6a5f58-64ea-59a0-b0e0-958b880410fc",
   "emote": {
     "isLoop": true,
@@ -15,128 +15,85 @@
       {
         "tick": 0,
         "easing": "InOutSine",
+        "body": {
+          "y": -0.04
+        },
         "torso": {
-          "pitch": -18,
-          "roll": -14
+          "pitch": 22,
+          "roll": -12
         },
         "head": {
-          "roll": 32,
-          "pitch": 12
+          "pitch": 14,
+          "roll": 28
         },
         "rightArm": {
-          "pitch": -45,
-          "roll": 18
+          "pitch": -65,
+          "roll": 14
         },
         "leftArm": {
-          "pitch": 20,
-          "roll": -25
+          "pitch": 28,
+          "roll": -22
         },
         "rightLeg": {
-          "pitch": -28
+          "pitch": -34
         },
         "leftLeg": {
           "pitch": 28
-        }
-      },
-      {
-        "tick": 6,
-        "easing": "Linear",
-        "torso": {
-          "pitch": -22,
-          "roll": 8
-        },
-        "head": {
-          "roll": -26,
-          "pitch": 18
-        },
-        "rightArm": {
-          "pitch": 15,
-          "roll": 30
-        },
-        "leftArm": {
-          "pitch": -55,
-          "roll": -15
-        },
-        "rightLeg": {
-          "pitch": 10
-        },
-        "leftLeg": {
-          "pitch": -10
         }
       },
       {
         "tick": 12,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "torso": {
-          "pitch": -18,
-          "roll": 14
+          "pitch": 24,
+          "roll": 12
         },
         "head": {
-          "roll": -32,
-          "pitch": 10
+          "pitch": -12,
+          "roll": -28
         },
         "rightArm": {
-          "pitch": 20,
-          "roll": 25
+          "pitch": 28,
+          "roll": 22
         },
         "leftArm": {
-          "pitch": -45,
-          "roll": -18
+          "pitch": -65,
+          "roll": -14
         },
         "rightLeg": {
           "pitch": 28
         },
         "leftLeg": {
-          "pitch": -28
-        }
-      },
-      {
-        "tick": 18,
-        "easing": "Linear",
-        "torso": {
-          "pitch": -22,
-          "roll": -8
-        },
-        "head": {
-          "roll": 26,
-          "pitch": 16
-        },
-        "rightArm": {
-          "pitch": -55,
-          "roll": 15
-        },
-        "leftArm": {
-          "pitch": 15,
-          "roll": -30
-        },
-        "rightLeg": {
-          "pitch": -10
-        },
-        "leftLeg": {
-          "pitch": 10
+          "pitch": -34
         }
       },
       {
         "tick": 24,
         "easing": "InOutSine",
+        "body": {
+          "y": -0.04
+        },
         "torso": {
-          "pitch": -18,
-          "roll": -14
+          "pitch": 22,
+          "roll": -12
         },
         "head": {
-          "roll": 32,
-          "pitch": 12
+          "pitch": 14,
+          "roll": 28
         },
         "rightArm": {
-          "pitch": -45,
-          "roll": 18
+          "pitch": -65,
+          "roll": 14
         },
         "leftArm": {
-          "pitch": 20,
-          "roll": -25
+          "pitch": 28,
+          "roll": -22
         },
         "rightLeg": {
-          "pitch": -28
+          "pitch": -34
         },
         "leftLeg": {
           "pitch": 28

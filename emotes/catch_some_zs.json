@@ -1,93 +1,93 @@
 {
   "name": "Catch Some Zs",
   "author": "Modded Vanilla",
-  "description": "Lie back and catch some peaceful Zs.",
+  "description": "Curled up peacefully catching some Zs!",
   "uuid": "a5027815-3e97-5220-8c77-b0a50d71d6b2",
   "emote": {
     "isLoop": true,
-    "returnTick": 10,
+    "returnTick": 8,
     "beginTick": 0,
-    "endTick": 40,
-    "stopTick": 46,
+    "endTick": 36,
+    "stopTick": 42,
     "degrees": true,
-    "previewTick": 13,
+    "previewTick": 12,
     "moves": [
       {
-        "tick": 10,
+        "tick": 8,
         "easing": "InOutSine",
         "body": {
-          "pitch": 88,
-          "y": -11.0
+          "pitch": -86,
+          "y": -0.62
         },
         "head": {
           "pitch": 12,
-          "roll": 15
+          "roll": 16
         },
         "rightArm": {
-          "pitch": -20,
-          "roll": 28
+          "pitch": -35,
+          "yaw": -25
         },
         "leftArm": {
-          "pitch": -115,
+          "pitch": -35,
           "yaw": 25
         },
         "rightLeg": {
-          "roll": 6
+          "pitch": -18
         },
         "leftLeg": {
-          "roll": -6
+          "pitch": -14
         }
       },
       {
-        "tick": 25,
+        "tick": 22,
         "easing": "InOutSine",
         "body": {
-          "pitch": 88,
-          "y": -10.6
+          "pitch": -86,
+          "y": -0.62
         },
         "head": {
-          "pitch": 10,
+          "pitch": 15,
           "roll": 18
         },
         "rightArm": {
-          "pitch": -22,
-          "roll": 30
+          "pitch": -38,
+          "yaw": -25
         },
         "leftArm": {
-          "pitch": -115,
+          "pitch": -38,
           "yaw": 25
         },
         "rightLeg": {
-          "roll": 6
+          "pitch": -20
         },
         "leftLeg": {
-          "roll": -6
+          "pitch": -16
         }
       },
       {
-        "tick": 40,
+        "tick": 36,
         "easing": "InOutSine",
         "body": {
-          "pitch": 88,
-          "y": -11.0
+          "pitch": -86,
+          "y": -0.62
         },
         "head": {
           "pitch": 12,
-          "roll": 15
+          "roll": 16
         },
         "rightArm": {
-          "pitch": -20,
-          "roll": 28
+          "pitch": -35,
+          "yaw": -25
         },
         "leftArm": {
-          "pitch": -115,
+          "pitch": -35,
           "yaw": 25
         },
         "rightLeg": {
-          "roll": 6
+          "pitch": -18
         },
         "leftLeg": {
-          "roll": -6
+          "pitch": -14
         }
       }
     ]

@@ -1,77 +1,145 @@
 {
   "name": "Sparkle Reveal",
   "author": "Modded Vanilla",
-  "description": "Ta-da!! Dazzling sparkle reveal pose!",
+  "description": "Ta-da! Dramatic jazz-hands sparkle reveal!",
   "uuid": "b6982266-2ca9-5a33-bc0a-2b2677d53e89",
   "emote": {
     "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
-    "endTick": 32,
-    "stopTick": 38,
+    "endTick": 28,
+    "stopTick": 34,
     "degrees": true,
-    "previewTick": 10,
+    "previewTick": 9,
     "moves": [
       {
-        "tick": 8,
+        "tick": 0,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "torso": {
-          "pitch": -8
+          "pitch": 12
         },
         "head": {
-          "pitch": 14
-        },
-        "rightArm": {
-          "pitch": -110,
-          "yaw": -40
-        },
-        "leftArm": {
-          "pitch": -110,
-          "yaw": 40
-        }
-      },
-      {
-        "tick": 16,
-        "easing": "OutBack",
-        "body": {
-          "y": 1.2
-        },
-        "torso": {
           "pitch": 10
         },
-        "head": {
-          "pitch": -12,
-          "roll": 10
-        },
         "rightArm": {
-          "pitch": -135,
-          "roll": 60
+          "pitch": -65,
+          "yaw": -36
         },
         "leftArm": {
-          "pitch": -135,
-          "roll": -60
+          "pitch": -65,
+          "yaw": 36
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 32,
-        "easing": "InOutSine",
+        "tick": 9,
+        "easing": "OutBack",
         "body": {
-          "y": 0.5
+          "y": 0.0
         },
         "torso": {
-          "pitch": 8
+          "pitch": -8,
+          "roll": 6
         },
         "head": {
           "pitch": -10,
+          "roll": -8
+        },
+        "rightArm": {
+          "pitch": -125,
+          "roll": 65
+        },
+        "leftArm": {
+          "pitch": -125,
+          "roll": -65
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 20,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "torso": {
+          "pitch": -6,
+          "roll": -6
+        },
+        "head": {
+          "pitch": -8,
           "roll": 8
         },
         "rightArm": {
-          "pitch": -130,
-          "roll": 55
+          "pitch": -120,
+          "roll": 60
         },
         "leftArm": {
-          "pitch": -130,
-          "roll": -55
+          "pitch": -120,
+          "roll": -60
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 28,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "torso": {
+          "pitch": -6,
+          "roll": 6
+        },
+        "head": {
+          "pitch": -8,
+          "roll": -8
+        },
+        "rightArm": {
+          "pitch": -125,
+          "roll": 65
+        },
+        "leftArm": {
+          "pitch": -125,
+          "roll": -65
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       }
     ]

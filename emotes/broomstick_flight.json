@@ -1,37 +1,40 @@
 {
   "name": "Broomstick Flight",
   "author": "Modded Vanilla",
-  "description": "Soaring high on a witch's broomstick!",
+  "description": "Soaring on a witch's broomstick!",
   "uuid": "e7a42aa6-a647-531b-8f64-9c5d38057d1f",
   "emote": {
     "isLoop": true,
-    "returnTick": 8,
+    "returnTick": 0,
     "beginTick": 0,
-    "endTick": 32,
-    "stopTick": 38,
+    "endTick": 28,
+    "stopTick": 34,
     "degrees": true,
-    "previewTick": 10,
+    "previewTick": 9,
     "moves": [
       {
-        "tick": 8,
+        "tick": 0,
         "easing": "InOutSine",
         "body": {
-          "y": 6.5,
-          "pitch": -16
+          "y": 0.36,
+          "pitch": 12
+        },
+        "torso": {
+          "pitch": 8
         },
         "head": {
           "pitch": -14
         },
         "rightArm": {
-          "pitch": -68,
-          "yaw": -22
+          "pitch": -58,
+          "yaw": -26
         },
         "leftArm": {
-          "pitch": -68,
-          "yaw": 22
+          "pitch": -58,
+          "yaw": 26
         },
         "rightLeg": {
-          "pitch": 38,
+          "pitch": 36,
           "roll": 12
         },
         "leftLeg": {
@@ -40,54 +43,59 @@
         }
       },
       {
-        "tick": 20,
+        "tick": 14,
         "easing": "InOutSine",
         "body": {
-          "y": 8.0,
-          "pitch": -12,
-          "roll": 6
+          "y": 0.48,
+          "pitch": 10,
+          "roll": 5
+        },
+        "torso": {
+          "pitch": 6
         },
         "head": {
-          "pitch": -10
+          "pitch": -12
         },
         "rightArm": {
-          "pitch": -65,
-          "yaw": -22
+          "pitch": -62,
+          "yaw": -26
         },
         "leftArm": {
-          "pitch": -65,
-          "yaw": 22
+          "pitch": -62,
+          "yaw": 26
         },
         "rightLeg": {
-          "pitch": 45,
+          "pitch": 42,
           "roll": 12
         },
         "leftLeg": {
-          "pitch": 38,
+          "pitch": 36,
           "roll": -12
         }
       },
       {
-        "tick": 32,
+        "tick": 28,
         "easing": "InOutSine",
         "body": {
-          "y": 6.5,
-          "pitch": -16,
-          "roll": -6
+          "y": 0.36,
+          "pitch": 12
+        },
+        "torso": {
+          "pitch": 8
         },
         "head": {
           "pitch": -14
         },
         "rightArm": {
-          "pitch": -68,
-          "yaw": -22
+          "pitch": -58,
+          "yaw": -26
         },
         "leftArm": {
-          "pitch": -68,
-          "yaw": 22
+          "pitch": -58,
+          "yaw": 26
         },
         "rightLeg": {
-          "pitch": 38,
+          "pitch": 36,
           "roll": 12
         },
         "leftLeg": {

@@ -1,28 +1,25 @@
 {
   "name": "Running",
   "author": "Modded Vanilla",
-  "description": "Energetic athletic run!",
+  "description": "Energetic full-stride sprint in place!",
   "uuid": "4d8bcd09-153b-532a-9d9b-6a0f11a24ee1",
   "emote": {
     "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
-    "endTick": 16,
-    "stopTick": 22,
+    "endTick": 14,
+    "stopTick": 20,
     "degrees": true,
-    "previewTick": 5,
+    "previewTick": 4,
     "moves": [
       {
         "tick": 0,
         "easing": "InOutSine",
         "body": {
-          "y": 0.6
+          "y": 0.02
         },
         "torso": {
-          "pitch": -16
-        },
-        "head": {
-          "pitch": -8
+          "pitch": 16
         },
         "rightArm": {
           "pitch": -65
@@ -31,23 +28,20 @@
           "pitch": 55
         },
         "rightLeg": {
-          "pitch": 55
+          "pitch": 50
         },
         "leftLeg": {
-          "pitch": -55
+          "pitch": -50
         }
       },
       {
-        "tick": 8,
+        "tick": 7,
         "easing": "InOutSine",
         "body": {
-          "y": 0.6
+          "y": -0.03
         },
         "torso": {
-          "pitch": -16
-        },
-        "head": {
-          "pitch": -8
+          "pitch": 16
         },
         "rightArm": {
           "pitch": 55
@@ -56,23 +50,20 @@
           "pitch": -65
         },
         "rightLeg": {
-          "pitch": -55
+          "pitch": -50
         },
         "leftLeg": {
-          "pitch": 55
+          "pitch": 50
         }
       },
       {
-        "tick": 16,
+        "tick": 14,
         "easing": "InOutSine",
         "body": {
-          "y": 0.6
+          "y": 0.02
         },
         "torso": {
-          "pitch": -16
-        },
-        "head": {
-          "pitch": -8
+          "pitch": 16
         },
         "rightArm": {
           "pitch": -65
@@ -81,10 +72,10 @@
           "pitch": 55
         },
         "rightLeg": {
-          "pitch": 55
+          "pitch": 50
         },
         "leftLeg": {
-          "pitch": -55
+          "pitch": -50
         }
       }
     ]

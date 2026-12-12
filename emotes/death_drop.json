@@ -1,93 +1,85 @@
 {
   "name": "Death Drop",
   "author": "Modded Vanilla",
-  "description": "Fierce vogue pose into a dramatic death drop!",
+  "description": "Iconic dramatic vogue death drop!",
   "uuid": "44be5bea-9a1a-5cb7-860c-39e53acd7f0b",
   "emote": {
     "isLoop": true,
-    "returnTick": 13,
+    "returnTick": 11,
     "beginTick": 0,
-    "endTick": 36,
-    "stopTick": 42,
+    "endTick": 28,
+    "stopTick": 34,
     "degrees": true,
-    "previewTick": 12,
+    "previewTick": 9,
     "moves": [
       {
-        "tick": 6,
-        "easing": "OutBack",
+        "tick": 4,
+        "easing": "OutQuad",
         "body": {
-          "y": 1.0
-        },
-        "torso": {
-          "yaw": 25
-        },
-        "head": {
-          "yaw": -25,
-          "roll": 12
+          "y": 0.14
         },
         "rightArm": {
-          "pitch": -155,
-          "roll": 35
-        },
-        "leftArm": {
-          "pitch": -55,
-          "roll": -45
-        }
-      },
-      {
-        "tick": 13,
-        "easing": "InExpo",
-        "body": {
-          "pitch": 84,
-          "y": -11.0,
-          "roll": 10
-        },
-        "head": {
-          "pitch": 25
-        },
-        "rightArm": {
-          "pitch": -40,
-          "roll": 75
+          "pitch": -145,
+          "roll": 38
         },
         "leftArm": {
           "pitch": -145,
-          "roll": -40
+          "roll": -38
         },
         "rightLeg": {
-          "pitch": -55,
-          "roll": 20
-        },
-        "leftLeg": {
-          "pitch": 10,
-          "roll": -15
+          "pitch": -32
         }
       },
       {
-        "tick": 36,
+        "tick": 11,
+        "easing": "OutBounce",
+        "body": {
+          "pitch": -84,
+          "y": -0.62
+        },
+        "head": {
+          "pitch": 22
+        },
+        "rightArm": {
+          "pitch": -30,
+          "roll": 72
+        },
+        "leftArm": {
+          "pitch": -15,
+          "roll": -68
+        },
+        "rightLeg": {
+          "pitch": 58,
+          "roll": 18
+        },
+        "leftLeg": {
+          "pitch": 0
+        }
+      },
+      {
+        "tick": 28,
         "easing": "Linear",
         "body": {
-          "pitch": 84,
-          "y": -11.0,
-          "roll": 10
+          "pitch": -84,
+          "y": -0.62
         },
         "head": {
-          "pitch": 25
+          "pitch": 22
         },
         "rightArm": {
-          "pitch": -40,
-          "roll": 75
+          "pitch": -30,
+          "roll": 72
         },
         "leftArm": {
-          "pitch": -145,
-          "roll": -40
+          "pitch": -15,
+          "roll": -68
         },
         "rightLeg": {
-          "pitch": -55,
-          "roll": 20
+          "pitch": 58,
+          "roll": 18
         },
         "leftLeg": {
-          "pitch": 10,
-          "roll": -15
+          "pitch": 0
         }
       }
     ]

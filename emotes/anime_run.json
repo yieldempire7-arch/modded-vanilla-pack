@@ -1,7 +1,7 @@
 {
   "name": "Anime Run",
   "author": "Modded Vanilla",
-  "description": "Classic anime sprint leaning forward with arms swept straight back!",
+  "description": "Classic anime sprint leaning forward with arms swept back!",
   "uuid": "30ad904a-3e7e-548c-8ff6-1096a9cb06e6",
   "emote": {
     "isLoop": true,
@@ -16,135 +16,81 @@
         "tick": 0,
         "easing": "InOutSine",
         "body": {
-          "y": -1.2
+          "y": -0.05
         },
         "torso": {
-          "pitch": -44
+          "pitch": 40
         },
         "head": {
-          "pitch": 28
+          "pitch": -28
         },
         "rightArm": {
-          "pitch": 76,
+          "pitch": 74,
           "roll": 16
         },
         "leftArm": {
-          "pitch": 76,
+          "pitch": 74,
           "roll": -16
         },
         "rightLeg": {
-          "pitch": -58
+          "pitch": -54
         },
         "leftLeg": {
-          "pitch": 58
-        }
-      },
-      {
-        "tick": 3,
-        "easing": "InOutSine",
-        "body": {
-          "y": -0.4
-        },
-        "torso": {
-          "pitch": -40
-        },
-        "head": {
-          "pitch": 24
-        },
-        "rightArm": {
-          "pitch": 82,
-          "roll": 20
-        },
-        "leftArm": {
-          "pitch": 82,
-          "roll": -20
-        },
-        "rightLeg": {
-          "pitch": 0
-        },
-        "leftLeg": {
-          "pitch": 0
+          "pitch": 54
         }
       },
       {
         "tick": 6,
         "easing": "InOutSine",
         "body": {
-          "y": -1.2
+          "y": 0.0
         },
         "torso": {
-          "pitch": -44
+          "pitch": 38
         },
         "head": {
-          "pitch": 28
+          "pitch": -26
         },
         "rightArm": {
-          "pitch": 76,
-          "roll": 16
+          "pitch": 78,
+          "roll": 18
         },
         "leftArm": {
-          "pitch": 76,
-          "roll": -16
+          "pitch": 78,
+          "roll": -18
         },
         "rightLeg": {
-          "pitch": 58
+          "pitch": 54
         },
         "leftLeg": {
-          "pitch": -58
-        }
-      },
-      {
-        "tick": 9,
-        "easing": "InOutSine",
-        "body": {
-          "y": -0.4
-        },
-        "torso": {
-          "pitch": -40
-        },
-        "head": {
-          "pitch": 24
-        },
-        "rightArm": {
-          "pitch": 82,
-          "roll": 20
-        },
-        "leftArm": {
-          "pitch": 82,
-          "roll": -20
-        },
-        "rightLeg": {
-          "pitch": 0
-        },
-        "leftLeg": {
-          "pitch": 0
+          "pitch": -54
         }
       },
       {
         "tick": 12,
         "easing": "InOutSine",
         "body": {
-          "y": -1.2
+          "y": -0.05
         },
         "torso": {
-          "pitch": -44
+          "pitch": 40
         },
         "head": {
-          "pitch": 28
+          "pitch": -28
         },
         "rightArm": {
-          "pitch": 76,
+          "pitch": 74,
           "roll": 16
         },
         "leftArm": {
-          "pitch": 76,
+          "pitch": 74,
           "roll": -16
         },
         "rightLeg": {
-          "pitch": -58
+          "pitch": -54
         },
         "leftLeg": {
-          "pitch": 58
+          "pitch": 54
         }
       }
     ]

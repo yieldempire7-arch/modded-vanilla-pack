@@ -16,11 +16,11 @@
         "tick": 8,
         "easing": "InOutSine",
         "body": {
-          "y": -7.5,
-          "pitch": -18
+          "y": -0.44,
+          "pitch": 14
         },
         "head": {
-          "pitch": -14
+          "pitch": -12
         },
         "rightArm": {
           "pitch": -55,
@@ -43,8 +43,8 @@
         "tick": 18,
         "easing": "InOutSine",
         "body": {
-          "y": -7.8,
-          "pitch": -20
+          "y": -0.45,
+          "pitch": 16
         },
         "head": {
           "pitch": -10,
@@ -71,11 +71,11 @@
         "tick": 28,
         "easing": "InOutSine",
         "body": {
-          "y": -7.5,
-          "pitch": -18
+          "y": -0.44,
+          "pitch": 14
         },
         "head": {
-          "pitch": -14,
+          "pitch": -12,
           "roll": -4
         },
         "rightArm": {

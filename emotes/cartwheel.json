@@ -1,37 +1,37 @@
 {
   "name": "Cartwheel",
   "author": "Modded Vanilla",
-  "description": "Full 360-degree cartwheel!",
+  "description": "Full sideways acrobatic cartwheel!",
   "uuid": "d519cf03-6abe-5ba8-90ee-b3aae245a612",
   "emote": {
     "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
-    "endTick": 26,
-    "stopTick": 32,
+    "endTick": 22,
+    "stopTick": 28,
     "degrees": true,
-    "previewTick": 8,
+    "previewTick": 7,
     "moves": [
       {
         "tick": 0,
-        "easing": "InQuad",
+        "easing": "InOutSine",
         "body": {
-          "roll": 0,
-          "y": 0
+          "y": 0.0,
+          "roll": 0
         },
         "rightArm": {
-          "roll": 145
+          "roll": 150
         },
         "leftArm": {
-          "roll": -145
+          "roll": -150
         }
       },
       {
-        "tick": 6,
+        "tick": 5,
         "easing": "Linear",
         "body": {
-          "roll": 90,
-          "y": 2.0
+          "y": 0.14,
+          "roll": 90
         },
         "rightArm": {
           "roll": 165
@@ -40,18 +40,18 @@
           "roll": -165
         },
         "rightLeg": {
-          "roll": 28
+          "roll": 25
         },
         "leftLeg": {
-          "roll": -28
+          "roll": -25
         }
       },
       {
-        "tick": 12,
+        "tick": 11,
         "easing": "Linear",
         "body": {
-          "roll": 180,
-          "y": 3.5
+          "y": 0.22,
+          "roll": 180
         },
         "rightArm": {
           "roll": 170
@@ -60,18 +60,18 @@
           "roll": -170
         },
         "rightLeg": {
-          "roll": 40
+          "roll": 32
         },
         "leftLeg": {
-          "roll": -40
+          "roll": -32
         }
       },
       {
-        "tick": 18,
+        "tick": 17,
         "easing": "Linear",
         "body": {
-          "roll": 270,
-          "y": 2.0
+          "y": 0.14,
+          "roll": 270
         },
         "rightArm": {
           "roll": 165
@@ -80,43 +80,33 @@
           "roll": -165
         },
         "rightLeg": {
-          "roll": 28
+          "roll": 25
         },
         "leftLeg": {
-          "roll": -28
+          "roll": -25
         }
       },
       {
-        "tick": 24,
+        "tick": 22,
         "easing": "OutQuad",
         "body": {
-          "roll": 360,
-          "y": 0
+          "y": 0.0,
+          "roll": 360
         },
         "rightArm": {
-          "roll": 20
+          "roll": 0
         },
         "leftArm": {
-          "roll": -20
+          "roll": 0
         },
         "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
           "roll": 0
         },
         "leftLeg": {
-          "roll": 0
-        }
-      },
-      {
-        "tick": 26,
-        "easing": "Linear",
-        "body": {
-          "roll": 0,
-          "y": 0
-        },
-        "rightArm": {
-          "roll": 0
-        },
-        "leftArm": {
+          "pitch": 0,
+          "yaw": 0,
           "roll": 0
         }
       }

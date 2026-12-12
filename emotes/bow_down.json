@@ -1,56 +1,85 @@
 {
   "name": "Bow Down",
   "author": "Modded Vanilla",
-  "description": "A respectful formal bow.",
+  "description": "Respectful waist bow with sweeping arm!",
   "uuid": "1a7eb7b6-6141-5867-a8a7-f1284e65e84a",
   "emote": {
     "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
-    "endTick": 34,
-    "stopTick": 40,
+    "endTick": 30,
+    "stopTick": 36,
     "degrees": true,
-    "previewTick": 11,
+    "previewTick": 10,
     "moves": [
       {
-        "tick": 10,
+        "tick": 8,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "torso": {
-          "pitch": -48
+          "pitch": 56
         },
         "head": {
-          "pitch": 25
+          "pitch": 18
         },
         "rightArm": {
-          "pitch": -55,
-          "yaw": -45
+          "pitch": -45,
+          "yaw": -40
         },
         "leftArm": {
-          "pitch": 35,
+          "pitch": 20,
           "roll": -20
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 24,
+        "tick": 22,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "torso": {
-          "pitch": -48
+          "pitch": 56
         },
         "head": {
-          "pitch": 25
+          "pitch": 18
         },
         "rightArm": {
-          "pitch": -55,
-          "yaw": -45
+          "pitch": -45,
+          "yaw": -40
         },
         "leftArm": {
-          "pitch": 35,
+          "pitch": 20,
           "roll": -20
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 34,
+        "tick": 30,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "torso": {
           "pitch": 0
         },
@@ -58,11 +87,19 @@
           "pitch": 0
         },
         "rightArm": {
-          "pitch": 0,
-          "yaw": 0
+          "pitch": 0
         },
         "leftArm": {
+          "pitch": 0
+        },
+        "rightLeg": {
           "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
           "roll": 0
         }
       }

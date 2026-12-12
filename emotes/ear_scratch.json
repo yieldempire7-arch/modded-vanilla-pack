@@ -1,64 +1,90 @@
 {
   "name": "Ear Scratch",
   "author": "Modded Vanilla",
-  "description": "Casual sheepish ear scratch.",
+  "description": "Cute shy ear/head scratch.",
   "uuid": "6e3f3015-a4b0-5d7e-b7c0-958b833e194a",
   "emote": {
-    "isLoop": false,
+    "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
-    "endTick": 28,
-    "stopTick": 34,
+    "endTick": 24,
+    "stopTick": 30,
     "degrees": true,
-    "previewTick": 9,
+    "previewTick": 8,
     "moves": [
       {
-        "tick": 6,
+        "tick": 0,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "head": {
           "roll": 14,
           "pitch": 6
         },
         "rightArm": {
           "pitch": -132,
-          "yaw": -12,
-          "roll": 28
+          "yaw": -26,
+          "roll": 24
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
         "tick": 12,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "head": {
-          "roll": 16,
+          "roll": 18,
           "pitch": 8
         },
         "rightArm": {
-          "pitch": -124,
-          "yaw": -16,
-          "roll": 24
+          "pitch": -122,
+          "yaw": -22,
+          "roll": 30
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 18,
+        "tick": 24,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "head": {
           "roll": 14,
           "pitch": 6
         },
         "rightArm": {
           "pitch": -132,
-          "yaw": -12,
-          "roll": 28
-        }
-      },
-      {
-        "tick": 28,
-        "easing": "InOutSine",
-        "head": {
-          "roll": 0,
-          "pitch": 0
+          "yaw": -26,
+          "roll": 24
         },
-        "rightArm": {
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
           "pitch": 0,
           "yaw": 0,
           "roll": 0

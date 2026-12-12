@@ -1,71 +1,98 @@
 {
   "name": "Nose Boop",
   "author": "Modded Vanilla",
-  "description": "Boop! Gentle playful nose boop.",
+  "description": "Playful reach-out nose boop!",
   "uuid": "c51b4193-ab9d-5218-bdbd-7137c0643a19",
   "emote": {
     "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
-    "endTick": 24,
-    "stopTick": 30,
+    "endTick": 20,
+    "stopTick": 26,
     "degrees": true,
-    "previewTick": 8,
+    "previewTick": 6,
     "moves": [
       {
         "tick": 6,
-        "easing": "InOutSine",
-        "torso": {
-          "pitch": -12
-        },
-        "head": {
-          "roll": 10
-        },
-        "rightArm": {
-          "pitch": -88,
-          "yaw": -10
-        }
-      },
-      {
-        "tick": 11,
         "easing": "OutBack",
-        "torso": {
-          "pitch": -18
+        "body": {
+          "y": 0.0
         },
-        "head": {
-          "roll": 12
-        },
-        "rightArm": {
-          "pitch": -95,
-          "yaw": -6
-        }
-      },
-      {
-        "tick": 16,
-        "easing": "InOutSine",
         "torso": {
-          "pitch": -10
+          "pitch": 10
         },
         "head": {
           "roll": 8
         },
         "rightArm": {
-          "pitch": -82,
+          "pitch": -92,
           "yaw": -10
+        },
+        "leftArm": {
+          "pitch": -10
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 24,
+        "tick": 11,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "torso": {
+          "pitch": 14
+        },
+        "head": {
+          "roll": 10
+        },
+        "rightArm": {
+          "pitch": -96,
+          "yaw": -12
+        },
+        "leftArm": {
+          "pitch": -10
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 20,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "torso": {
           "pitch": 0
         },
-        "head": {
+        "rightArm": {
+          "pitch": 0
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
           "roll": 0
         },
-        "rightArm": {
+        "leftLeg": {
           "pitch": 0,
-          "yaw": 0
+          "yaw": 0,
+          "roll": 0
         }
       }
     ]

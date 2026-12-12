@@ -1,98 +1,105 @@
 {
   "name": "Howlin",
   "author": "Modded Vanilla",
-  "description": "Awoooo!! Howl up at the moon!",
+  "description": "Tilt your head back and howl at the moon!",
   "uuid": "d5c2b142-1fe6-5c91-a20a-b883b12746b2",
   "emote": {
     "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
-    "endTick": 38,
-    "stopTick": 44,
+    "endTick": 32,
+    "stopTick": 38,
     "degrees": true,
-    "previewTick": 12,
+    "previewTick": 10,
     "moves": [
       {
         "tick": 8,
         "easing": "InOutSine",
         "body": {
-          "y": -1.5
+          "y": 0.0
         },
         "torso": {
           "pitch": -18
         },
         "head": {
-          "pitch": 15
+          "pitch": -52
         },
         "rightArm": {
-          "pitch": -25,
-          "roll": 18
+          "pitch": -35,
+          "roll": 32
         },
         "leftArm": {
-          "pitch": -25,
-          "roll": -18
+          "pitch": -35,
+          "roll": -32
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 16,
-        "easing": "OutBack",
+        "tick": 24,
+        "easing": "InOutSine",
         "body": {
-          "y": 0.5
+          "y": 0.0
         },
         "torso": {
-          "pitch": 22
+          "pitch": -20
         },
         "head": {
-          "pitch": -68
+          "pitch": -56
         },
         "rightArm": {
-          "pitch": 25,
-          "roll": 55
+          "pitch": -40,
+          "roll": 36
         },
         "leftArm": {
-          "pitch": 25,
-          "roll": -55
+          "pitch": -40,
+          "roll": -36
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
         "tick": 32,
         "easing": "InOutSine",
         "body": {
-          "y": 0.5
+          "y": 0.0
         },
         "torso": {
-          "pitch": 20
+          "pitch": 0
         },
         "head": {
-          "pitch": -65
+          "pitch": 0
         },
         "rightArm": {
-          "pitch": 20,
-          "roll": 50
+          "pitch": 0
         },
         "leftArm": {
-          "pitch": 20,
-          "roll": -50
-        }
-      },
-      {
-        "tick": 38,
-        "easing": "InOutSine",
-        "body": {
-          "y": 0
-        },
-        "torso": {
           "pitch": 0
         },
-        "head": {
-          "pitch": 0
-        },
-        "rightArm": {
+        "rightLeg": {
           "pitch": 0,
+          "yaw": 0,
           "roll": 0
         },
-        "leftArm": {
+        "leftLeg": {
           "pitch": 0,
+          "yaw": 0,
           "roll": 0
         }
       }

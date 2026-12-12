@@ -1,0 +1,142 @@
+{
+  "name": "Clap",
+  "author": "Modded Vanilla",
+  "description": "Polite rhythmic applause.",
+  "uuid": "a8c4ac01-7fcb-5104-beea-0af8ed721c78",
+  "emote": {
+    "isLoop": true,
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 16,
+    "stopTick": 22,
+    "degrees": true,
+    "previewTick": 5,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "rightArm": {
+          "pitch": -74,
+          "yaw": -34
+        },
+        "leftArm": {
+          "pitch": -74,
+          "yaw": 34
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 4,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "rightArm": {
+          "pitch": -70,
+          "yaw": -10
+        },
+        "leftArm": {
+          "pitch": -70,
+          "yaw": 10
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "rightArm": {
+          "pitch": -74,
+          "yaw": -34
+        },
+        "leftArm": {
+          "pitch": -74,
+          "yaw": 34
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 12,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "rightArm": {
+          "pitch": -70,
+          "yaw": -10
+        },
+        "leftArm": {
+          "pitch": -70,
+          "yaw": 10
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "rightArm": {
+          "pitch": -74,
+          "yaw": -34
+        },
+        "leftArm": {
+          "pitch": -74,
+          "yaw": 34
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      }
+    ]
+  }
+}

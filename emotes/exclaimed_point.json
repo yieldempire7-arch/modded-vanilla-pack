@@ -1,83 +1,78 @@
 {
   "name": "Exclaimed Point",
   "author": "Modded Vanilla",
-  "description": "OBJECTION!! Dramatic exclaimed point!",
+  "description": "Objection! Dramatic pointing finger forward!",
   "uuid": "bac4b747-0cd7-5242-ae01-8e377099c87b",
   "emote": {
     "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
-    "endTick": 28,
-    "stopTick": 34,
+    "endTick": 24,
+    "stopTick": 30,
     "degrees": true,
-    "previewTick": 9,
+    "previewTick": 8,
     "moves": [
       {
         "tick": 5,
-        "easing": "InQuad",
-        "torso": {
-          "pitch": -10,
-          "yaw": -20
+        "easing": "OutBack",
+        "body": {
+          "y": 0.0
         },
-        "rightArm": {
-          "pitch": -40,
-          "yaw": -30
-        }
-      },
-      {
-        "tick": 10,
-        "easing": "OutExpo",
         "torso": {
-          "pitch": -14,
-          "yaw": 18
-        },
-        "head": {
+          "pitch": 12,
           "yaw": -16
         },
+        "head": {
+          "yaw": 14
+        },
         "rightArm": {
-          "pitch": -95,
-          "yaw": -15
+          "pitch": -92,
+          "yaw": -8
         },
         "leftArm": {
           "pitch": 18,
-          "roll": -25
+          "roll": -18
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
         "tick": 24,
         "easing": "InOutSine",
-        "torso": {
-          "pitch": -14,
-          "yaw": 18
+        "body": {
+          "y": 0.0
         },
-        "head": {
+        "torso": {
+          "pitch": 12,
           "yaw": -16
         },
+        "head": {
+          "yaw": 14
+        },
         "rightArm": {
-          "pitch": -95,
-          "yaw": -15
+          "pitch": -92,
+          "yaw": -8
         },
         "leftArm": {
           "pitch": 18,
-          "roll": -25
-        }
-      },
-      {
-        "tick": 28,
-        "easing": "InOutSine",
-        "torso": {
-          "pitch": 0,
-          "yaw": 0
+          "roll": -18
         },
-        "head": {
-          "yaw": 0
-        },
-        "rightArm": {
+        "rightLeg": {
           "pitch": 0,
-          "yaw": 0
+          "yaw": 0,
+          "roll": 0
         },
-        "leftArm": {
+        "leftLeg": {
           "pitch": 0,
+          "yaw": 0,
           "roll": 0
         }
       }

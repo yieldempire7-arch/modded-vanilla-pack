@@ -1,113 +1,131 @@
 {
   "name": "Jumpscare",
   "author": "Modded Vanilla",
-  "description": "BOO!! Sudden explosive jumpscare lunge!",
+  "description": "Sudden lunge forward with arms flung wide!",
   "uuid": "0e0e8c47-9a00-539c-a9ee-306e2265fe7a",
   "emote": {
     "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
-    "endTick": 24,
-    "stopTick": 30,
+    "endTick": 22,
+    "stopTick": 28,
     "degrees": true,
-    "previewTick": 8,
+    "previewTick": 7,
     "moves": [
       {
-        "tick": 6,
+        "tick": 0,
         "easing": "InQuad",
         "body": {
-          "y": -4
+          "y": -0.14
         },
         "torso": {
-          "pitch": -25
+          "pitch": 26
         },
         "head": {
-          "pitch": 20
+          "pitch": 16
         },
         "rightArm": {
-          "pitch": -20,
-          "roll": -10
+          "pitch": -40,
+          "roll": 15
         },
         "leftArm": {
-          "pitch": -20,
-          "roll": 10
+          "pitch": -40,
+          "roll": -15
         },
         "rightLeg": {
-          "pitch": -35
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         },
         "leftLeg": {
-          "pitch": -35
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 10,
-        "easing": "OutExpo",
+        "tick": 5,
+        "easing": "OutBack",
         "body": {
-          "y": 2.5
+          "y": 0.06
         },
         "torso": {
-          "pitch": 12
+          "pitch": -14
         },
         "head": {
-          "pitch": -18,
-          "roll": 12
+          "pitch": -10
         },
         "rightArm": {
-          "pitch": -135,
-          "roll": 65
-        },
-        "leftArm": {
-          "pitch": -135,
-          "roll": -65
-        },
-        "rightLeg": {
-          "pitch": 15
-        },
-        "leftLeg": {
-          "pitch": 15
-        }
-      },
-      {
-        "tick": 16,
-        "easing": "InOutSine",
-        "body": {
-          "y": 2.0
-        },
-        "torso": {
-          "pitch": 10
-        },
-        "head": {
-          "pitch": -15,
-          "roll": -12
-        },
-        "rightArm": {
-          "pitch": -125,
+          "pitch": -115,
           "roll": 55
         },
         "leftArm": {
-          "pitch": -125,
+          "pitch": -115,
           "roll": -55
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 24,
+        "tick": 12,
         "easing": "InOutSine",
         "body": {
-          "y": 0
+          "y": 0.04
+        },
+        "torso": {
+          "pitch": -10,
+          "roll": -8
+        },
+        "rightArm": {
+          "pitch": -110,
+          "roll": 60
+        },
+        "leftArm": {
+          "pitch": -110,
+          "roll": -60
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 22,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
         },
         "torso": {
           "pitch": 0
         },
-        "head": {
-          "pitch": 0,
-          "roll": 0
-        },
         "rightArm": {
-          "pitch": 0,
-          "roll": 0
+          "pitch": 0
         },
         "leftArm": {
+          "pitch": 0
+        },
+        "rightLeg": {
           "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
           "roll": 0
         }
       }

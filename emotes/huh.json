@@ -1,71 +1,78 @@
 {
   "name": "Huh?",
   "author": "Modded Vanilla",
-  "description": "Wait... huh?! Confused head tilt and shrug.",
+  "description": "Confused head tilt and shrug.",
   "uuid": "13218acc-e34d-5485-bd53-63a221fe0bb6",
   "emote": {
     "isLoop": false,
     "returnTick": 0,
     "beginTick": 0,
-    "endTick": 28,
-    "stopTick": 34,
+    "endTick": 26,
+    "stopTick": 32,
     "degrees": true,
-    "previewTick": 9,
+    "previewTick": 8,
     "moves": [
       {
         "tick": 6,
-        "easing": "OutBack",
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "head": {
-          "roll": 24,
+          "roll": 28,
           "pitch": -6
         },
         "torso": {
-          "roll": -5
+          "roll": -4
         },
         "rightArm": {
-          "pitch": -65,
-          "roll": 40
+          "pitch": -42,
+          "roll": 44
         },
         "leftArm": {
-          "pitch": -35,
-          "roll": -30
+          "pitch": -42,
+          "roll": -44
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 22,
+        "tick": 26,
         "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
         "head": {
-          "roll": 26,
+          "roll": 28,
           "pitch": -6
         },
         "torso": {
-          "roll": -5
+          "roll": -4
         },
         "rightArm": {
-          "pitch": -68,
-          "roll": 42
+          "pitch": -42,
+          "roll": 44
         },
         "leftArm": {
-          "pitch": -35,
-          "roll": -30
-        }
-      },
-      {
-        "tick": 28,
-        "easing": "InOutSine",
-        "head": {
-          "roll": 0,
-          "pitch": 0
+          "pitch": -42,
+          "roll": -44
         },
-        "torso": {
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
           "roll": 0
         },
-        "rightArm": {
+        "leftLeg": {
           "pitch": 0,
-          "roll": 0
-        },
-        "leftArm": {
-          "pitch": 0,
+          "yaw": 0,
           "roll": 0
         }
       }

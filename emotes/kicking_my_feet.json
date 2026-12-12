@@ -7,17 +7,17 @@
     "isLoop": true,
     "returnTick": 6,
     "beginTick": 0,
-    "endTick": 22,
-    "stopTick": 28,
+    "endTick": 24,
+    "stopTick": 30,
     "degrees": true,
-    "previewTick": 7,
+    "previewTick": 8,
     "moves": [
       {
         "tick": 6,
         "easing": "InOutSine",
         "body": {
-          "pitch": -82,
-          "y": -11
+          "pitch": 82,
+          "y": -0.62
         },
         "head": {
           "pitch": -62
@@ -38,11 +38,11 @@
         }
       },
       {
-        "tick": 14,
+        "tick": 15,
         "easing": "InOutSine",
         "body": {
-          "pitch": -82,
-          "y": -11
+          "pitch": 82,
+          "y": -0.62
         },
         "head": {
           "pitch": -58,
@@ -60,15 +60,15 @@
           "pitch": 15
         },
         "leftLeg": {
-          "pitch": 60
+          "pitch": 58
         }
       },
       {
-        "tick": 22,
+        "tick": 24,
         "easing": "InOutSine",
         "body": {
-          "pitch": -82,
-          "y": -11
+          "pitch": 82,
+          "y": -0.62
         },
         "head": {
           "pitch": -62,
@@ -83,7 +83,7 @@
           "yaw": 22
         },
         "rightLeg": {
-          "pitch": 60
+          "pitch": 55
         },
         "leftLeg": {
           "pitch": 15

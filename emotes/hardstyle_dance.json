@@ -1,7 +1,7 @@
 {
   "name": "Hardstyle Dance",
   "author": "Modded Vanilla",
-  "description": "High-energy hardstyle stomping & pumping!",
+  "description": "Grounded high-energy hardstyle stomping & pumping!",
   "uuid": "3d256c1a-15fb-5df4-969c-7bad8547b680",
   "emote": {
     "isLoop": true,
@@ -16,140 +16,148 @@
         "tick": 0,
         "easing": "OutQuad",
         "body": {
-          "y": 1.2
+          "y": 0.04
         },
         "torso": {
-          "pitch": -10,
-          "yaw": -12
+          "pitch": 10,
+          "yaw": -10
         },
         "head": {
-          "pitch": 12
+          "pitch": 8
         },
         "rightArm": {
-          "pitch": -110,
+          "pitch": -105,
           "roll": 20
         },
         "leftArm": {
-          "pitch": -40,
-          "roll": -30
+          "pitch": -35,
+          "roll": -28
         },
         "rightLeg": {
-          "pitch": -50
+          "pitch": -42
         },
         "leftLeg": {
-          "pitch": 25
+          "pitch": 18
         }
       },
       {
         "tick": 4,
         "easing": "InQuad",
         "body": {
-          "y": -1.0
+          "y": -0.05
         },
         "torso": {
-          "pitch": -6,
+          "pitch": 6,
           "yaw": 0
         },
         "head": {
-          "pitch": -5
+          "pitch": -4
         },
         "rightArm": {
-          "pitch": -55,
-          "roll": 35
+          "pitch": -50,
+          "roll": 30
         },
         "leftArm": {
-          "pitch": -85,
-          "roll": -25
+          "pitch": -80,
+          "roll": -22
         },
         "rightLeg": {
-          "pitch": 15
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         },
         "leftLeg": {
-          "pitch": -15
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
         "tick": 8,
         "easing": "OutQuad",
         "body": {
-          "y": 1.2
+          "y": 0.04
         },
         "torso": {
-          "pitch": -10,
-          "yaw": 12
+          "pitch": 10,
+          "yaw": 10
         },
         "head": {
-          "pitch": 12
+          "pitch": 8
         },
         "rightArm": {
-          "pitch": -40,
-          "roll": 30
+          "pitch": -35,
+          "roll": 28
         },
         "leftArm": {
-          "pitch": -110,
+          "pitch": -105,
           "roll": -20
         },
         "rightLeg": {
-          "pitch": 25
+          "pitch": 18
         },
         "leftLeg": {
-          "pitch": -50
+          "pitch": -42
         }
       },
       {
         "tick": 12,
         "easing": "InQuad",
         "body": {
-          "y": -1.0
+          "y": -0.05
         },
         "torso": {
-          "pitch": -6,
+          "pitch": 6,
           "yaw": 0
         },
         "head": {
-          "pitch": -5
+          "pitch": -4
         },
         "rightArm": {
-          "pitch": -85,
-          "roll": 25
+          "pitch": -80,
+          "roll": 22
         },
         "leftArm": {
-          "pitch": -55,
-          "roll": -35
+          "pitch": -50,
+          "roll": -30
         },
         "rightLeg": {
-          "pitch": -15
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         },
         "leftLeg": {
-          "pitch": 15
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
         "tick": 16,
         "easing": "OutQuad",
         "body": {
-          "y": 1.2
+          "y": 0.04
         },
         "torso": {
-          "pitch": -10,
-          "yaw": -12
+          "pitch": 10,
+          "yaw": -10
         },
         "head": {
-          "pitch": 12
+          "pitch": 8
         },
         "rightArm": {
-          "pitch": -110,
+          "pitch": -105,
           "roll": 20
         },
         "leftArm": {
-          "pitch": -40,
-          "roll": -30
+          "pitch": -35,
+          "roll": -28
         },
         "rightLeg": {
-          "pitch": -50
+          "pitch": -42
         },
         "leftLeg": {
-          "pitch": 25
+          "pitch": 18
         }
       }
     ]

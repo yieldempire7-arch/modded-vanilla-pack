@@ -1,95 +1,98 @@
 {
   "name": "Roller Skating",
   "author": "Modded Vanilla",
-  "description": "Smooth groovy roller-skating glide!",
+  "description": "Gliding smoothly side-to-side on roller skates!",
   "uuid": "24c8ba70-a81d-50f2-91a5-f242e4db8799",
   "emote": {
     "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
-    "endTick": 28,
-    "stopTick": 34,
+    "endTick": 24,
+    "stopTick": 30,
     "degrees": true,
-    "previewTick": 9,
+    "previewTick": 8,
     "moves": [
       {
         "tick": 0,
         "easing": "InOutSine",
-        "torso": {
-          "pitch": -14,
-          "roll": -12
+        "body": {
+          "y": 0.0
         },
-        "head": {
-          "roll": 8
+        "torso": {
+          "pitch": 10,
+          "roll": -10,
+          "yaw": -12
         },
         "rightArm": {
-          "pitch": -35,
-          "roll": 35
+          "pitch": -38,
+          "roll": 28
         },
         "leftArm": {
-          "pitch": 30,
-          "roll": -25
+          "pitch": 28,
+          "roll": -22
         },
         "rightLeg": {
-          "pitch": -25,
-          "roll": 18
+          "pitch": -24,
+          "roll": 14
         },
         "leftLeg": {
-          "pitch": 35,
+          "pitch": 34,
           "roll": -10
         }
       },
       {
-        "tick": 14,
+        "tick": 12,
         "easing": "InOutSine",
-        "torso": {
-          "pitch": -14,
-          "roll": 12
+        "body": {
+          "y": 0.0
         },
-        "head": {
-          "roll": -8
+        "torso": {
+          "pitch": 10,
+          "roll": 10,
+          "yaw": 12
         },
         "rightArm": {
-          "pitch": 30,
-          "roll": 25
+          "pitch": 28,
+          "roll": 22
         },
         "leftArm": {
-          "pitch": -35,
-          "roll": -35
+          "pitch": -38,
+          "roll": -28
         },
         "rightLeg": {
-          "pitch": 35,
+          "pitch": 34,
           "roll": 10
         },
         "leftLeg": {
-          "pitch": -25,
-          "roll": -18
+          "pitch": -24,
+          "roll": -14
         }
       },
       {
-        "tick": 28,
+        "tick": 24,
         "easing": "InOutSine",
-        "torso": {
-          "pitch": -14,
-          "roll": -12
+        "body": {
+          "y": 0.0
         },
-        "head": {
-          "roll": 8
+        "torso": {
+          "pitch": 10,
+          "roll": -10,
+          "yaw": -12
         },
         "rightArm": {
-          "pitch": -35,
-          "roll": 35
+          "pitch": -38,
+          "roll": 28
         },
         "leftArm": {
-          "pitch": 30,
-          "roll": -25
+          "pitch": 28,
+          "roll": -22
         },
         "rightLeg": {
-          "pitch": -25,
-          "roll": 18
+          "pitch": -24,
+          "roll": 14
         },
         "leftLeg": {
-          "pitch": 35,
+          "pitch": 34,
           "roll": -10
         }
       }

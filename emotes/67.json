@@ -1,0 +1,110 @@
+{
+  "name": "67",
+  "author": "Modded Vanilla",
+  "description": "Iconic 6-7 alternating palms-up weighing hands!",
+  "uuid": "2d849bd9-c50a-5876-9262-65c503aade03",
+  "emote": {
+    "isLoop": true,
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 20,
+    "stopTick": 26,
+    "degrees": true,
+    "previewTick": 6,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "torso": {
+          "roll": -4
+        },
+        "head": {
+          "roll": -6
+        },
+        "rightArm": {
+          "pitch": -84,
+          "roll": 16
+        },
+        "leftArm": {
+          "pitch": -48,
+          "roll": -16
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "torso": {
+          "roll": 4
+        },
+        "head": {
+          "roll": 6
+        },
+        "rightArm": {
+          "pitch": -48,
+          "roll": 16
+        },
+        "leftArm": {
+          "pitch": -84,
+          "roll": -16
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 20,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "torso": {
+          "roll": -4
+        },
+        "head": {
+          "roll": -6
+        },
+        "rightArm": {
+          "pitch": -84,
+          "roll": 16
+        },
+        "leftArm": {
+          "pitch": -48,
+          "roll": -16
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      }
+    ]
+  }
+}

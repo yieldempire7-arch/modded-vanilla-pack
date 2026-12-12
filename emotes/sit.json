@@ -1,7 +1,7 @@
 {
   "name": "Sit",
   "author": "Modded Vanilla",
-  "description": "Relax and take a seat!",
+  "description": "Take a cozy seat on the ground.",
   "uuid": "da9c2143-9c15-58db-88f8-b857da21560d",
   "emote": {
     "isLoop": true,
@@ -16,10 +16,10 @@
         "tick": 8,
         "easing": "InOutSine",
         "body": {
-          "y": -6.0
+          "y": -0.42
         },
         "torso": {
-          "pitch": -4
+          "pitch": 4
         },
         "rightArm": {
           "pitch": -28,
@@ -42,10 +42,10 @@
         "tick": 24,
         "easing": "Linear",
         "body": {
-          "y": -6.0
+          "y": -0.42
         },
         "torso": {
-          "pitch": -4
+          "pitch": 4
         },
         "rightArm": {
           "pitch": -28,

@@ -1,127 +1,139 @@
 {
   "name": "Mukbang",
   "author": "Modded Vanilla",
-  "description": "Feasting happily with huge enthusiastic bites!",
+  "description": "Seated at a full 3D mukbang feast table slurping noodles!",
   "uuid": "6f84d474-8a47-5dbb-938d-b55a170fcf12",
   "emote": {
     "isLoop": true,
-    "returnTick": 6,
+    "returnTick": 0,
     "beginTick": 0,
-    "endTick": 28,
-    "stopTick": 34,
+    "endTick": 24,
+    "stopTick": 30,
     "degrees": true,
-    "previewTick": 9,
+    "previewTick": 8,
     "moves": [
       {
-        "tick": 6,
+        "tick": 0,
         "easing": "InOutSine",
         "body": {
-          "y": -5.5
+          "y": -0.42
         },
         "torso": {
-          "pitch": -12
+          "pitch": 14
         },
         "head": {
+          "pitch": 16
+        },
+        "rightArm": {
+          "pitch": -62,
+          "yaw": -24
+        },
+        "leftArm": {
+          "pitch": -56,
+          "yaw": 22
+        },
+        "rightLeg": {
+          "pitch": -82,
+          "yaw": 34,
+          "roll": -18
+        },
+        "leftLeg": {
+          "pitch": -82,
+          "yaw": -34,
+          "roll": 18
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "InOutSine",
+        "body": {
+          "y": -0.42
+        },
+        "torso": {
+          "pitch": 10
+        },
+        "head": {
+          "pitch": 6
+        },
+        "rightArm": {
+          "pitch": -108,
+          "yaw": -32
+        },
+        "leftArm": {
+          "pitch": -58,
+          "yaw": 22
+        },
+        "rightLeg": {
+          "pitch": -82,
+          "yaw": 34,
+          "roll": -18
+        },
+        "leftLeg": {
+          "pitch": -82,
+          "yaw": -34,
+          "roll": 18
+        }
+      },
+      {
+        "tick": 14,
+        "easing": "InOutSine",
+        "body": {
+          "y": -0.42
+        },
+        "torso": {
           "pitch": 12
         },
-        "leftArm": {
-          "pitch": -70,
-          "yaw": 28
+        "head": {
+          "pitch": 14
         },
         "rightArm": {
-          "pitch": -115,
-          "yaw": -35
+          "pitch": -96,
+          "yaw": -30
+        },
+        "leftArm": {
+          "pitch": -58,
+          "yaw": 22
         },
         "rightLeg": {
-          "pitch": -82
+          "pitch": -82,
+          "yaw": 34,
+          "roll": -18
         },
         "leftLeg": {
-          "pitch": -82
+          "pitch": -82,
+          "yaw": -34,
+          "roll": 18
         }
       },
       {
-        "tick": 12,
+        "tick": 24,
         "easing": "InOutSine",
         "body": {
-          "y": -5.5
+          "y": -0.42
         },
         "torso": {
-          "pitch": -6,
-          "roll": 6
+          "pitch": 14
         },
         "head": {
-          "pitch": -4,
-          "roll": 6
-        },
-        "leftArm": {
-          "pitch": -70,
-          "yaw": 28
+          "pitch": 16
         },
         "rightArm": {
-          "pitch": -70,
-          "yaw": -20
-        },
-        "rightLeg": {
-          "pitch": -82
-        },
-        "leftLeg": {
-          "pitch": -82
-        }
-      },
-      {
-        "tick": 18,
-        "easing": "InOutSine",
-        "body": {
-          "y": -5.5
-        },
-        "torso": {
-          "pitch": -6,
-          "roll": -6
-        },
-        "head": {
-          "pitch": 6,
-          "roll": -6
+          "pitch": -62,
+          "yaw": -24
         },
         "leftArm": {
-          "pitch": -70,
-          "yaw": 28
-        },
-        "rightArm": {
-          "pitch": -115,
-          "yaw": -35
+          "pitch": -56,
+          "yaw": 22
         },
         "rightLeg": {
-          "pitch": -82
+          "pitch": -82,
+          "yaw": 34,
+          "roll": -18
         },
         "leftLeg": {
-          "pitch": -82
-        }
-      },
-      {
-        "tick": 28,
-        "easing": "InOutSine",
-        "body": {
-          "y": -5.5
-        },
-        "torso": {
-          "pitch": -12
-        },
-        "head": {
-          "pitch": 12
-        },
-        "leftArm": {
-          "pitch": -70,
-          "yaw": 28
-        },
-        "rightArm": {
-          "pitch": -70,
-          "yaw": -20
-        },
-        "rightLeg": {
-          "pitch": -82
-        },
-        "leftLeg": {
-          "pitch": -82
+          "pitch": -82,
+          "yaw": -34,
+          "roll": 18
         }
       }
     ]

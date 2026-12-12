@@ -1,78 +1,107 @@
 {
   "name": "Coin Flippin",
   "author": "Modded Vanilla",
-  "description": "Cool casual repeated coin flipping!",
+  "description": "Casually flipping a shiny gold coin over and over.",
   "uuid": "329b6801-040c-5980-a051-65cc0e866bb0",
   "emote": {
     "isLoop": true,
     "returnTick": 0,
     "beginTick": 0,
-    "endTick": 22,
-    "stopTick": 28,
+    "endTick": 20,
+    "stopTick": 26,
     "degrees": true,
-    "previewTick": 7,
+    "previewTick": 6,
     "moves": [
       {
         "tick": 0,
         "easing": "InOutSine",
-        "torso": {
-          "roll": 6
-        },
-        "head": {
-          "roll": -6
+        "body": {
+          "y": 0.0
         },
         "rightArm": {
-          "pitch": -62,
-          "roll": 12
+          "pitch": -68
         },
-        "leftArm": {
-          "pitch": 12,
-          "roll": -14
+        "head": {
+          "pitch": 8
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
         "tick": 6,
-        "easing": "OutExpo",
-        "torso": {
-          "roll": 6
-        },
-        "head": {
-          "roll": -6,
-          "pitch": -14
+        "easing": "OutQuad",
+        "body": {
+          "y": 0.0
         },
         "rightArm": {
-          "pitch": -95,
-          "roll": 15
+          "pitch": -92
+        },
+        "head": {
+          "pitch": -14
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
         "tick": 14,
-        "easing": "InOutSine",
-        "torso": {
-          "roll": 6
-        },
-        "head": {
-          "roll": -6,
-          "pitch": -8
+        "easing": "InQuad",
+        "body": {
+          "y": 0.0
         },
         "rightArm": {
-          "pitch": -60,
-          "roll": 12
+          "pitch": -68
+        },
+        "head": {
+          "pitch": 8
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 22,
+        "tick": 20,
         "easing": "InOutSine",
-        "torso": {
-          "roll": 6
-        },
-        "head": {
-          "roll": -6,
-          "pitch": 0
+        "body": {
+          "y": 0.0
         },
         "rightArm": {
-          "pitch": -62,
-          "roll": 12
+          "pitch": -68
+        },
+        "head": {
+          "pitch": 8
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       }
     ]

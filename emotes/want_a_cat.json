@@ -1,11 +1,11 @@
 {
   "name": "Want a Cat?",
   "author": "Modded Vanilla",
-  "description": "Pspsps... coaxing a cute kitty over!",
+  "description": "Kneeling warmly and offering a tiny tabby kitten!",
   "uuid": "e3987905-b0d4-5123-99ce-6a8edf6701be",
   "emote": {
     "isLoop": true,
-    "returnTick": 6,
+    "returnTick": 8,
     "beginTick": 0,
     "endTick": 28,
     "stopTick": 34,
@@ -13,87 +13,87 @@
     "previewTick": 9,
     "moves": [
       {
-        "tick": 6,
+        "tick": 8,
         "easing": "InOutSine",
         "body": {
-          "y": -3.5
+          "y": -0.28
         },
         "torso": {
-          "pitch": -28
+          "pitch": 16
         },
         "head": {
-          "pitch": -12,
-          "roll": 10
+          "pitch": -6,
+          "roll": 8
         },
         "rightArm": {
-          "pitch": -65,
-          "yaw": -12
+          "pitch": -86,
+          "yaw": -16
         },
         "leftArm": {
-          "pitch": -65,
-          "yaw": 12
+          "pitch": -86,
+          "yaw": 16
         },
         "rightLeg": {
-          "pitch": -30
+          "pitch": -68
         },
         "leftLeg": {
-          "pitch": -25
+          "pitch": 40
         }
       },
       {
-        "tick": 16,
+        "tick": 18,
         "easing": "InOutSine",
         "body": {
-          "y": -3.5
+          "y": -0.28
         },
         "torso": {
-          "pitch": -30
+          "pitch": 18
         },
         "head": {
-          "pitch": -10,
-          "roll": -10
+          "pitch": -4,
+          "roll": -8
         },
         "rightArm": {
-          "pitch": -72,
-          "yaw": -18
+          "pitch": -94,
+          "yaw": -16
         },
         "leftArm": {
-          "pitch": -72,
-          "yaw": 18
+          "pitch": -94,
+          "yaw": 16
         },
         "rightLeg": {
-          "pitch": -30
+          "pitch": -68
         },
         "leftLeg": {
-          "pitch": -25
+          "pitch": 40
         }
       },
       {
         "tick": 28,
         "easing": "InOutSine",
         "body": {
-          "y": -3.5
+          "y": -0.28
         },
         "torso": {
-          "pitch": -28
+          "pitch": 16
         },
         "head": {
-          "pitch": -12,
-          "roll": 10
+          "pitch": -6,
+          "roll": 8
         },
         "rightArm": {
-          "pitch": -65,
-          "yaw": -12
+          "pitch": -86,
+          "yaw": -16
         },
         "leftArm": {
-          "pitch": -65,
-          "yaw": 12
+          "pitch": -86,
+          "yaw": 16
         },
         "rightLeg": {
-          "pitch": -30
+          "pitch": -68
         },
         "leftLeg": {
-          "pitch": -25
+          "pitch": 40
         }
       }
     ]

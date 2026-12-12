@@ -1,55 +1,55 @@
 {
   "name": "Meditation Mode",
   "author": "Modded Vanilla",
-  "description": "Levitate peacefully in serene meditation.",
+  "description": "Floating peacefully cross-legged in zen meditation.",
   "uuid": "89deff19-17d2-595d-a3ca-2e9844c236bf",
   "emote": {
     "isLoop": true,
-    "returnTick": 10,
+    "returnTick": 0,
     "beginTick": 0,
-    "endTick": 40,
-    "stopTick": 46,
+    "endTick": 36,
+    "stopTick": 42,
     "degrees": true,
-    "previewTick": 13,
+    "previewTick": 12,
     "moves": [
       {
-        "tick": 10,
+        "tick": 0,
         "easing": "InOutSine",
         "body": {
-          "y": 3.5
+          "y": 0.28
         },
         "torso": {
           "pitch": 0
         },
         "head": {
-          "pitch": 6
+          "pitch": 8
         },
         "rightArm": {
-          "pitch": -48,
-          "roll": 35,
-          "yaw": -18
+          "pitch": -46,
+          "yaw": -28,
+          "roll": 22
         },
         "leftArm": {
-          "pitch": -48,
-          "roll": -35,
-          "yaw": 18
+          "pitch": -46,
+          "yaw": 28,
+          "roll": -22
         },
         "rightLeg": {
           "pitch": -82,
-          "yaw": 42,
+          "yaw": 34,
           "roll": -18
         },
         "leftLeg": {
           "pitch": -82,
-          "yaw": -42,
+          "yaw": -34,
           "roll": 18
         }
       },
       {
-        "tick": 25,
+        "tick": 18,
         "easing": "InOutSine",
         "body": {
-          "y": 5.5
+          "y": 0.44
         },
         "torso": {
           "pitch": 0
@@ -59,55 +59,55 @@
         },
         "rightArm": {
           "pitch": -48,
-          "roll": 38,
-          "yaw": -18
+          "yaw": -28,
+          "roll": 24
         },
         "leftArm": {
           "pitch": -48,
-          "roll": -38,
-          "yaw": 18
+          "yaw": 28,
+          "roll": -24
         },
         "rightLeg": {
           "pitch": -82,
-          "yaw": 42,
+          "yaw": 34,
           "roll": -18
         },
         "leftLeg": {
           "pitch": -82,
-          "yaw": -42,
+          "yaw": -34,
           "roll": 18
         }
       },
       {
-        "tick": 40,
+        "tick": 36,
         "easing": "InOutSine",
         "body": {
-          "y": 3.5
+          "y": 0.28
         },
         "torso": {
           "pitch": 0
         },
         "head": {
-          "pitch": 6
+          "pitch": 8
         },
         "rightArm": {
-          "pitch": -48,
-          "roll": 35,
-          "yaw": -18
+          "pitch": -46,
+          "yaw": -28,
+          "roll": 22
         },
         "leftArm": {
-          "pitch": -48,
-          "roll": -35,
-          "yaw": 18
+          "pitch": -46,
+          "yaw": 28,
+          "roll": -22
         },
         "rightLeg": {
           "pitch": -82,
-          "yaw": 42,
+          "yaw": 34,
           "roll": -18
         },
         "leftLeg": {
           "pitch": -82,
-          "yaw": -42,
+          "yaw": -34,
           "roll": 18
         }
       }

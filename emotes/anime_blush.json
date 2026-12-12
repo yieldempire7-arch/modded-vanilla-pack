@@ -1,90 +1,111 @@
 {
   "name": "Anime Blush",
   "author": "Modded Vanilla",
-  "description": "Shy \ud83d\udc49\ud83d\udc48 poking fingers together!",
+  "description": "Shy blushing pose tapping fingers together!",
   "uuid": "48717a93-7653-5ddc-8c44-dc89ad87945c",
   "emote": {
     "isLoop": true,
-    "returnTick": 6,
+    "returnTick": 0,
     "beginTick": 0,
-    "endTick": 28,
-    "stopTick": 34,
+    "endTick": 24,
+    "stopTick": 30,
     "degrees": true,
-    "previewTick": 9,
+    "previewTick": 8,
     "moves": [
       {
-        "tick": 6,
+        "tick": 0,
         "easing": "InOutSine",
-        "torso": {
-          "pitch": -8
+        "body": {
+          "y": 0.0
         },
         "head": {
-          "pitch": 18,
-          "roll": 10
-        },
-        "rightArm": {
-          "pitch": -62,
-          "yaw": -36
-        },
-        "leftArm": {
-          "pitch": -62,
-          "yaw": 36
-        },
-        "rightLeg": {
-          "yaw": -18
-        },
-        "leftLeg": {
-          "yaw": 18
-        }
-      },
-      {
-        "tick": 14,
-        "easing": "InOutSine",
-        "torso": {
-          "pitch": -8
-        },
-        "head": {
-          "pitch": 20,
+          "pitch": 14,
           "roll": -10
         },
+        "torso": {
+          "roll": -4
+        },
         "rightArm": {
-          "pitch": -66,
-          "yaw": -42
+          "pitch": -70,
+          "yaw": -35
         },
         "leftArm": {
-          "pitch": -66,
-          "yaw": 42
+          "pitch": -70,
+          "yaw": 35
         },
         "rightLeg": {
-          "yaw": -18
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         },
         "leftLeg": {
-          "yaw": 18
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
-        "tick": 28,
+        "tick": 12,
         "easing": "InOutSine",
-        "torso": {
-          "pitch": -8
+        "body": {
+          "y": 0.0
         },
         "head": {
-          "pitch": 18,
+          "pitch": 14,
           "roll": 10
         },
+        "torso": {
+          "roll": 4
+        },
         "rightArm": {
-          "pitch": -62,
-          "yaw": -36
+          "pitch": -74,
+          "yaw": -32
         },
         "leftArm": {
-          "pitch": -62,
-          "yaw": 36
+          "pitch": -74,
+          "yaw": 32
         },
         "rightLeg": {
-          "yaw": -18
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         },
         "leftLeg": {
-          "yaw": 18
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "InOutSine",
+        "body": {
+          "y": 0.0
+        },
+        "head": {
+          "pitch": 14,
+          "roll": -10
+        },
+        "torso": {
+          "roll": -4
+        },
+        "rightArm": {
+          "pitch": -70,
+          "yaw": -35
+        },
+        "leftArm": {
+          "pitch": -70,
+          "yaw": 35
+        },
+        "rightLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftLeg": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       }
     ]

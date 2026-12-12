@@ -1,7 +1,7 @@
 {
   "name": "Around the World",
   "author": "Modded Vanilla",
-  "description": "Smooth rhythmic groove sway!",
+  "description": "Smooth grounded rhythmic groove sway!",
   "uuid": "ad49dcdc-16c4-5ea8-8e1d-f0c0c0fc356b",
   "emote": {
     "isLoop": true,
@@ -16,140 +16,148 @@
         "tick": 0,
         "easing": "InOutSine",
         "body": {
-          "y": 0
+          "y": 0.0
         },
         "torso": {
-          "roll": -12,
-          "yaw": -15
+          "roll": -10,
+          "yaw": -14
         },
         "head": {
-          "roll": 10
+          "roll": 8
         },
         "rightArm": {
           "pitch": -60,
-          "roll": 45
+          "roll": 42
         },
         "leftArm": {
           "pitch": -20,
-          "roll": -25
+          "roll": -22
         },
         "rightLeg": {
-          "pitch": 10
+          "pitch": 8
         },
         "leftLeg": {
-          "pitch": -10
+          "pitch": -8
         }
       },
       {
         "tick": 8,
         "easing": "InOutSine",
         "body": {
-          "y": -1.5
+          "y": -0.05
         },
         "torso": {
           "roll": 0,
           "yaw": 0
         },
         "head": {
-          "pitch": 10
+          "pitch": 8
         },
         "rightArm": {
-          "pitch": -90,
-          "roll": 15
+          "pitch": -88,
+          "roll": 14
         },
         "leftArm": {
-          "pitch": -90,
-          "roll": -15
+          "pitch": -88,
+          "roll": -14
         },
         "rightLeg": {
-          "pitch": -10
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         },
         "leftLeg": {
-          "pitch": 10
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
         "tick": 16,
         "easing": "InOutSine",
         "body": {
-          "y": 0
+          "y": 0.0
         },
         "torso": {
-          "roll": 12,
-          "yaw": 15
+          "roll": 10,
+          "yaw": 14
         },
         "head": {
-          "roll": -10
+          "roll": -8
         },
         "rightArm": {
           "pitch": -20,
-          "roll": 25
+          "roll": 22
         },
         "leftArm": {
           "pitch": -60,
-          "roll": -45
+          "roll": -42
         },
         "rightLeg": {
-          "pitch": -10
+          "pitch": -8
         },
         "leftLeg": {
-          "pitch": 10
+          "pitch": 8
         }
       },
       {
         "tick": 24,
         "easing": "InOutSine",
         "body": {
-          "y": -1.5
+          "y": -0.05
         },
         "torso": {
           "roll": 0,
           "yaw": 0
         },
         "head": {
-          "pitch": -8
+          "pitch": -6
         },
         "rightArm": {
           "pitch": -45,
-          "roll": 60
+          "roll": 55
         },
         "leftArm": {
           "pitch": -45,
-          "roll": -60
+          "roll": -55
         },
         "rightLeg": {
-          "pitch": 10
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         },
         "leftLeg": {
-          "pitch": -10
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
         }
       },
       {
         "tick": 32,
         "easing": "InOutSine",
         "body": {
-          "y": 0
+          "y": 0.0
         },
         "torso": {
-          "roll": -12,
-          "yaw": -15
+          "roll": -10,
+          "yaw": -14
         },
         "head": {
-          "roll": 10
+          "roll": 8
         },
         "rightArm": {
           "pitch": -60,
-          "roll": 45
+          "roll": 42
         },
         "leftArm": {
           "pitch": -20,
-          "roll": -25
+          "roll": -22
         },
         "rightLeg": {
-          "pitch": 10
+          "pitch": 8
         },
         "leftLeg": {
-          "pitch": -10
+          "pitch": -8
         }
       }
     ]

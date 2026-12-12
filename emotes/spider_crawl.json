@@ -1,96 +1,96 @@
 {
   "name": "Spider Crawl",
   "author": "Modded Vanilla",
-  "description": "Creepy all-fours spider crawl!",
+  "description": "Creepy rapid spider-like crawl across the floor!",
   "uuid": "3b2f84fb-a7d3-559f-9613-f38593c744f2",
   "emote": {
     "isLoop": true,
-    "returnTick": 4,
+    "returnTick": 0,
     "beginTick": 0,
-    "endTick": 20,
-    "stopTick": 26,
+    "endTick": 16,
+    "stopTick": 22,
     "degrees": true,
-    "previewTick": 6,
+    "previewTick": 5,
     "moves": [
       {
-        "tick": 4,
+        "tick": 0,
         "easing": "InOutSine",
         "body": {
-          "pitch": -78,
-          "y": -9.5
+          "pitch": 74,
+          "y": -0.52
         },
         "head": {
-          "pitch": -65
+          "pitch": -60
         },
         "rightArm": {
           "pitch": -115,
-          "roll": 38
+          "roll": 36
         },
         "leftArm": {
           "pitch": -65,
-          "roll": -28
+          "roll": -26
         },
         "rightLeg": {
-          "pitch": -45,
-          "roll": 25
+          "pitch": -42,
+          "roll": 24
         },
         "leftLeg": {
-          "pitch": 25,
-          "roll": -25
+          "pitch": 24,
+          "roll": -24
         }
       },
       {
-        "tick": 12,
+        "tick": 8,
         "easing": "InOutSine",
         "body": {
-          "pitch": -78,
-          "y": -9.5
+          "pitch": 74,
+          "y": -0.52
         },
         "head": {
-          "pitch": -65
+          "pitch": -60
         },
         "rightArm": {
           "pitch": -65,
-          "roll": 28
+          "roll": 26
         },
         "leftArm": {
           "pitch": -115,
-          "roll": -38
+          "roll": -36
         },
         "rightLeg": {
-          "pitch": 25,
-          "roll": 25
+          "pitch": 24,
+          "roll": 24
         },
         "leftLeg": {
-          "pitch": -45,
-          "roll": -25
+          "pitch": -42,
+          "roll": -24
         }
       },
       {
-        "tick": 20,
+        "tick": 16,
         "easing": "InOutSine",
         "body": {
-          "pitch": -78,
-          "y": -9.5
+          "pitch": 74,
+          "y": -0.52
         },
         "head": {
-          "pitch": -65
+          "pitch": -60
         },
         "rightArm": {
           "pitch": -115,
-          "roll": 38
+          "roll": 36
         },
         "leftArm": {
           "pitch": -65,
-          "roll": -28
+          "roll": -26
         },
         "rightLeg": {
-          "pitch": -45,
-          "roll": 25
+          "pitch": -42,
+          "roll": 24
         },
         "leftLeg": {
-          "pitch": 25,
-          "roll": -25
+          "pitch": 24,
+          "roll": -24
         }
       }
     ]
