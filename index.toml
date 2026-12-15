@@ -802,11 +802,11 @@ hash = "c5df486e18fcb1b3630865c239440b8d6d1dbc762e467850e4a2707a9477acff"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "69db3ab75eb7cd8011e48d6fc3a69b4acbd29e67c05c7c96b367fd9de199b356"
+hash = "abe6339b6892e907f7b0342653e5c30e45252a8c88718b84788cbcbc15d5f0e6"
 
 [[files]]
 file = "config/servercore/optimizations.yml"
-hash = "2874a0c364bd6eced35d3b2fe2541c62be1bc90e17dd3472cd4eb9e5423cdcca"
+hash = "77b21881cb889b5dd9eac7d81a737ffbac278de9e1104a46cf56d3c98ddefeaa"
 
 [[files]]
 file = "config/shulkerdropstwo.json5"
