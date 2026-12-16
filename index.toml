@@ -2131,7 +2131,7 @@ metafile = true
 
 [[files]]
 file = "mods/betterallay-[FABRIC]-1.4.0-1.21.1.jar"
-hash = "777eeff72e69a00330f83cc7b8c3e3a8c19a7f3122472623c76209b183d78eaf"
+hash = "43a691b556ed1658a1ee0ccaa4f0bb7d9d62e718eef945cf7c41530225fe3334"
 
 [[files]]
 file = "mods/bettercoppergolem-FABRIC-2.5.0-26.2.jar"
