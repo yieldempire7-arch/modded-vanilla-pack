@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2c540e24b60d5557c1213b176e273573b6cfb42ccf3129d83b77de756e1f56aa"
+hash = "2f83b29568de31e6c916ccd07e4cd09b3ee1db6043dd2c3515ff1592029be7fc"
 
 [versions]
 fabric = "0.19.5"
