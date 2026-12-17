@@ -2333,7 +2333,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "b2beaa1d8083eabc91e4581bcd1bce5d928dfdd1ea52b867236c17774924a08e"
+hash = "46144bb47e58678a70e1a34d4e4d1dc23ace03a010b8bb15693dd7e5eb0e81ab"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -3397,7 +3397,7 @@ metafile = true
 
 [[files]]
 file = "mods/wearable_lantern-1.0.0.jar"
-hash = "1c8633ac26a7eca81515077cf5d3d98ef178929197f50017de2c0ddf4d664ceb"
+hash = "d0c0725d7e6f34b7deb54203646c1de3ccdb4d864cb6285842e4dd27a1151dd0"
 
 [[files]]
 file = "mods/weather-glass.pw.toml"
