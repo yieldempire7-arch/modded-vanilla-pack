@@ -1206,7 +1206,7 @@ hash = "7e4da0a318059c3d53a892ae308e2b64f01d7cbd325e228db0caeb1f39fdad51"
 
 [[files]]
 file = "emotes/anime_furious.json"
-hash = "54f7b01b480a569af2cdafe55b55aef3739b57ca0785f6c2da5f3d338d7601e6"
+hash = "5efdc66b9e453ac20461a152177e5d1370a7f201dd8a2ae5bc25535bf05e4215"
 
 [[files]]
 file = "emotes/anime_furious.png"
@@ -1302,7 +1302,7 @@ hash = "c0d0a6046f9ed8585b1e0685ee6cb33ae7f6321320bfe6a9dd50c788cec5df43"
 
 [[files]]
 file = "emotes/catch_some_zs.json"
-hash = "35436d456336f9a2f8028966afc80e3ea3994dd1bf04e98fe02612b077f4ebf5"
+hash = "3c4f7fdbd5b78e5b9ea4bc382cd228620486ca5720077ce6fb98bf54a2e0b5d8"
 
 [[files]]
 file = "emotes/catch_some_zs.png"
@@ -1350,7 +1350,7 @@ hash = "38a48eff3c098773f9034ede783d7f168e31842bf52467fe40c83a601399f98b"
 
 [[files]]
 file = "emotes/criss_cross.json"
-hash = "864afe957bcdc0905a2a5d32f227b395c8bc6d3134550925cf1a2096aa1fadc4"
+hash = "2f02ee4164913161bfb51d20cb46877b5d1591c0189ff78d1c7e216d9d553f14"
 
 [[files]]
 file = "emotes/criss_cross.png"
@@ -1406,7 +1406,7 @@ hash = "a012538cedd54075b0784feb73992486561d3f2e268c176670deb25e9e79a3c8"
 
 [[files]]
 file = "emotes/flop.json"
-hash = "68928460b8f78880d7725a6e862ddeb4bd20cc5d8094929ab556b445f75dc198"
+hash = "d1a6b0c68ad0ce07c087670f306e773c6e6c39b8508fb37bda956facf5547f40"
 
 [[files]]
 file = "emotes/flop.png"
@@ -1470,7 +1470,7 @@ hash = "a012538cedd54075b0784feb73992486561d3f2e268c176670deb25e9e79a3c8"
 
 [[files]]
 file = "emotes/jumpscare.json"
-hash = "a70af56c8811b483fa6604f280d7adbd533f58e15d2b19ea8cb4d8c1c16de3f5"
+hash = "7b4c3cfca9428b4b234eb095807069321cb589048611758c7e12082bc7d340d1"
 
 [[files]]
 file = "emotes/jumpscare.png"
@@ -1614,7 +1614,7 @@ hash = "bfeea16fa38c869ba49c05c048bce4fce9c0b9c55c3bb8d02be6e741053c6aea"
 
 [[files]]
 file = "emotes/want_a_cat.json"
-hash = "0c414bb3615c9b1a0b519503695c44c4c1fec805deca9d52b10e5c72e4bd9c0c"
+hash = "3164b280b50d40a9f163df71da5f9afccb31620f8abd382fd02fed4aa838fdb0"
 
 [[files]]
 file = "emotes/want_a_cat.png"
@@ -2317,7 +2317,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "315029d54fd097411efbae91b887b5a5c64f7ced6e8efdc1f482152cd1e1252f"
+hash = "c97f5a460d881da5f0cce1cf26c9ad1e252ad9a9437c52e1a6ab825119cf570d"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"

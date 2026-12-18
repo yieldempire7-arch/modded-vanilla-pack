@@ -16,8 +16,8 @@
         "tick": 4,
         "easing": "InQuad",
         "body": {
-          "pitch": 20,
-          "y": 0.06
+          "pitch": -22,
+          "y": 0.04
         },
         "rightArm": {
           "roll": 50
@@ -30,11 +30,11 @@
         "tick": 10,
         "easing": "OutBounce",
         "body": {
-          "pitch": 86,
+          "pitch": -86,
           "y": -0.64
         },
         "head": {
-          "pitch": -20,
+          "pitch": 12,
           "yaw": 35
         },
         "rightArm": {
@@ -56,11 +56,11 @@
         "tick": 26,
         "easing": "Linear",
         "body": {
-          "pitch": 86,
+          "pitch": -86,
           "y": -0.64
         },
         "head": {
-          "pitch": -20,
+          "pitch": 12,
           "yaw": 35
         },
         "rightArm": {

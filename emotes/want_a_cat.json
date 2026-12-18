@@ -16,84 +16,96 @@
         "tick": 8,
         "easing": "InOutSine",
         "body": {
-          "y": -0.56
+          "y": 0.0
         },
         "torso": {
-          "pitch": -12
+          "pitch": -8
         },
         "head": {
-          "pitch": 8,
+          "pitch": 6,
           "roll": 8
         },
         "rightArm": {
-          "pitch": -82,
-          "yaw": -14
+          "pitch": -104,
+          "yaw": -16,
+          "roll": -6
         },
         "leftArm": {
-          "pitch": -82,
-          "yaw": 14
+          "pitch": -104,
+          "yaw": 16,
+          "roll": 6
         },
         "rightLeg": {
-          "pitch": -84
+          "pitch": 0,
+          "roll": 4
         },
         "leftLeg": {
-          "pitch": -84
+          "pitch": 0,
+          "roll": -4
         }
       },
       {
         "tick": 18,
         "easing": "InOutSine",
         "body": {
-          "y": -0.56
+          "y": 0.0
         },
         "torso": {
-          "pitch": -14
+          "pitch": -10
         },
         "head": {
-          "pitch": 8,
+          "pitch": 6,
           "roll": -8
         },
         "rightArm": {
-          "pitch": -90,
-          "yaw": -14
+          "pitch": -110,
+          "yaw": -16,
+          "roll": -6
         },
         "leftArm": {
-          "pitch": -90,
-          "yaw": 14
+          "pitch": -110,
+          "yaw": 16,
+          "roll": 6
         },
         "rightLeg": {
-          "pitch": -84
+          "pitch": 0,
+          "roll": 4
         },
         "leftLeg": {
-          "pitch": -84
+          "pitch": 0,
+          "roll": -4
         }
       },
       {
         "tick": 28,
         "easing": "InOutSine",
         "body": {
-          "y": -0.56
+          "y": 0.0
         },
         "torso": {
-          "pitch": -12
+          "pitch": -8
         },
         "head": {
-          "pitch": 8,
+          "pitch": 6,
           "roll": 8
         },
         "rightArm": {
-          "pitch": -82,
-          "yaw": -14
+          "pitch": -104,
+          "yaw": -16,
+          "roll": -6
         },
         "leftArm": {
-          "pitch": -82,
-          "yaw": 14
+          "pitch": -104,
+          "yaw": 16,
+          "roll": 6
         },
         "rightLeg": {
-          "pitch": -84
+          "pitch": 0,
+          "roll": 4
         },
         "leftLeg": {
-          "pitch": -84
+          "pitch": 0,
+          "roll": -4
         }
       }
     ]
