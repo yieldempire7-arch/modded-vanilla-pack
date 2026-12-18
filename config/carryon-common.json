@@ -276,7 +276,8 @@
       "simulated:*",
       "aeronautics:*",
       "offroad:*",
-      "coloreditemframes:*"
+      "coloreditemframes:*",
+      "guardvillagers:guard"
     ],
     "//forbiddenStacking": "Entities that cannot have other entities stacked on top of them",
     "forbiddenStacking": [

@@ -40,6 +40,7 @@ whitelisted_mobs: []
 
 # Mobs that are not allowed to be picked up.
 blacklisted_mobs:
+- guardvillagers:guard
 - ?baby
 - ?hostile
 - wither
