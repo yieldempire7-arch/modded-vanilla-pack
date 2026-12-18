@@ -16,26 +16,25 @@
         "tick": 8,
         "easing": "InOutSine",
         "body": {
-          "y": -0.26
+          "y": -0.48
         },
         "torso": {
-          "pitch": 12
+          "pitch": -14
         },
         "head": {
-          "yaw": -20,
-          "pitch": -6
+          "pitch": 6,
+          "yaw": -8
         },
         "rightArm": {
-          "pitch": -125,
-          "yaw": -32,
-          "roll": 16
+          "pitch": -42,
+          "yaw": -16
         },
         "leftArm": {
-          "pitch": -40,
-          "yaw": 10
+          "pitch": -18,
+          "roll": -10
         },
         "rightLeg": {
-          "pitch": -74
+          "pitch": -86
         },
         "leftLeg": {
           "pitch": 42
@@ -45,26 +44,25 @@
         "tick": 20,
         "easing": "InOutSine",
         "body": {
-          "y": -0.26
+          "y": -0.48
         },
         "torso": {
-          "pitch": 12
+          "pitch": -14
         },
         "head": {
-          "yaw": 20,
-          "pitch": -6
+          "pitch": 6,
+          "yaw": 12
         },
         "rightArm": {
-          "pitch": -125,
-          "yaw": -32,
-          "roll": 16
+          "pitch": -42,
+          "yaw": -16
         },
         "leftArm": {
-          "pitch": -40,
-          "yaw": 10
+          "pitch": -18,
+          "roll": -10
         },
         "rightLeg": {
-          "pitch": -74
+          "pitch": -86
         },
         "leftLeg": {
           "pitch": 42
@@ -74,26 +72,25 @@
         "tick": 32,
         "easing": "InOutSine",
         "body": {
-          "y": -0.26
+          "y": -0.48
         },
         "torso": {
-          "pitch": 12
+          "pitch": -14
         },
         "head": {
-          "yaw": -20,
-          "pitch": -6
+          "pitch": 6,
+          "yaw": -8
         },
         "rightArm": {
-          "pitch": -125,
-          "yaw": -32,
-          "roll": 16
+          "pitch": -42,
+          "yaw": -16
         },
         "leftArm": {
-          "pitch": -40,
-          "yaw": 10
+          "pitch": -18,
+          "roll": -10
         },
         "rightLeg": {
-          "pitch": -74
+          "pitch": -86
         },
         "leftLeg": {
           "pitch": 42

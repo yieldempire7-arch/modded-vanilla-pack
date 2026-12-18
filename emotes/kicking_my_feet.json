@@ -16,77 +16,77 @@
         "tick": 6,
         "easing": "InOutSine",
         "body": {
-          "pitch": 82,
-          "y": -0.62
+          "pitch": -82,
+          "y": -0.68
         },
         "head": {
-          "pitch": -62
+          "pitch": 56
         },
         "rightArm": {
-          "pitch": -125,
-          "yaw": -22
+          "pitch": -120,
+          "yaw": -20
         },
         "leftArm": {
-          "pitch": -125,
-          "yaw": 22
+          "pitch": -120,
+          "yaw": 20
         },
         "rightLeg": {
           "pitch": 55
         },
         "leftLeg": {
-          "pitch": 15
+          "pitch": 12
         }
       },
       {
         "tick": 15,
         "easing": "InOutSine",
         "body": {
-          "pitch": 82,
-          "y": -0.62
+          "pitch": -82,
+          "y": -0.68
         },
         "head": {
-          "pitch": -58,
+          "pitch": 52,
           "roll": 6
         },
         "rightArm": {
-          "pitch": -125,
-          "yaw": -22
+          "pitch": -120,
+          "yaw": -20
         },
         "leftArm": {
-          "pitch": -125,
-          "yaw": 22
+          "pitch": -120,
+          "yaw": 20
         },
         "rightLeg": {
-          "pitch": 15
+          "pitch": 12
         },
         "leftLeg": {
-          "pitch": 58
+          "pitch": 55
         }
       },
       {
         "tick": 24,
         "easing": "InOutSine",
         "body": {
-          "pitch": 82,
-          "y": -0.62
+          "pitch": -82,
+          "y": -0.68
         },
         "head": {
-          "pitch": -62,
+          "pitch": 56,
           "roll": -6
         },
         "rightArm": {
-          "pitch": -125,
-          "yaw": -22
+          "pitch": -120,
+          "yaw": -20
         },
         "leftArm": {
-          "pitch": -125,
-          "yaw": 22
+          "pitch": -120,
+          "yaw": 20
         },
         "rightLeg": {
           "pitch": 55
         },
         "leftLeg": {
-          "pitch": 15
+          "pitch": 12
         }
       }
     ]

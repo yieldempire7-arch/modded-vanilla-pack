@@ -19,7 +19,7 @@
           "y": -0.04
         },
         "torso": {
-          "pitch": 22,
+          "pitch": -22,
           "roll": -12
         },
         "head": {
@@ -48,7 +48,7 @@
           "y": 0.0
         },
         "torso": {
-          "pitch": 24,
+          "pitch": -24,
           "roll": 12
         },
         "head": {
@@ -77,7 +77,7 @@
           "y": -0.04
         },
         "torso": {
-          "pitch": 22,
+          "pitch": -22,
           "roll": -12
         },
         "head": {

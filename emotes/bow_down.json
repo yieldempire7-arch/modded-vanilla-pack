@@ -16,62 +16,54 @@
         "tick": 8,
         "easing": "InOutSine",
         "body": {
-          "y": 0.0
+          "y": -0.1
         },
         "torso": {
-          "pitch": 56
+          "pitch": -56
         },
         "head": {
-          "pitch": 18
+          "pitch": 24
         },
         "rightArm": {
-          "pitch": -45,
-          "yaw": -40
+          "pitch": -40,
+          "yaw": -35
         },
         "leftArm": {
-          "pitch": 20,
-          "roll": -20
+          "pitch": 24,
+          "roll": -16
         },
         "rightLeg": {
-          "pitch": 0,
-          "yaw": 0,
-          "roll": 0
+          "pitch": 0
         },
         "leftLeg": {
-          "pitch": 0,
-          "yaw": 0,
-          "roll": 0
+          "pitch": 0
         }
       },
       {
         "tick": 22,
         "easing": "InOutSine",
         "body": {
-          "y": 0.0
+          "y": -0.1
         },
         "torso": {
-          "pitch": 56
+          "pitch": -56
         },
         "head": {
-          "pitch": 18
+          "pitch": 24
         },
         "rightArm": {
-          "pitch": -45,
-          "yaw": -40
+          "pitch": -40,
+          "yaw": -35
         },
         "leftArm": {
-          "pitch": 20,
-          "roll": -20
+          "pitch": 24,
+          "roll": -16
         },
         "rightLeg": {
-          "pitch": 0,
-          "yaw": 0,
-          "roll": 0
+          "pitch": 0
         },
         "leftLeg": {
-          "pitch": 0,
-          "yaw": 0,
-          "roll": 0
+          "pitch": 0
         }
       },
       {
@@ -87,20 +79,18 @@
           "pitch": 0
         },
         "rightArm": {
-          "pitch": 0
+          "pitch": 0,
+          "yaw": 0
         },
         "leftArm": {
-          "pitch": 0
+          "pitch": 0,
+          "roll": 0
         },
         "rightLeg": {
-          "pitch": 0,
-          "yaw": 0,
-          "roll": 0
+          "pitch": 0
         },
         "leftLeg": {
-          "pitch": 0,
-          "yaw": 0,
-          "roll": 0
+          "pitch": 0
         }
       }
     ]

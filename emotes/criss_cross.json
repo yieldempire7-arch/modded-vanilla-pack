@@ -16,10 +16,10 @@
         "tick": 6,
         "easing": "InOutSine",
         "body": {
-          "y": -0.42
+          "y": -0.6
         },
         "torso": {
-          "pitch": 4
+          "pitch": -4
         },
         "head": {
           "roll": -4
@@ -49,10 +49,10 @@
         "tick": 17,
         "easing": "InOutSine",
         "body": {
-          "y": -0.42
+          "y": -0.6
         },
         "torso": {
-          "pitch": 4
+          "pitch": -4
         },
         "head": {
           "roll": 4
@@ -82,10 +82,10 @@
         "tick": 28,
         "easing": "InOutSine",
         "body": {
-          "y": -0.42
+          "y": -0.6
         },
         "torso": {
-          "pitch": 4
+          "pitch": -4
         },
         "head": {
           "roll": -4

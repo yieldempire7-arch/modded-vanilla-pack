@@ -13,84 +13,84 @@
     "previewTick": 9,
     "moves": [
       {
-        "tick": 6,
+        "tick": 8,
         "easing": "InOutSine",
         "body": {
-          "y": -0.34
+          "y": -0.56
         },
         "torso": {
-          "pitch": 54
+          "pitch": -62
         },
         "head": {
-          "pitch": 26
+          "pitch": 36
         },
         "rightArm": {
-          "pitch": -138,
-          "roll": 14
+          "pitch": -128,
+          "roll": 12
         },
         "leftArm": {
-          "pitch": -138,
-          "roll": -14
+          "pitch": -128,
+          "roll": -12
         },
         "rightLeg": {
-          "pitch": -76
+          "pitch": -86
         },
         "leftLeg": {
-          "pitch": -76
+          "pitch": -86
         }
       },
       {
-        "tick": 17,
+        "tick": 18,
         "easing": "InOutSine",
         "body": {
-          "y": -0.34
+          "y": -0.6
         },
         "torso": {
-          "pitch": 14
+          "pitch": -72
         },
         "head": {
-          "pitch": -8
+          "pitch": 44
         },
         "rightArm": {
-          "pitch": -146,
-          "roll": 22
+          "pitch": -138,
+          "roll": 12
         },
         "leftArm": {
-          "pitch": -146,
-          "roll": -22
+          "pitch": -138,
+          "roll": -12
         },
         "rightLeg": {
-          "pitch": -76
+          "pitch": -86
         },
         "leftLeg": {
-          "pitch": -76
+          "pitch": -86
         }
       },
       {
         "tick": 28,
         "easing": "InOutSine",
         "body": {
-          "y": -0.34
+          "y": -0.56
         },
         "torso": {
-          "pitch": 54
+          "pitch": -62
         },
         "head": {
-          "pitch": 26
+          "pitch": 36
         },
         "rightArm": {
-          "pitch": -138,
-          "roll": 14
+          "pitch": -128,
+          "roll": 12
         },
         "leftArm": {
-          "pitch": -138,
-          "roll": -14
+          "pitch": -128,
+          "roll": -12
         },
         "rightLeg": {
-          "pitch": -76
+          "pitch": -86
         },
         "leftLeg": {
-          "pitch": -76
+          "pitch": -86
         }
       }
     ]
