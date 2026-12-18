@@ -10,7 +10,7 @@ hash = "e3020b2adcddabe9978e7b0e5fccfdff3adb8d9288ce6c1111d7d091885381a8"
 
 [[files]]
 file = "config/ClickMobs/config.yml"
-hash = "29d03a6ae543c56486b4353f018b337c85403d5e26891c7df58be90bcac9ad5c"
+hash = "f4460521e10b2809520e67424a18a30a2e8df92ac3b691826496a4dcaae70820"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -238,7 +238,7 @@ hash = "9909d01cf9427ea5d70a66b5c52d2fb7c5e414d410c2e20ae58460661e780de5"
 
 [[files]]
 file = "config/carryon-common.json"
-hash = "902ae6b1c16952143f554171c70c62b7fb93609f85406cc9e0bdba0b03155a1c"
+hash = "1ff9eb067764e7f12c6c4ef85cc821fbabbc925f32293e281cf5bf5bce834531"
 
 [[files]]
 file = "config/chisel.json"
