@@ -25,7 +25,7 @@
   "overrides": {
     "enableVanillaSoupExtraEffects": true,
     "enableRabbitStewBuff": true,
-    "enablePumpkinPieSneakToPlace": false,
+    "enablePumpkinPieSneakToPlace": true,
     "enableCuttingBoardDispenserBehavior": true,
     "stack_size": {
       "enableStackableSoupItems": true,

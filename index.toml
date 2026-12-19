@@ -190,7 +190,7 @@ hash = "3308812ac04a345a093f7fdaf3891bfa21b633e9f50f586972e957417d3454c9"
 
 [[files]]
 file = "config/bettercoppergolemconfig.properties"
-hash = "e897b4b153c02bfa0b5778b4f4308a9269c7014d39c92fe649ae9e68a8641af4"
+hash = "8aa55858ca916788ee4c1695932bbdba63bd06530ecc02ad4d070e36dd6213be"
 
 [[files]]
 file = "config/betterpalegarden.json"
@@ -514,7 +514,7 @@ hash = "bc7d65ca1c81b0316131863b10385e8790e57fdd4f3ec53bc1fc53fce489fe53"
 
 [[files]]
 file = "config/farmersdelight-common.json"
-hash = "2b30d437183d307fdda8e3053a12f9be4434a90f383e5facd08af34fb05d35ba"
+hash = "a58d73085e8fea29dd99bbce6cea5c399ba7488c70cf87f9fd57f1ba93961931"
 
 [[files]]
 file = "config/fastitemframes-client.toml"
@@ -802,7 +802,7 @@ hash = "10c50e7fc37be33cfa9c92c981657f87ef208107209e0cfd6a0777d0b98b2a71"
 
 [[files]]
 file = "config/sensible_stackables/config.toml"
-hash = "c5df486e18fcb1b3630865c239440b8d6d1dbc762e467850e4a2707a9477acff"
+hash = "0d72fd8ea9c7496d8cdc7a491643404ba15931899ca379b89c7e85530b880fdb"
 
 [[files]]
 file = "config/servercore/config.yml"
@@ -998,7 +998,7 @@ hash = "961a398de15c5db5ce71a268f00d50d1a668b64bd09797501ce157b649362e82"
 
 [[files]]
 file = "config/travelersbackpack-server.toml"
-hash = "b04f605cc1ae4ddd9524ce5a42a72452f1e96f351ecdefdfba0cd5962ed18c9e"
+hash = "449aee79843b00f79606323561fcebd302f59c7dba362b5c91943896885b1abd"
 
 [[files]]
 file = "config/trender.json"
