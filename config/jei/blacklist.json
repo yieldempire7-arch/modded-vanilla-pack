@@ -13,5 +13,17 @@
       "id": "custom_blocks:d2_totem_of_shielding"
     },
     "type": "item_stack"
+  },
+  {
+    "ingredient": {
+      "id": "custom_blocks:chef_toque"
+    },
+    "type": "item_stack"
+  },
+  {
+    "ingredient": {
+      "id": "custom_blocks:pirate_tricorne"
+    },
+    "type": "item_stack"
   }
 ]
