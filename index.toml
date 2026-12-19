@@ -634,7 +634,7 @@ hash = "866b0d3890088e93bbaa0eb498bdc610dc043df1af99f43fdc3b46fbca79d360"
 
 [[files]]
 file = "config/jei/blacklist.json"
-hash = "c66fb9adab32e593cff911bc11dd35de4acbc561d0d096a25e63209afbb3a4ed"
+hash = "f9b2e850fb0f1b060e49ebf40099abd71323206a0b859ffc3cf198b228dc3017"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
