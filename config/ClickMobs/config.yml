@@ -81,3 +81,5 @@ blacklisted_items_in_hand:
 - moblassos:emerald_lasso
 - moblassos:hostile_lasso
 - moblassos:creative_lasso
+- custom_blocks:silence_stick
+- custom_blocks:talisman_belt
