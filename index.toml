@@ -3123,7 +3123,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-fabric-0.9.2+mc26.2.pw.toml"
-hash = "bd9b187b1b8e41b29669a93ed5d6031bd812cbee643f2e04f445d9fca76651f4"
+hash = "16ce5345f105b4f9fc4a8e6e502b17b398273166bf104f0f408c0df12c838191"
 metafile = true
 
 [[files]]
