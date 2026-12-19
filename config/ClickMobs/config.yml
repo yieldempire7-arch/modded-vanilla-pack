@@ -83,3 +83,4 @@ blacklisted_items_in_hand:
 - moblassos:creative_lasso
 - custom_blocks:silence_stick
 - custom_blocks:talisman_belt
+- custom_blocks:rotation_stick
