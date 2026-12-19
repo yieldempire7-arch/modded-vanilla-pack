@@ -376,7 +376,7 @@
     },
     "flower_box": {
       "enabled": true,
-      "simple_mode": true
+      "simple_mode": false
     },
     "netherite_doors": {
       "door": true,

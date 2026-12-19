@@ -938,7 +938,7 @@ hash = "22452862fba7d0dc8cb33d1b197f9d971dd4c1ca439287391e72d1013b2e3812"
 
 [[files]]
 file = "config/supplementaries-common.json"
-hash = "ae077a8d039c0ade6dc7cafcea11f870c3ea70c5060bf240e35cc14a748ba204"
+hash = "d698cdec7ce872579b607aae1769f9314d39365df9d9497072fb4fba3250afc0"
 
 [[files]]
 file = "config/swampier_swamps/Client.json5"
@@ -2317,7 +2317,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "aa233dd3fbb9091e4bd7a9e55db763e411f3af8b6601f4a9d41c4245509b8987"
+hash = "b5aa73da82c71c2423a0c24941a1547c2b6363f99c3e97b2e6e9db997ebf67a5"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
