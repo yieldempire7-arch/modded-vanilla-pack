@@ -1813,7 +1813,7 @@ metafile = true
 
 [[files]]
 file = "mods/ImmediatelyFast-Fabric-1.16.4+26.2.pw.toml"
-hash = "bdc7ae5a13c0eda51a357e5b024490bbe0168ffe6393468a1674e9eb207cd359"
+hash = "15445ec12c0f0eb2fd2f37217633ef0d14a67b7f686b165917ada28bcf8e0480"
 metafile = true
 
 [[files]]
@@ -2496,7 +2496,7 @@ hash = "dc3446d462da37b4cdacc46cce9db6167e7cc81aa748015ca52ede1d513bb910"
 
 [[files]]
 file = "mods/emotecraft.pw.toml"
-hash = "68a7d2befb562731053ae9e0757cec18b74d39749f92153fa8ea0348305e7f62"
+hash = "b4d40ba290e4cb0105a0f826b04a361156d99fae06b9e0135415fccc406dc9bc"
 metafile = true
 
 [[files]]
@@ -2534,7 +2534,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity_texture_features-7.2.5-26.2-fabric.pw.toml"
-hash = "be42b33cdf7d2a49d7bb1551b9f47180048c1aafc3f5205640cc97c6ad0a3df1"
+hash = "56657404a27029ad16196536a884d5723cc89302129489665212cf78625806df"
 metafile = true
 
 [[files]]
@@ -2553,7 +2553,7 @@ hash = "510ca45b235120e44615e819dfa5733543e0d201c8b4a7dd7f34a67ed0c11e63"
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "2fff689788e2214c897176418515f2aa832e4ea93dcd09d7947aa1072318db48"
+hash = "a74b5ae8e964694deb267a3e832ae7ebe3ccb56c9295fb431b0e50ee663756e8"
 metafile = true
 
 [[files]]
@@ -2968,7 +2968,7 @@ metafile = true
 
 [[files]]
 file = "mods/player-animation-library.pw.toml"
-hash = "201f2a7a86ff43555627b411ca4f7bd0718cc784c4ea2a3f616bb7e77ba41ef6"
+hash = "fce0c3dcdbb1793874431a1aa61aa980a2e37192761a86e1bc6ff978f04966a6"
 metafile = true
 
 [[files]]
@@ -3123,7 +3123,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-fabric-0.9.2+mc26.2.pw.toml"
-hash = "16ce5345f105b4f9fc4a8e6e502b17b398273166bf104f0f408c0df12c838191"
+hash = "bd9b187b1b8e41b29669a93ed5d6031bd812cbee643f2e04f445d9fca76651f4"
 metafile = true
 
 [[files]]
