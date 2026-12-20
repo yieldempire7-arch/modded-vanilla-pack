@@ -1773,11 +1773,6 @@ hash = "2634d06b5d42aacb14b15d961028c0376d511963ec5090e59b55928f476c8704"
 metafile = true
 
 [[files]]
-file = "mods/Essential_1-4-1-1_fabric_26-2.pw.toml"
-hash = "2514f536487cbbd70f0fefc5373b44c0ad01e8e3299f6e3ca389410f0d523653"
-metafile = true
-
-[[files]]
 file = "mods/FantasticWings-v26.2.0-mc26.2.x-Fabric.pw.toml"
 hash = "8fbb30310fcd909a30fdb624d8746a788e82a640bf87f8d0854d84bf8a43715a"
 metafile = true
@@ -2540,6 +2535,11 @@ metafile = true
 [[files]]
 file = "mods/entityculling-fabric-1.11.2-mc26.2.pw.toml"
 hash = "51c7ed0a0f8306df178dc705617c4ffb133af6337a85176269e89cdd80c8d86b"
+metafile = true
+
+[[files]]
+file = "mods/essential.pw.toml"
+hash = "2896e770324c398c442d8b503e8339ed8a44910a21a212d7e86e0316f528cab9"
 metafile = true
 
 [[files]]
