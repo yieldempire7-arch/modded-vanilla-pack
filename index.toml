@@ -746,7 +746,7 @@ hash = "b91c5e02339d06493cdc9179503e78bf9747f9960f5378e463fbe7b92cd66982"
 
 [[files]]
 file = "config/particle_core_config.toml"
-hash = "9185f0d6a3c4bd34f05485438ed1e50c8096cf674765f34730b07fa03775a4db"
+hash = "dd1aa8a502c5e1a3ec5fa985f00d596b3b051b85f6e70cb9429da87d6912ff48"
 
 [[files]]
 file = "config/particle_core_disabled_optimizations_v2.json"
@@ -2312,7 +2312,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "c3f81c659d298e066fba4d81ef650bbebffa54150dcc50c2bcfe0a2fb3cda1ff"
+hash = "6467f6ae7b1b67390f9a888cfe33ffb7906a74bf4118ba490501502d6233da87"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
