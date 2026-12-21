@@ -318,7 +318,7 @@ hash = "e31db3c9c3d75408ff1e550e0748e2e306008562b56927870e56f47ea02f946b"
 
 [[files]]
 file = "config/crittersandcompanions-common.json5"
-hash = "6c71ae8e49bbd1da8e98d86e218db5479e62a540cf44c4df49426e4d2b690209"
+hash = "03b94951985a59a5d1bd2fc9ad4d1bacd6fd8ec4862bd42eeef1f18365791fe2"
 
 [[files]]
 file = "config/cropsloverain.toml"
@@ -2312,7 +2312,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "ebc5aa541ce934a25ddfd6b36a3ab1b4fef84763a612309be81b82e428b3d443"
+hash = "0361b00b01a945fa572926a4eb78bf1bca8e3b23bca567422771bcc1991a78ee"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2661,6 +2661,11 @@ metafile = true
 [[files]]
 file = "mods/immersive-hotbar-1.2.2-26.2.pw.toml"
 hash = "20a3f6d34bfe56f95a5737ea7be004df15f7664e1e8ba8de15939615536248ba"
+metafile = true
+
+[[files]]
+file = "mods/immersive-melodies.pw.toml"
+hash = "cb13497a36c204788c6412c826f11115c7e24bb9b70ad304b60e9516a398b6ba"
 metafile = true
 
 [[files]]
