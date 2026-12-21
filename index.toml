@@ -10,7 +10,7 @@ hash = "e3020b2adcddabe9978e7b0e5fccfdff3adb8d9288ce6c1111d7d091885381a8"
 
 [[files]]
 file = "config/ClickMobs/config.yml"
-hash = "9165ec0b2ca221a16c43cf06661761f2f89547410d419279d7eb6362896e169b"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -2312,7 +2312,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "d1f84af9e2505173c6454f7de70f06f4634763fc2100b498b601289490e26495"
+hash = "87b759432213f1691e3f170fe954755c11ad3c516a225716f8d7e0b08d09bbcb"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
