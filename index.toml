@@ -2169,6 +2169,11 @@ hash = "0d431051bc99b319721b2f9232f11cef92864c39f648f92444bf1d2e0fe2ef07"
 metafile = true
 
 [[files]]
+file = "mods/chefs-delight.pw.toml"
+hash = "161c5f55163bfb76dd8694e95d2fb3bcc7a9f0a02eb0fefa8f54209bc6a579b3"
+metafile = true
+
+[[files]]
 file = "mods/chisel-fabric-2.2.1+mc26.2.pw.toml"
 hash = "aed15ba4efc84c34e7e753bffdf5cc3691a5205f36142e8d63b819d28fa63542"
 metafile = true
@@ -2312,7 +2317,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "f6b2646db5a4d23a30f68e5f95f8dee03876c06c5f1cd0778c913b4ca9490ade"
+hash = "737889716cca7554287a4c331d0d4586d26f95c62b156fdcc41b76e2cada9896"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
