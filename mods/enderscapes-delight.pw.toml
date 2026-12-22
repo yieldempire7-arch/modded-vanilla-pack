@@ -1,0 +1,13 @@
+name = "Enderscape's Delight"
+filename = "enderscapes-delight-0.9.301-26.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lxIYCOcB/versions/nMMnQ4dQ/enderscapes-delight-0.9.301-26.2.jar"
+hash-format = "sha512"
+hash = "57c5ba4ad768b3585816bee92c2734bdbd8bfaee2a59fc2e0bb9170810adb4eba6a7845a45ad88a1dc4c35c512e3e55db1fd2a6bebb2744387bd0984ce9f242b"
+
+[update]
+[update.modrinth]
+mod-id = "lxIYCOcB"
+version = "nMMnQ4dQ"

@@ -2519,6 +2519,11 @@ file = "mods/enderscape-fabric-3.0.6+mc26.2.jar"
 hash = "6597ab272b5543ac881cc19485e0adb882466c130555b516356f7340ef2af4d9"
 
 [[files]]
+file = "mods/enderscapes-delight.pw.toml"
+hash = "5a24ad9cbfaea724a4249c8fe44c8a1bbcf4ef73d14f014da9a107194ff89610"
+metafile = true
+
+[[files]]
 file = "mods/energy-4.1.0-named.jar"
 hash = "4ddf4ec4f6e677ca6745d2c0716b2240891fbbe0ab4092ed3c123441fa6c468c"
 
@@ -2905,6 +2910,11 @@ metafile = true
 [[files]]
 file = "mods/mru-1.0.33+26.2-fabric.pw.toml"
 hash = "4477835fd6ef914ca87d85ae57fa239e32d4eafdaeda47e505071bfea8f9f24d"
+metafile = true
+
+[[files]]
+file = "mods/my-nethers-delight-refabricated.pw.toml"
+hash = "fbe205b23fd6954017964e4fd9e29a5a6a5eeac3b16969810ce2d4d954b480d0"
 metafile = true
 
 [[files]]
@@ -3401,6 +3411,11 @@ metafile = true
 [[files]]
 file = "mods/whaleborne-fabric-26.2-1.2.5.jar"
 hash = "8599fa5a91c9a98865980357b3dde8390e630b816e0a766dc18169f0e7a50f6d"
+
+[[files]]
+file = "mods/wilder-delights.pw.toml"
+hash = "38496d5ee6212762033ac9e6e585aad69c54ab1a79a99e429ee2469f22056212"
+metafile = true
 
 [[files]]
 file = "mods/worldedit-mod-7.4.5.jar"

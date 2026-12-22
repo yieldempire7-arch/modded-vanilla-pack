@@ -1,0 +1,13 @@
+name = "My Nether's Delight Refabricated"
+filename = "mynethersdelight-3.3.0-1.10.4-fabric+26.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uIOfYdnw/versions/bnz8nyFu/mynethersdelight-3.3.0-1.10.4-fabric%2B26.2.jar"
+hash-format = "sha512"
+hash = "c519515368448aff1e755ded65e8b6ebf819ee6c6c70e5f953eca5f539b685738c9e3c2c1c76e173fba414e3d25db543b5a4438ad84f36217028e26f6e68d20a"
+
+[update]
+[update.modrinth]
+mod-id = "uIOfYdnw"
+version = "bnz8nyFu"

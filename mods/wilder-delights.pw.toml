@@ -1,0 +1,13 @@
+name = "Wilder Delights"
+filename = "wilderdelights-1.0.0-26.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2r4rp5Ns/versions/eeUXfbLN/wilderdelights-1.0.0-26.2.jar"
+hash-format = "sha512"
+hash = "c19b187d03746875f86b227c449aba73c93be14b638894eaefdd8d303fd138b99512198b2cf8ed4aef82c74a7732f6d9315484922b78f4f5f55dc65d7666d550"
+
+[update]
+[update.modrinth]
+mod-id = "2r4rp5Ns"
+version = "eeUXfbLN"
