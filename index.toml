@@ -166,7 +166,7 @@ hash = "ac8ae74f0a774a766acb9c99747e65d8741f0bd6bf749e5d61877c5e5637449f"
 
 [[files]]
 file = "config/amendments-client.json"
-hash = "287d98a37b4cc74c6dce8c573adc064d132cd77c91e0da4a7f5bff1b641480e5"
+hash = "5dcc3fad610824e4eac7d59ab930b734b73841317f000ea69719bc52151430ef"
 
 [[files]]
 file = "config/appleskin.json5"
