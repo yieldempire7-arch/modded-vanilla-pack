@@ -166,7 +166,7 @@ hash = "ac8ae74f0a774a766acb9c99747e65d8741f0bd6bf749e5d61877c5e5637449f"
 
 [[files]]
 file = "config/amendments-client.json"
-hash = "5dcc3fad610824e4eac7d59ab930b734b73841317f000ea69719bc52151430ef"
+hash = "287d98a37b4cc74c6dce8c573adc064d132cd77c91e0da4a7f5bff1b641480e5"
 
 [[files]]
 file = "config/appleskin.json5"
@@ -2317,7 +2317,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "39de6901bc9800b80f77db83d3c80155bf3afe44917a599f3d10e2985889cb59"
+hash = "613706c83c88e92021cbaccc071eaba0f3b6cfdb09dfffd7f0fe2e74d4c30024"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
