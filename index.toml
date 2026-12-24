@@ -634,7 +634,7 @@ hash = "866b0d3890088e93bbaa0eb498bdc610dc043df1af99f43fdc3b46fbca79d360"
 
 [[files]]
 file = "config/jei/blacklist.json"
-hash = "64bcad66ce11f0c897690c2bc10f9ee6ed3d21d83074bcb7c2206500cec07305"
+hash = "fcba925668276449b7c77f0595c9fdaec39709ab71c17bc2a8df5dd52a9a4809"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
@@ -2326,7 +2326,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "fa2bdd1746201d43526ea7bf15b572f849def2ee019753e8ab42f8e43fde1dc7"
+hash = "edfa9c17afa3c81309e184de410dc1064b33baad0c0325d190946a5a6f0aa01b"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
