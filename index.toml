@@ -741,6 +741,10 @@ file = "config/netherite_compass.json"
 hash = "0b947156e35e15363e5b9ec0c8215cfc7f1575a2f7b2b7579361233f14e88ff9"
 
 [[files]]
+file = "config/notenoughanimations.json"
+hash = "7de3f5130e6bddd6e5ea56c527b43fe170823016d63c236359a12c036def294e"
+
+[[files]]
 file = "config/onekeyminer.json"
 hash = "b91c5e02339d06493cdc9179503e78bf9747f9960f5378e463fbe7b92cd66982"
 
@@ -2322,7 +2326,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "b924399fb42ae3041534fee94d7f7173c0e01703701550d30fdef6d601d55d8c"
+hash = "c6a6ae1e08011fef87ef22dc228d8308636d31733912c80858a0e1955a2a3942"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
