@@ -314,7 +314,7 @@ hash = "41383900bb68107ab917eeb540f3705dbc8ce180e77d71c60e60182edb2b932c"
 
 [[files]]
 file = "config/critterarmory.json5"
-hash = "e31db3c9c3d75408ff1e550e0748e2e306008562b56927870e56f47ea02f946b"
+hash = "b669f2619a6b0cd28907f1626d026001f59b40400da0c70ba51fb8c85aad4cf5"
 
 [[files]]
 file = "config/crittersandcompanions-common.json5"
@@ -2099,6 +2099,11 @@ hash = "99c8e05211a5a80ab0ed25369e6b3d52fef45ee6f9b5f9ac78d318e0aeac2382"
 metafile = true
 
 [[files]]
+file = "mods/better-combat.pw.toml"
+hash = "229a486a5b8a4f151b921ca86c20b1c8821046219c7b9adb4809fb67f5148dee"
+metafile = true
+
+[[files]]
 file = "mods/better-smoke.pw.toml"
 hash = "c5a24d1ca44e5523c0b320e3ed16141398c66cf0d44a81f454fed6cbf341479d"
 metafile = true
@@ -2317,7 +2322,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "c96fa579cdc4495f8138880d921dc61f904f9241f265214b9217aa0a64b8ccea"
+hash = "9b15c1eff3a1ffaf0f49c796844ec795e76eaac55272832804f4c7b69503e30e"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -2493,6 +2498,16 @@ metafile = true
 [[files]]
 file = "mods/effective-restock_1.0.0_fabric_26.2.jar"
 hash = "dc3446d462da37b4cdacc46cce9db6167e7cc81aa748015ca52ede1d513bb910"
+
+[[files]]
+file = "mods/emf-compat-better-combat.pw.toml"
+hash = "d35c7b09b5e97a5d38a49b1bf5db2b441a8453d2b616da32c148f737697179d5"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-core.pw.toml"
+hash = "aee03497b37ad871e174ad5708287b2e3419720f6f25c6a09ee37c5a181e7044"
+metafile = true
 
 [[files]]
 file = "mods/emotecraft.pw.toml"
@@ -2872,8 +2887,8 @@ hash = "68cae58f45c4f01e501dc373c297b99662294ef487ae04a405d70ce6cbb0f601"
 metafile = true
 
 [[files]]
-file = "mods/mielon's-the-sift-2.0.6-mc26.2-fabric.jar"
-hash = "cfbf48671d43b0f7fdaeab1e109e72d27062ec0f6e6dc3c0b906d490049e1b99"
+file = "mods/mielon's-the-sift-2.0.7-mc26.2-fabric.jar"
+hash = "38c4b248729004124d51d8ef19592e1cb4587f703f85bab97c6328b98bd7dc03"
 
 [[files]]
 file = "mods/mixson-2.2.0-multiloader.pw.toml"
@@ -2947,6 +2962,16 @@ hash = "3799f4c85f0c2a21ffcb31a4c5518dab29113bc3cffa0df5205f5d038f7b45eb"
 [[files]]
 file = "mods/nofarmgriefing-26.2-fabric-v2.1.0.pw.toml"
 hash = "091bd10d484aa614fb52215d2dae136de46e575f6285b35ba0131426e43dd0ef"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations-emf-compat.pw.toml"
+hash = "f921ba573c132c01633fd4da017c19f5b932f36cb6b93bfdd2301e40a00b4772"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "c6aa7d55b3ac8eaeca76d595037c2e1b0057e87efc6f55583a2204af92e0529e"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "EMF Compat: Not Enough Animations"
+filename = "emf_compat_not_enough_animations_fabric_26.2_1.2.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/IGCrWfL7/versions/efw5o1XH/emf_compat_not_enough_animations_fabric_26.2_1.2.1.jar"
+hash-format = "sha512"
+hash = "4dace94900da8e72c4b6fbf13529958786eb3df2bf7d1c90313151c4bf1465488d1137e174307cee9b13463b81459f29933043f6cf3e728bd1b3fdac49076b44"
+
+[update]
+[update.modrinth]
+mod-id = "IGCrWfL7"
+version = "efw5o1XH"

@@ -21,5 +21,7 @@
   // default: true
   "renderPigArmors": true,
   // default: true
+  "renderSheepArmors": true,
+  // default: true
   "modernWolfCollar": true
 }
