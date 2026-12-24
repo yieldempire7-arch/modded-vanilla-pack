@@ -742,7 +742,7 @@ hash = "0b947156e35e15363e5b9ec0c8215cfc7f1575a2f7b2b7579361233f14e88ff9"
 
 [[files]]
 file = "config/notenoughanimations.json"
-hash = "7de3f5130e6bddd6e5ea56c527b43fe170823016d63c236359a12c036def294e"
+hash = "d155de8f642d439230c0eb70ff572d1c94c36cf7fd1274dda2bb4db1f059d80c"
 
 [[files]]
 file = "config/onekeyminer.json"
@@ -2326,7 +2326,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "523128bea4c61015b3ee938be9c10061236a84248185c6d9c99468744342729d"
+hash = "fa2bdd1746201d43526ea7bf15b572f849def2ee019753e8ab42f8e43fde1dc7"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"

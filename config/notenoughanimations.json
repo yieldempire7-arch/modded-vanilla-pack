@@ -49,7 +49,7 @@
   "ladderAnimationArmSpeed": 2.0,
   "enableRotateToLadder": true,
   "enableEatDrinkAnimation": true,
-  "enableRowBoatAnimation": false,
+  "enableRowBoatAnimation": true,
   "enableHorseAnimation": true,
   "enableHorseLegAnimation": false,
   "dontHoldItemsInBed": true,
