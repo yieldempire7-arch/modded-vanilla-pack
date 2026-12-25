@@ -390,7 +390,7 @@ hash = "530741c496e37be8424a03bdd31c310ccd7f577758f42e221cef54cf63051a94"
 
 [[files]]
 file = "config/enchantinginfuser-server.toml"
-hash = "ca340b7d048e6806830a7355cac79a1554c22e3c7f29de04a58ea6f29694b0cd"
+hash = "96a22736d4e54e999de6cb4d4efcac054bf7e19998297e94227249c1ef0ad5f7"
 
 [[files]]
 file = "config/enchdesc.json"
