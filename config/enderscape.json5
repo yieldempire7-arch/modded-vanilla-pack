@@ -4,5 +4,6 @@
   "defaultDataPackNewTerrain": false,
   "supplementVanillaEndCityTreasureLoot": true,
   "supplementVanillaStrongholdLibraryLoot": true,
-  "vanillaWorldWarning": false
+  "vanillaWorldWarning": false,
+  "elytraHungerExhaustion": false
 }

@@ -398,7 +398,7 @@ hash = "07ad4ad48d524e4fa13cccff9875182e8f21cb0a2d08b997f852d137f509ab02"
 
 [[files]]
 file = "config/enderscape.json5"
-hash = "0397efe0ec6de5560bc6ed8f8956feca00d69bc48acd415fe9794828c9a019f4"
+hash = "e6f6b6c8f885d4c4c032575a0b1c6cb989f4b7152d9829836155b99e15dab4ac"
 
 [[files]]
 file = "config/entity_model_features.json"
