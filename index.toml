@@ -3494,10 +3494,6 @@ file = "resourcepacks/FA+All_Extensions-v1.10.1.zip"
 hash = "6a08c962955c2ba08422034f87a851a7000215d33b29396bc03c2e694f65763f"
 
 [[files]]
-file = "resourcepacks/FA+Details-v2.4.zip"
-hash = "486ac7f0c0ca50b448c1add1991e5b0693d9ea4ad67d8be677f5a17763e9b7ce"
-
-[[files]]
 file = "resourcepacks/FA+Emissive-v1.7.zip"
 hash = "fb1c800b4e2ca71906b5a61f16ef7cae4cb81298148c78a3a9195e992a8cb5dd"
 
