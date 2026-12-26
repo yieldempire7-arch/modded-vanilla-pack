@@ -2326,7 +2326,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "90ffaf9c313791a89caeafe4ef11923b82349fa109ee1a9297bf25bfc81c1c47"
+hash = "4101a58af938dac65b3008b5b0247048307cc3b56f57f95d7604bc193fb27745"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -3084,7 +3084,7 @@ metafile = true
 
 [[files]]
 file = "mods/reimaginingpotatoes-fabric-26.2-1.0.0+26.2.jar"
-hash = "461ed9c2dd9bf6a05fbad1ae5d21b25342463e31c1c189de05faff904af6e6f5"
+hash = "22cf18fcb484a6b46170cd78fe1810ce3a5eefd3ba0800500ad2dbd29a346aed"
 
 [[files]]
 file = "mods/reliablenametags-2.0.0+26.2-fabric.jar"
