@@ -336,6 +336,10 @@ def audit_altars_and_structures(mc, errors, warnings):
             errors.append(f"[more_critters] Boss altar {aid} missing from MoreCrittersBlocks")
         if info["bossId"] not in specs:
             errors.append(f"[more_critters] Boss altar {aid} spawns missing boss {info['bossId']!r}")
+        else:
+            boss_lt = os.path.join(MC_RES, "data", "more_critters", "loot_table", "entities", f"{info['bossId']}.json")
+            if not os.path.exists(boss_lt):
+                warnings.append(f"[more_critters] Boss {info['bossId']!r} has NO entity loot table (drops nothing on death!)")
         for esc in info["escorts"]:
             if esc not in specs:
                 errors.append(f"[more_critters] Boss altar {aid} spawns missing escort {esc!r}")
@@ -420,11 +424,12 @@ def audit_collector_trades(mc, rng, spawns, errors, warnings):
     if missing_items:
         errors.append(f"[more_critters] WanderingCollector sells unregistered items (would silently vanish!): {missing_items}")
 
-    # Check if any boss altar is omitted from collector pool (informational warning)
+    # Check if any boss altar is omitted from collector pool (excluding intentionally worldgen-only altars)
+    intentional_worldgen_only = {"evolite_maw_altar"}
     sold_paths = {p for _, p, _, _ in all_trades}
-    unsold_altars = [a for a in mc["altars"] if a not in sold_paths]
+    unsold_altars = [a for a in mc["altars"] if a not in sold_paths and a not in intentional_worldgen_only]
     if unsold_altars:
-        warnings.append(f"[more_critters] Boss altar(s) not sold by WanderingCollector (worldgen-only): {unsold_altars}")
+        warnings.append(f"[more_critters] Boss altar(s) not sold by WanderingCollector: {unsold_altars}")
 
     # Simulate 500 collector spawns using exact shuffle + pick-10 logic
     seen_pool_items = collections.Counter()
