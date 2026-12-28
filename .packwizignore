@@ -1,2 +1,4 @@
 
 config/DistantHorizons.toml
+tests/
+tests/**
