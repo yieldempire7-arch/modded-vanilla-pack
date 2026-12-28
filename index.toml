@@ -1809,7 +1809,7 @@ metafile = true
 
 [[files]]
 file = "mods/InventoryParticles-3.1.0+26.2+fabric.pw.toml"
-hash = "bcb707da1e7958f0b38c26a9777e26e8ba6733229f1ebc3faacda721ebabb6a4"
+hash = "60f9931bc5ac89139b35cb1298e16d5093bcdf8cf76243f6cae7b5d31d64eb3d"
 metafile = true
 
 [[files]]
@@ -2250,7 +2250,7 @@ metafile = true
 
 [[files]]
 file = "mods/connectiblechains-fabric-26.2-2.3.2.pw.toml"
-hash = "1b4db7fc96e962bd121413aef4701b72134dc57c58d072781d8f97e60f15b0ad"
+hash = "dd760d15bbeb126b5479dd9a4995f54a18e8e989f938db9f594a614cfc67f139"
 metafile = true
 
 [[files]]
@@ -2358,7 +2358,7 @@ metafile = true
 
 [[files]]
 file = "mods/deimos-26.2-fabric-2.7.pw.toml"
-hash = "ab73fdc2b20d88f004772d5539daf6fe166d8db6a1ec7e107c24b7e27ac38fc8"
+hash = "c6bdd068567909b4215e05d7b0fc746d3cb5e0fdc6b05890e0ab6a7a73789e11"
 metafile = true
 
 [[files]]
@@ -3172,7 +3172,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple_smithing_overhaul-2.9.10+26.2-fabric.pw.toml"
-hash = "5ab2fb27296bf86a31a9b8a67b0157090a8af2bec0848a3d118d80b011ab4f25"
+hash = "007cad5ea75b14523b3ff4f688746797a391554320fa49d7c9024d57c3d03674"
 metafile = true
 
 [[files]]
@@ -3263,9 +3263,8 @@ file = "mods/sulfurcavesplus-1.1.7-26.2.jar"
 hash = "69e3b6723b9788ff3a16322aad99ac79d3eedf993acb98e730dc9006a890d442"
 
 [[files]]
-file = "mods/sulfurcubesplus.pw.toml"
-hash = "4228f19ddd1716f1bba8b3b14446b9e53e30060d349457fe4214b40f41785a11"
-metafile = true
+file = "mods/sulfurcubesplus-1.0.0.jar"
+hash = "924755cd121a562a6fb3413b85cdcf662fe0de6b7825221543a17e91e4991fae"
 
 [[files]]
 file = "mods/sunken-spires-1.0+26.2.jar"
@@ -3291,7 +3290,7 @@ hash = "7ca2114ada9c6a14bcdead190253180a285308d8edee5e0b0b930f707e22d17c"
 
 [[files]]
 file = "mods/sway-2.4.4-fabric+26.2.pw.toml"
-hash = "4496076229fe196f8b6cc017216624b4b0d5f8b36ad1507af09b814bd6007813"
+hash = "758712c56f5689b14b77360da46ffcea9f1507a73df1635fc3871cca507b860d"
 metafile = true
 
 [[files]]
