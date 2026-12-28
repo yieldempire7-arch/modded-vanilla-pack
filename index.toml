@@ -2326,7 +2326,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "c16634e40e8a2941815be749cf128b724eb433b9f17852d0bdefc136214b923d"
+hash = "800b5120238dfe54c4564c82530fc7c20e7e7a21d7d77e13208519c4d0ecdacc"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
@@ -3479,7 +3479,7 @@ hash = "69ab51b2475332d1d26ef4f3b3a2b7e5c47dfc904a76730462f83a9c38780e39"
 
 [[files]]
 file = "resourcepacks/Baby_Mobs_CEM.zip"
-hash = "0a47819dd3a5752a59e520a7ef56172f3ea1635fb361dcdd30dec182217a9610"
+hash = "ea7cd5d4eaade22c3dab696fb32e45826c6b6b39ee9403d9bde6849814db69bd"
 
 [[files]]
 file = "resourcepacks/Bespoke_Spawn_Eggs_v1.0.zip"
