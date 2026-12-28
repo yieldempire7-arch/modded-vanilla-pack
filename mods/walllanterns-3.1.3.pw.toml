@@ -1,13 +1,13 @@
 name = "Lanterns Belong on Walls 3.1.3-fabric for 26.2"
-filename = "walllanterns-3.5.1.jar"
+filename = "walllanterns-3.6.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/V1CFwy2A/versions/HGdJdcwP/walllanterns-3.5.1.jar"
+url = "https://cdn.modrinth.com/data/V1CFwy2A/versions/D0bte9gp/walllanterns-3.6.0.jar"
 hash-format = "sha512"
-hash = "bffb3abaebf3d5e0dffe2ed803b19b4e6de23a0ef379d8b046c8bffabb56525e20f84eb91d31c3cd9a6146db786e13b6601d936c63ca03708133c305949abb7c"
+hash = "f2c675a349d040101dde93a0b60396cb9b3b2701854c62b49f5fd00f2bd8381f0ad1ed870dca8bf7e7b4eb9b126d0f2336e0335bb0dce9851d23323915c2705a"
 
 [update]
 [update.modrinth]
 mod-id = "V1CFwy2A"
-version = "HGdJdcwP"
+version = "D0bte9gp"

@@ -1,13 +1,13 @@
 name = "Variants&Ventures"
-filename = "variantsandventures-fabric-1.0.30+mc26.2.jar"
+filename = "variantsandventures-fabric-1.0.31+mc26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/lNDRiXkY/versions/Lols9JA7/variantsandventures-fabric-1.0.30%2Bmc26.2.jar"
+url = "https://cdn.modrinth.com/data/lNDRiXkY/versions/T2o17Nun/variantsandventures-fabric-1.0.31%2Bmc26.2.jar"
 hash-format = "sha512"
-hash = "7f64303a3d447d655997b2400945b7021e01ae652fff8d59b39976594f1f4ae7cc5400996f9fc8ee162e650cf091f32ad18c27f4346fc471ecce2bcc44c8b267"
+hash = "a09ee8fc17b903999412d042e8c3aca7d5fb6382048677b74d4c8d47b1af656502429d5b9baac1f3b55a8d131e0e2a559232c247908f8ba2b2fa6849758831a9"
 
 [update]
 [update.modrinth]
 mod-id = "lNDRiXkY"
-version = "Lols9JA7"
+version = "T2o17Nun"

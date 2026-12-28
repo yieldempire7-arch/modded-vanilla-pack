@@ -1,0 +1,13 @@
+name = "Create Fly: Deco (Unofficial Port)"
+filename = "CreateDeco-2.1.3.5+fly-mc26.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rJoLCmS9/versions/gO867pXy/CreateDeco-2.1.3.5%2Bfly-mc26.2.jar"
+hash-format = "sha512"
+hash = "1113609bff357855a723ba1bab543ec0df6cdd28f6c28e252738bf440ba1600ecd72fe2c964af771ebbbc83d4ca27f856468271e9252f15afe7eaac1ae8b4858"
+
+[update]
+[update.modrinth]
+mod-id = "rJoLCmS9"
+version = "gO867pXy"

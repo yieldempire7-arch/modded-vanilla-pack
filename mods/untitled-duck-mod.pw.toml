@@ -1,13 +1,13 @@
 name = "Untitled Duck Mod"
-filename = "untitledduckmod-fabric-26.2-1.6.0.jar"
+filename = "untitledduckmod-2.0.0-fabric+26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ojFjz7JF/versions/ZiOoKnyZ/untitledduckmod-fabric-26.2-1.6.0.jar"
+url = "https://cdn.modrinth.com/data/ojFjz7JF/versions/VscEl69A/untitledduckmod-2.0.0-fabric%2B26.2.jar"
 hash-format = "sha512"
-hash = "adee6cc789e49c1550f8867879fe602e08aa2ed00745095e2906e4b3f38c0c35c09078b8e673bbe8ac11f665a2d8be06cd110cdb63e80634226361acee2b30c8"
+hash = "26ccd4ad0c5c6ca225c51f1558ec8580911754f9c2326b7dbe0aae8b822d28af11cda79f486be9be7f82ba2918e9abd7f6716a44763801dd88576f8d9f5ea0e1"
 
 [update]
 [update.modrinth]
 mod-id = "ojFjz7JF"
-version = "ZiOoKnyZ"
+version = "VscEl69A"

@@ -1,13 +1,13 @@
 name = "Additional Lanterns"
-filename = "additionallanterns-1.1.2-fabric-mc26.2.jar"
+filename = "additionallanterns-1.2.0-fabric-mc26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/jXNvTKds/versions/LlSWK1oA/additionallanterns-1.1.2-fabric-mc26.2.jar"
+url = "https://cdn.modrinth.com/data/jXNvTKds/versions/G7KQFDBz/additionallanterns-1.2.0-fabric-mc26.2.jar"
 hash-format = "sha512"
-hash = "9f177f8bc4f970a56a66453d41a8711165afddff83829319e259fff19289c901a2bd565a6338bb024de27f1a2e64d6eb76e796e921aaaa6d83b204c8771114c2"
+hash = "1179250583e2efe574a4dbbdad3439b63c66338db17576b1d32bbe6854420b4a0eea893efea2de64b8f66c9390d2f114f78b2d1752f51e4810471e6f6ee53f55"
 
 [update]
 [update.modrinth]
 mod-id = "jXNvTKds"
-version = "LlSWK1oA"
+version = "G7KQFDBz"

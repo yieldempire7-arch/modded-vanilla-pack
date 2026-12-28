@@ -1,13 +1,13 @@
 name = "Reconnectible Chains Fabric 26.2 - 2.3.2"
-filename = "connectiblechains-2.6.1+26.2-fabric.jar"
+filename = "connectiblechains-3.0.0+26.2-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/5pzBXDS3/versions/MQbGJMpt/connectiblechains-2.6.1%2B26.2-fabric.jar"
+url = "https://cdn.modrinth.com/data/5pzBXDS3/versions/I6pHWFxb/connectiblechains-3.0.0%2B26.2-fabric.jar"
 hash-format = "sha512"
-hash = "1fee9acb457defe643798b75e3929d68ce86aed4c11c3a55128eedb82bc5f5a4a465b91a6476554799162c3b2ce3ba0e5d0d96ce4cd8c8528e376e02c84f0b4a"
+hash = "767744928b4f1a32141f33627361f135911618baa45922475d01e677492437ee6c5afc3f653c1fd3ed8d4cde1d8e5a5518b56981da76c7940c603f579674e0e5"
 
 [update]
 [update.modrinth]
 mod-id = "5pzBXDS3"
-version = "MQbGJMpt"
+version = "I6pHWFxb"

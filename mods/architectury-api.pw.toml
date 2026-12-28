@@ -1,0 +1,13 @@
+name = "Architectury API"
+filename = "architectury-fabric-21.2.16.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lhGA9TYQ/versions/18DoQW5j/architectury-fabric-21.2.16.jar"
+hash-format = "sha512"
+hash = "bc6e642b2846b8e3e583e515cb46111692e2ac48633c7770e5342255d00b413a36d1832ee044af8a28590fc1338085c0b798d4254b21ffae279a11156af2cee1"
+
+[update]
+[update.modrinth]
+mod-id = "lhGA9TYQ"
+version = "18DoQW5j"

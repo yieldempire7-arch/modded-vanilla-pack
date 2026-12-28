@@ -1,13 +1,13 @@
 name = "MC2 - Interactive Foliage 1.3.1 Fabric 26.2"
-filename = "mc2_interactivefoliage-2.3.0-fabric+26.2.jar"
+filename = "mc2_interactivefoliage-2.3.1-fabric+26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ba5MV2CF/versions/nbIVH8i6/mc2_interactivefoliage-2.3.0-fabric%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/ba5MV2CF/versions/q89aDNGh/mc2_interactivefoliage-2.3.1-fabric%2B26.2.jar"
 hash-format = "sha512"
-hash = "a9b57f5ec5d0f16f1d00864aeb192784d34b96fed1f7f39027a42ae2398812e1cda3eb00b540b54bdca5d5693a3fce9f42d011285944e79e5dda63c2b2d9af1e"
+hash = "3da8f4437827f113e0ceb32b70a925a31d521df22bc76ef2284395904438c96ae6996016c9f4ab9d17d81c22e76da3132a1c941c06ac6d3b13d41dd2b317dc7b"
 
 [update]
 [update.modrinth]
 mod-id = "ba5MV2CF"
-version = "nbIVH8i6"
+version = "q89aDNGh"

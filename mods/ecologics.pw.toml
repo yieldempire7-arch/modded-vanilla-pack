@@ -1,13 +1,13 @@
 name = "Ecologics"
-filename = "Ecologics-NeoFab-26.2-2.6.5.jar"
+filename = "Ecologics-NeoFab-26.2-2.6.8.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/NCKpPR0Z/versions/efivk817/Ecologics-NeoFab-26.2-2.6.5.jar"
+url = "https://cdn.modrinth.com/data/NCKpPR0Z/versions/2KWfjpJa/Ecologics-NeoFab-26.2-2.6.8.jar"
 hash-format = "sha512"
-hash = "9272c3849e31d626bf82e83970f3e6e9da42f40a0ddbbe11c2832acb3da417815b88e8bc0a19c9b0c190516b0ba3beee9d775da6430ebea5846ccb83eeb5980d"
+hash = "76f6870929d8f18ded1d8911ed9178d1257210614eb20b44e873d6e81170699f041b45673aacd4b5fc157172798a4f1be19fb7f6afa1d6a25a8ef79c3e1425ef"
 
 [update]
 [update.modrinth]
 mod-id = "NCKpPR0Z"
-version = "efivk817"
+version = "2KWfjpJa"

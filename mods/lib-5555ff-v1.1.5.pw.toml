@@ -1,13 +1,13 @@
 name = "5555ff-lib v1.1.5"
-filename = "lib-5555ff-v1.4.0.jar"
+filename = "lib-5555ff-v1.4.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Lr1LVAwO/versions/eG7mMK95/lib-5555ff-v1.4.0.jar"
+url = "https://cdn.modrinth.com/data/Lr1LVAwO/versions/6RmqmAHl/lib-5555ff-v1.4.2.jar"
 hash-format = "sha512"
-hash = "116e2455c12afb73016ba5c8cc0873ffeccc1fa2f677e51b1a74d68bf4daa7009b774169592e09927f6b93a518f42ab62cd77812d156dce40a1cfe8d654c94a8"
+hash = "aba4ec7b476c35c9f871498fa5a61b4c8dac655b637c371d5349d59e4993990c3d42c2575fd79883774cf986e27f9e42109b1bbe22dc7636132aaf089e15be17"
 
 [update]
 [update.modrinth]
 mod-id = "Lr1LVAwO"
-version = "eG7mMK95"
+version = "6RmqmAHl"

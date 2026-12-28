@@ -1,13 +1,13 @@
 name = "Fusion 1.3.15"
-filename = "fusion-1.3.17-fabric-mc26.2.jar"
+filename = "fusion-1.3.20-fabric-mc26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/p19vrgc2/versions/hcO6vxGq/fusion-1.3.17-fabric-mc26.2.jar"
+url = "https://cdn.modrinth.com/data/p19vrgc2/versions/ySJEOIjm/fusion-1.3.20-fabric-mc26.2.jar"
 hash-format = "sha512"
-hash = "c036a36da19b54a246fb981fe3063c197bf65c6320a1e38ae3005a6a25683290c2d8fa0d047887706ee7bf73a7f1110bfa619c68c327af7fb53f01bd6b8aad3b"
+hash = "8acf913cab381dface5c0457a4a701eddd9454987d679948ec8e7a25d404f2f38252eed93da49a55a1dd5e89d2420788714d4ce36025f2c6d4c4ab7846c14865"
 
 [update]
 [update.modrinth]
 mod-id = "p19vrgc2"
-version = "hcO6vxGq"
+version = "ySJEOIjm"

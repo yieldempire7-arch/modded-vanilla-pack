@@ -1,0 +1,13 @@
+name = "SulfurCubes+"
+filename = "sulfurcubesplus-1.3.0+26.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7MGKLa7i/versions/PxmIy2Y3/sulfurcubesplus-1.3.0%2B26.2-fabric.jar"
+hash-format = "sha512"
+hash = "65b2b774136a14b7c9b365d75782c511ae690c96136fef2cb8666ec6a33fcec56f68e189db33cf40c275227c25c117b409da504fadd7ae3d1ec5d25daf3ee42e"
+
+[update]
+[update.modrinth]
+mod-id = "7MGKLa7i"
+version = "PxmIy2Y3"

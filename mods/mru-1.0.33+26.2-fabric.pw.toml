@@ -1,13 +1,13 @@
 name = "MRU 1.0.33 for 26.2 Fabric"
-filename = "mru-1.0.46+26.2-fabric.jar"
+filename = "mru-1.0.48+26.2-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/SNVQ2c0g/versions/7uCHiFG1/mru-1.0.46%2B26.2-fabric.jar"
+url = "https://cdn.modrinth.com/data/SNVQ2c0g/versions/p8Erwfwc/mru-1.0.48%2B26.2-fabric.jar"
 hash-format = "sha512"
-hash = "7e69e7fc38918c1aabb90447f25f96c6b94013f31ca7cb540cfc094e58b806d07476cec0ccfffc6b5d0789097393dad63bf1cd8219880fd6acadce92197d940d"
+hash = "bcf946a1f74c534eedc37ad0f9ac3d19e556d9f285c2869339558dcb309bdd8ea1305ee0f0b597b29a9424b1ed658df9a2258692713f404b8f283bfae41a3f63"
 
 [update]
 [update.modrinth]
 mod-id = "SNVQ2c0g"
-version = "7uCHiFG1"
+version = "p8Erwfwc"
