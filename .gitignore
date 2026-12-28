@@ -1,2 +1,3 @@
 config/DistantHorizons.toml
 /config/DistantHorizons.toml
+tests/__pycache__/
