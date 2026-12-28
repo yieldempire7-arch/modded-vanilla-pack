@@ -9,7 +9,7 @@ hash-format = "sha256"
 hash = "7a1c77bcb12ae94e862f490e7b2960633fecc0ae7c84b0df2eb31f391d74bd2b"
 
 [versions]
-fabric = "0.19.5"
+fabric = "0.20.1"
 minecraft = "26.2"
 
 [options]
