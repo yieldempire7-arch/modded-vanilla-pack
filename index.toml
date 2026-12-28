@@ -2891,8 +2891,9 @@ hash = "68cae58f45c4f01e501dc373c297b99662294ef487ae04a405d70ce6cbb0f601"
 metafile = true
 
 [[files]]
-file = "mods/mielon's-the-sift-2.0.7-mc26.2-fabric.jar"
-hash = "38c4b248729004124d51d8ef19592e1cb4587f703f85bab97c6328b98bd7dc03"
+file = "mods/mielons-the-sift.pw.toml"
+hash = "c8333923c128aaa379fdf9833f8419affcdb9f461fc43d48f98451d45aa56aab"
+metafile = true
 
 [[files]]
 file = "mods/mixson-2.2.0-multiloader.pw.toml"
