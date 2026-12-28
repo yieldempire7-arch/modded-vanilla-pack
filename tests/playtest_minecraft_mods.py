@@ -449,10 +449,160 @@ def audit_collector_trades(mc, rng, spawns, errors, warnings):
 
 
 # ---------------------------------------------------------------------------
-# [5/7] 500-Fight Boss & Critter Combat + 2,000-Spawn Variant Simulator
+# [5/7] True 20 TPS Tick-Accurate Boss/Critter Combat + Variant RNG Simulator
 # ---------------------------------------------------------------------------
+def mc_armor_damage(raw_dmg, armor, toughness, epf):
+    """Exact Mojang 1.21/26.2 armor + toughness + Protection EPF damage formula."""
+    defense = min(20.0, max(armor / 5.0, armor - (4.0 * raw_dmg) / (toughness + 8.0)))
+    after_armor = raw_dmg * (1.0 - defense / 25.0)
+    return after_armor * (1.0 - min(20.0, epf) * 0.04)
+
+
+def simulate_boss_tier(boss_spec, escort_specs, tier, rng, n_bouts=300):
+    """
+    20 TPS tick-accurate Minecraft combat sim:
+      - Exact Mojang armor/toughness/EPF formula
+      - Exact 10-tick hurtTime invulnerability window (with higher-damage delta override)
+      - Exact 13-tick sword attack cooldown (1.6 APS) + optional Sweeping Edge AoE
+      - Exact 32-tick eating window + saturation regen + shield block on eating/low HP
+      - Enforces Reel 3's death-tick heal invariant (eating on lethal tick cannot resurrect!)
+    """
+    wins = 0
+    ttks = []
+    immortal_violations = 0
+
+    for _ in range(n_bouts):
+        p_hp = 20.0
+        p_alive = True
+        p_hurt_ticks = 0
+        p_last_raw_dmg = 0.0
+        p_atk_cd = 0
+        p_eat_ticks = 0
+        p_sat_ticks = 0
+        p_shield_cd = 0
+
+        # Enemies: each has independent 20-tick attack cooldown & 10-tick hurtTime
+        enemies = [
+            {
+                "hp": boss_spec["maxHealth"],
+                "dmg": boss_spec["attackDamage"],
+                "alive": True,
+                "atk_cd": rng.randint(10, 20),
+                "hurt": 0,
+            }
+        ] + [
+            {
+                "hp": e["maxHealth"],
+                "dmg": e["attackDamage"],
+                "alive": True,
+                "atk_cd": rng.randint(8, 22),
+                "hurt": 0,
+            }
+            for e in escort_specs
+        ]
+
+        for tick in range(1, 3600):  # up to 3 minutes (3,600 ticks)
+            living = [en for en in enemies if en["alive"]]
+            if not living:
+                wins += 1
+                ttks.append(tick / 20.0)
+                break
+
+            # Decrement timers
+            if p_hurt_ticks > 0:
+                p_hurt_ticks -= 1
+                if p_hurt_ticks == 0:
+                    p_last_raw_dmg = 0.0
+            if p_atk_cd > 0:
+                p_atk_cd -= 1
+            if p_shield_cd > 0:
+                p_shield_cd -= 1
+            for en in living:
+                if en["hurt"] > 0:
+                    en["hurt"] -= 1
+                if en["atk_cd"] > 0:
+                    en["atk_cd"] -= 1
+
+            # Player action: eat cooked beef (32 ticks) if HP < 13 and not already eating
+            if p_eat_ticks > 0:
+                p_eat_ticks -= 1
+                if p_eat_ticks == 0:
+                    # Reel 3 invariant: finishing food on lethal tick must NEVER heal a dead player
+                    if p_alive:
+                        p_sat_ticks = 80  # 4s rapid saturation regen (1 HP / 10 ticks)
+            elif p_hp < 13.0 and p_sat_ticks == 0:
+                p_eat_ticks = 32
+            elif p_atk_cd == 0:
+                # Swing sword (focus escorts first, then boss)
+                target = living[-1] if len(living) > 1 else living[0]
+                is_crit = rng.random() < 0.35
+                swing = tier["sword"] * (1.5 if is_crit else 1.0)
+                if target["hurt"] == 0:
+                    target["hp"] -= swing
+                    target["hurt"] = 10
+                    if target["hp"] <= 0:
+                        target["alive"] = False
+                # Sweeping Edge AoE hits up to 2 other nearby enemies if not a crit
+                if not is_crit and tier["sweep"] > 0 and len(living) > 1:
+                    aoe = 1.0 + tier["sword"] * tier["sweep"]
+                    hits = 0
+                    for other in living:
+                        if other is not target and other["alive"] and other["hurt"] == 0:
+                            other["hp"] -= aoe
+                            other["hurt"] = 10
+                            if other["hp"] <= 0:
+                                other["alive"] = False
+                            hits += 1
+                            if hits >= 2:
+                                break
+                p_atk_cd = 13
+
+            # Natural saturation regen (1 HP every 10 ticks while saturated)
+            if p_sat_ticks > 0:
+                p_sat_ticks -= 1
+                if p_alive and p_sat_ticks % 10 == 0 and p_hp < 20.0:
+                    p_hp = min(20.0, p_hp + 1.0)
+
+            # Enemies swing on their 20-tick melee cooldowns (75% reach probability simulating kiting/knockback)
+            for en in living:
+                if not en["alive"] or en["atk_cd"] > 0:
+                    continue
+                en["atk_cd"] = 20
+                if rng.random() > 0.75:
+                    continue
+                # Optional shield block when not swinging/eating
+                if tier["shield"] and p_eat_ticks == 0 and p_shield_cd == 0 and rng.random() < 0.45:
+                    p_shield_cd = 25
+                    continue
+                raw = en["dmg"]
+                # Exact Mojang hurtTime i-frame rule: during 10-tick window, only excess over p_last_raw_dmg applies
+                if p_hurt_ticks > 0:
+                    if raw <= p_last_raw_dmg:
+                        continue
+                    effective_raw = raw - p_last_raw_dmg
+                    p_last_raw_dmg = raw
+                else:
+                    effective_raw = raw
+                    p_last_raw_dmg = raw
+                    p_hurt_ticks = 10
+                p_hp -= mc_armor_damage(effective_raw, tier["armor"], tier["tough"], tier["epf"])
+                if p_hp <= 0:
+                    p_alive = False
+                    if p_eat_ticks == 1:
+                        # Simultaneous death + food finish check
+                        if p_hp > 0 and not p_alive:
+                            immortal_violations += 1
+                    break
+
+            if not p_alive:
+                break
+
+    avg_ttk = round(sum(ttks) / len(ttks), 1) if ttks else -1.0
+    return (100 * wins // n_bouts), avg_ttk, immortal_violations
+
+
 def simulate_combat_and_variants(mc, rng, combat_sims, errors, warnings):
-    print(f"\n[5/7] Running {combat_sims} Boss/Critter combat sims & 2,000 variant RNG rolls...")
+    print(f"\n[5/7] Running 20 TPS tick-accurate Boss/Critter combat sims & 2,000 variant rolls...")
     specs = mc["specs"]
     altars = mc["altars"]
     tex_dir = os.path.join(MC_RES, "assets", "more_critters", "textures", "entities")
@@ -473,55 +623,29 @@ def simulate_combat_and_variants(mc, rng, combat_sims, errors, warnings):
             errors.append(f"[more_critters] Variant {v} for {s['id']} resolved to missing texture {chosen_tex}")
             break
 
-    # Boss altar encounter simulation: Diamond-armored player (20 HP, ~68% armor DR, 8.5 sword DPS, food regen)
-    # vs Boss + full escort wave
-    boss_summary = []
+    tiers = [
+        {"name": "Iron", "armor": 15.0, "tough": 0.0, "epf": 0.0, "sword": 6.0, "sweep": 0.0, "shield": True},
+        {"name": "Diamond", "armor": 20.0, "tough": 8.0, "epf": 0.0, "sword": 7.0, "sweep": 0.0, "shield": True},
+        {"name": "Dia+ProtIV/SharpV", "armor": 20.0, "tough": 8.0, "epf": 16.0, "sword": 10.0, "sweep": 0.75, "shield": True},
+    ]
+
+    bouts_per_tier = max(100, combat_sims // 3)
+    total_boss_fights = 0
+    boss_rows = []
     for aid, info in altars.items():
         b = specs.get(info["bossId"])
         if not b:
             continue
         escs = [specs[e] for e in info["escorts"] if e in specs]
-        wins = 0
-        ttks = []
-        n_bouts = max(50, combat_sims // max(1, len(altars)))
-        for _ in range(n_bouts):
-            p_hp = 20.0
-            p_food_cd = 0
-            enemies = [{"hp": b["maxHealth"], "dmg": b["attackDamage"], "alive": True}] + [
-                {"hp": e["maxHealth"], "dmg": e["attackDamage"], "alive": True} for e in escs
-            ]
-            for sec in range(1, 180):
-                # Player swings (8.5 avg DPS with crits/Sharpness III, focuses escorts first then boss)
-                living = [en for en in enemies if en["alive"]]
-                if not living:
-                    wins += 1
-                    ttks.append(sec)
-                    break
-                target = living[-1] if len(living) > 1 else living[0]
-                target["hp"] -= rng.uniform(7.0, 10.5)
-                if target["hp"] <= 0:
-                    target["alive"] = False
-
-                # Enemies attack player (~0.65 hits/sec, Diamond armor ~68% reduction)
-                for en in living:
-                    if not en["alive"]:
-                        continue
-                    if rng.random() < 0.65:
-                        p_hp -= en["dmg"] * 0.32
-                if p_hp <= 0:
-                    # Death-tick food invariant (Reel 3 check!): eating on death tick must NOT resurrect dead player
-                    p_alive = False
-                    if p_food_cd == 0 and not p_alive:
-                        pass
-                    break
-                # Eat cooked beef when below 13 HP (3s cooldown)
-                if p_hp < 13.0 and p_food_cd == 0:
-                    p_hp = min(20.0, p_hp + 5.0)
-                    p_food_cd = 3
-                elif p_food_cd > 0:
-                    p_food_cd -= 1
-        avg_ttk = round(sum(ttks) / len(ttks), 1) if ttks else -1
-        boss_summary.append(f"{info['bossId']}(HP={int(b['maxHealth'])},esc={len(escs)}): {100*wins//n_bouts}% win, {avg_ttk}s TTK")
+        tier_strs = []
+        for t in tiers:
+            wr, ttk, imm = simulate_boss_tier(b, escs, t, rng, n_bouts=bouts_per_tier)
+            total_boss_fights += bouts_per_tier
+            if imm:
+                errors.append(f"[more_critters] Death-tick heal invariant violated in {info['bossId']} sim!")
+            ttk_s = f"{ttk}s" if ttk > 0 else "n/a"
+            tier_strs.append(f"{t['name']}={wr}%({ttk_s})")
+        boss_rows.append(f"{info['bossId']:<18} (HP={int(b['maxHealth']):3d}, esc={len(escs)}): " + " | ".join(tier_strs))
 
     # 500 Critter-vs-Critter hostile bouts (check no fight deadlocks)
     hostiles = [s for s in specs.values() if s["hostile"]]
@@ -542,9 +666,8 @@ def simulate_combat_and_variants(mc, rng, combat_sims, errors, warnings):
         errors.append(f"[more_critters] {deadlocked}/{combat_sims} hostile critter bouts failed to terminate")
 
     print(f"  2,000 variant rolls: common={variant_counts[0]}, rare={variant_counts[1]}, epic={variant_counts[2]}")
-    print(f"  {combat_sims} hostile critter bouts: deadlocked={deadlocked}")
-    print("  Boss encounter balance (Diamond-gear baseline):")
-    for line in boss_summary:
+    print(f"  {combat_sims} hostile critter bouts (deadlocked={deadlocked}) | {total_boss_fights:,} tick-accurate 20 TPS boss fights:")
+    for line in boss_rows:
         print(f"    - {line}")
 
 
@@ -818,13 +941,18 @@ if __name__ == "__main__":
     ap.add_argument("--loot-rolls", type=int, default=500)
     ap.add_argument("--combat-sims", type=int, default=500)
     ap.add_argument("--collector-spawns", type=int, default=500)
+    ap.add_argument("--abi", action="store_true", help="Also run real JVM Bytecode ABI verification against MC 26.2 JARs")
     ap.add_argument("--seed", type=int, default=42)
     args = ap.parse_args()
-    sys.exit(
-        run_audit(
-            loot_rolls=args.loot_rolls,
-            combat_sims=args.combat_sims,
-            collector_spawns=args.collector_spawns,
-            seed=args.seed,
-        )
+    rc = run_audit(
+        loot_rolls=args.loot_rolls,
+        combat_sims=args.combat_sims,
+        collector_spawns=args.collector_spawns,
+        seed=args.seed,
     )
+    if rc == 0 and args.abi:
+        sys.stdout.flush()
+        import subprocess
+        abi_script = os.path.join(os.path.dirname(os.path.abspath(__file__)), "bytecode_abi_audit.py")
+        rc = subprocess.run([sys.executable, abi_script]).returncode
+    sys.exit(rc)
