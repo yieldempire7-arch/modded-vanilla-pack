@@ -2326,7 +2326,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom_blocks-1.0.0.jar"
-hash = "1640e22760ff543e78fb521664f6334687d23193f38976ccbabccc6fd350fd6f"
+hash = "6dd2961c9bfe97ab112721b230c7592c6f74b0adeb7b5c862f6466c5dd62b24e"
 
 [[files]]
 file = "mods/customizableelytra-fabric-2.2.9+26.2.pw.toml"
