@@ -460,6 +460,8 @@ def run_headless_playtest(mode="more_critters", timeout_boot=120):
         ]
         if has_custom_blocks:
             loots.append(("mine", "0 -59 -4 minecraft:diamond_pickaxe"))  # supplementaries:flint_block
+            loots.append(("mine", "1 -59 -4 minecraft:diamond_axe"))      # custom_blocks:pale_oak_crafting_table
+            loots.append(("mine", "2 -59 -4 minecraft:diamond_axe"))      # custom_blocks:poplar_chest (lolmcv loot table)
         loot_ok = 0
         for idx, (kind, spec) in enumerate(loots):
             cmd_str = f"loot spawn {idx * 2} -58 -8 {kind} {spec}"
@@ -511,7 +513,7 @@ def run_headless_playtest(mode="more_critters", timeout_boot=120):
         if "Yggdrasil" in ln or "sessionserver" in ln or "NoSuchFileException: .\\config\\create\\" in ln or "NoSuchFileException: .\\config\\railways\\" in ln:
             continue
         if "[CustomBlocks] SpawnPlacements.register failed" in ln:
-            custom_stderr_notes.append(ln)
+            fatal_errors.append(ln)
             continue
         if any(tok in ln for tok in ("MixinApplyError", "NoSuchMethodError", "NoClassDefFoundError", "Uncaught exception", "Fatal error", "Exception ticking world")):
             fatal_errors.append(ln)
