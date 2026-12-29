@@ -353,6 +353,55 @@ def run_abi_audit():
             f"server_client_leaks={len(client_leaks)} | jar_drift={len(jar_mismatches)}"
         )
 
+    # Also audit ALL 1,000+ classes inside the live Packwiz custom_blocks-1.0.0.jar
+    live_cb_jar = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "mods", "custom_blocks-1.0.0.jar")
+    if os.path.exists(live_cb_jar):
+        import json as _json
+        with zipfile.ZipFile(live_cb_jar, "r") as zf:
+            names = set(zf.namelist())
+            client_mixins = set()
+            for mn in names:
+                if mn.endswith("mixins.json"):
+                    try:
+                        md = _json.loads(zf.read(mn).decode("utf-8-sig"))
+                        pkg = md.get("package", "").replace(".", "/")
+                        for cm in md.get("client", []):
+                            client_mixins.add(f"{pkg}/{cm.replace('.', '/')}")
+                    except Exception:
+                        pass
+
+            cb_cls = 0
+            cb_bad_meth = []
+            cb_bad_fld = []
+            cb_opt_missing_cls = []
+            for n in sorted(names):
+                if not n.endswith(".class"):
+                    continue
+                cb_cls += 1
+                total_classes += 1
+                info = parse_classfile(zf.read(n))
+                cname = info["name"]
+                for rc in info["ref_classes"]:
+                    if not resolver.has_class(rc):
+                        cb_opt_missing_cls.append((cname, rc))
+                for rc, mn_name, mdesc, _is_if in info["ref_methods"]:
+                    total_methods_verified += 1
+                    if resolver.has_class(rc) and not resolver.resolve_member(rc, mn_name, mdesc, "method"):
+                        cb_bad_meth.append((cname, f"{rc}.{mn_name}{mdesc}"))
+                for rc, fn_name, fdesc in info["ref_fields"]:
+                    total_fields_verified += 1
+                    if resolver.has_class(rc) and not resolver.resolve_member(rc, fn_name, fdesc, "field"):
+                        cb_bad_fld.append((cname, f"{rc}.{fn_name}:{fdesc}"))
+
+        if cb_bad_meth:
+            errors.append(f"[custom_blocks-1.0.0.jar] ABI BROKEN — missing methods ({len(cb_bad_meth)}): {cb_bad_meth[:5]}")
+        if cb_bad_fld:
+            errors.append(f"[custom_blocks-1.0.0.jar] ABI BROKEN — missing fields ({len(cb_bad_fld)}): {cb_bad_fld[:5]}")
+        print(
+            f"  [custom_blocks-1.0.0.jar] {cb_cls:,} classes | optional_missing_cls={len(cb_opt_missing_cls)} | "
+            f"broken_methods={len(cb_bad_meth)} | broken_fields={len(cb_bad_fld)}"
+        )
+
     resolver.close()
 
     print(

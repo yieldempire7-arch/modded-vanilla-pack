@@ -905,6 +905,107 @@ def audit_custom_mod(mod_ns, res_dir, code_root, rng, loot_rolls, errors, warnin
     )
 
 
+# ---------------------------------------------------------------------------
+# [8/8] Live Packwiz custom_blocks-1.0.0.jar Deep Archive Audit
+# ---------------------------------------------------------------------------
+def audit_live_custom_blocks_jar(errors, warnings):
+    import zipfile
+    jar = os.path.join(PACKWIZ_DIR, "mods", "custom_blocks-1.0.0.jar")
+    if not os.path.exists(jar):
+        warnings.append(f"[custom_blocks-jar] Not found at {jar}")
+        return
+    with zipfile.ZipFile(jar, "r") as z:
+        names = set(z.namelist())
+        jsons = [n for n in names if n.endswith(".json")]
+        pngs = {n for n in names if n.endswith(".png")}
+        models = {n for n in jsons if "/models/" in n}
+
+        bad_json = []
+        missing_models = []
+        missing_textures = []
+        bad_vanilla_recipes = []
+
+        for n in jsons:
+            try:
+                d = json.loads(z.read(n).decode("utf-8-sig"))
+            except Exception as e:
+                bad_json.append((n, str(e)))
+                continue
+            if "/blockstates/" in n and n.startswith("assets/"):
+                for v in (d.get("variants") or {}).values():
+                    for it in (v if isinstance(v, list) else [v]):
+                        if isinstance(it, dict):
+                            m = it.get("model", "")
+                            if m.startswith("custom_blocks:"):
+                                mp = "assets/custom_blocks/models/" + m.split(":", 1)[1] + ".json"
+                                if mp not in models:
+                                    missing_models.append((n, m))
+                for part in (d.get("multipart") or []):
+                    ap = part.get("apply")
+                    for it in (ap if isinstance(ap, list) else [ap]):
+                        if isinstance(it, dict):
+                            m = it.get("model", "")
+                            if m.startswith("custom_blocks:"):
+                                mp = "assets/custom_blocks/models/" + m.split(":", 1)[1] + ".json"
+                                if mp not in models:
+                                    missing_models.append((n, m))
+            elif n.startswith("assets/custom_blocks/models/"):
+                par = d.get("parent", "")
+                if isinstance(par, str) and par.startswith("custom_blocks:"):
+                    pp = "assets/custom_blocks/models/" + par.split(":", 1)[1] + ".json"
+                    if pp not in models:
+                        missing_models.append((n, par))
+                for tv in (d.get("textures") or {}).values():
+                    if isinstance(tv, str) and tv.startswith("custom_blocks:"):
+                        tp = "assets/custom_blocks/textures/" + tv.split(":", 1)[1] + ".png"
+                        if tp not in pngs:
+                            missing_textures.append((n, tv))
+            elif "/recipe/" in n:
+                rt = d.get("type", "")
+                if rt.startswith("minecraft:") and not rt.endswith(("special", "smithing_trim")):
+                    res = d.get("result")
+                    if not isinstance(res, dict) or not res.get("id"):
+                        bad_vanilla_recipes.append((n, rt))
+
+        # Regression locks from live headless server findings
+        required_entries = [
+            "data/lolmcv/loot_table/blocks/poplar_chest.json",
+            "data/custom_blocks/loot_table/blocks/pale_oak_crafting_table.json",
+            "assets/custom_blocks/blockstates/pale_oak_crafting_table.json",
+        ]
+        for req in required_entries:
+            if req not in names:
+                errors.append(f"[custom_blocks-jar] REGRESSION: missing required entry {req}")
+
+        # Blockstate -> loot table coverage (excluding intentional *_altar / *_mooshroom_cap / calcite)
+        bs_blocks = sorted(n.split("/")[-1][:-5] for n in names if n.startswith("assets/custom_blocks/blockstates/") and n.endswith(".json"))
+        lt_blocks = {n.split("/")[-1][:-5] for n in names if n.startswith("data/custom_blocks/loot_table/blocks/") and n.endswith(".json")}
+        lolmcv_lt = {n.split("/")[-1][:-5] for n in names if n.startswith("data/lolmcv/loot_table/blocks/") and n.endswith(".json")}
+        unexpected_no_drop = [
+            b for b in bs_blocks
+            if b not in lt_blocks and b not in lolmcv_lt
+            and not b.endswith(("_altar", "_mooshroom_cap"))
+            and b != "calcite"
+        ]
+
+        if bad_json:
+            errors.append(f"[custom_blocks-jar] {len(bad_json)} corrupt JSONs: {bad_json[:5]}")
+        if missing_models:
+            errors.append(f"[custom_blocks-jar] {len(missing_models)} missing models: {missing_models[:5]}")
+        if missing_textures:
+            errors.append(f"[custom_blocks-jar] {len(missing_textures)} missing textures: {missing_textures[:5]}")
+        if bad_vanilla_recipes:
+            errors.append(f"[custom_blocks-jar] {len(bad_vanilla_recipes)} invalid minecraft:* recipes: {bad_vanilla_recipes[:5]}")
+        if unexpected_no_drop:
+            warnings.append(f"[custom_blocks-jar] {len(unexpected_no_drop)} non-altar blocks missing loot table: {unexpected_no_drop[:8]}")
+
+        print(
+            f"  [custom_blocks-1.0.0.jar] {len(jsons):,} JSONs | {len(models):,} models | {len(pngs):,} PNGs | "
+            f"bad_json={len(bad_json)} | missing_models={len(missing_models)} | missing_textures={len(missing_textures)} | "
+            f"bad_recipes={len(bad_vanilla_recipes)} | unexpected_no_drop={len(unexpected_no_drop)}"
+        )
+
+
 def run_audit(loot_rolls=500, combat_sims=500, collector_spawns=500, seed=42):
     rng = random.Random(seed)
     errors = []
@@ -922,9 +1023,12 @@ def run_audit(loot_rolls=500, combat_sims=500, collector_spawns=500, seed=42):
     simulate_combat_and_variants(mc, rng, combat_sims, errors, warnings)
     audit_recipes(mc, errors, warnings)
 
-    print("\n[7/7] Auditing custom mod JSONs, Mixins, Asset Graph & 500-roll Loot Sim...")
+    print("\n[7/8] Auditing custom mod JSONs, Mixins, Asset Graph & 500-roll Loot Sim...")
     for mod_ns, res_dir, code_root in CUSTOM_MODS:
         audit_custom_mod(mod_ns, res_dir, code_root, rng, loot_rolls, errors, warnings)
+
+    print("\n[8/8] Deep-auditing live Packwiz custom_blocks-1.0.0.jar (26K JSONs, models, textures, loot, recipes)...")
+    audit_live_custom_blocks_jar(errors, warnings)
 
     print("\n" + "=" * 74)
     if warnings:
