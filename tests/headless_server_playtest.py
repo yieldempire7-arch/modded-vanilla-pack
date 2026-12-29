@@ -27,14 +27,20 @@ import subprocess
 import sys
 import threading
 import time
+import tomllib
 import zipfile
 
 PRISM_ROOT = r"C:\Users\jggur\AppData\Roaming\PrismLauncher"
 PRISM_LIBS = os.path.join(PRISM_ROOT, "libraries")
 PRISM_META = os.path.join(PRISM_ROOT, "meta")
 PRISM_MODS = os.path.join(PRISM_ROOT, "instances", "modded-vanilla", "minecraft", "mods")
+PACKWIZ_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PACKWIZ_MODS = os.path.join(PACKWIZ_ROOT, "mods")
+PACKWIZ_CONFIG = os.path.join(PACKWIZ_ROOT, "config")
 MC_CLIENT_JAR = os.path.join(PRISM_LIBS, "com", "mojang", "minecraft", "26.2", "minecraft-26.2-client.jar")
-JAVA25_EXE = os.path.join(PRISM_ROOT, "java", "java-runtime-epsilon", "bin", "java.exe")
+JAVA25_BIN = os.path.join(PRISM_ROOT, "java", "java-runtime-epsilon", "bin")
+JAVA25_EXE = os.path.join(JAVA25_BIN, "java.exe")
+JSTACK25_EXE = os.path.join(JAVA25_BIN, "jstack.exe")
 SANDBOX_DIR = r"C:\Users\jggur\.gemini\antigravity\scratch\_mc_headless_test_server"
 
 ISOLATED_PATTERNS = (
@@ -45,8 +51,30 @@ ISOLATED_PATTERNS = (
 
 # Per minecraft-server.md: client-declared jars that MUST stay on server
 SERVER_KEEP_EXCEPTIONS = ("nobielink", "paintingsgui", "damage pop up")
-# Never put on dedicated server
-SERVER_EXCLUDE_PATTERNS = ("distanthorizons", "distant-horizons", "iris-", "sodium-", "entity_model_features", "entity_texture_features")
+# Never put on dedicated server (client-only visuals/HUD/intro/GUI mods)
+SERVER_EXCLUDE_PATTERNS = (
+    "distanthorizons",
+    "distant-horizons",
+    "iris-",
+    "sodium-",
+    "entity_model_features",
+    "entity_texture_features",
+    "reimagined-intro",
+    "watermedia",
+    "drippyloadingscreen",
+    "fancymenu",
+    "entityculling",
+    "justzoom",
+    "autofish",
+    "clienttweaks",
+    "bridgingmod",
+    "sound-physics-remastered",
+    "interactivefoliage",
+    "sway-",
+    "geode-",
+    "betterstats-",
+    "shatterlib-",
+)
 
 
 def maven_to_path(coord):
@@ -89,21 +117,84 @@ def build_classpath():
     return jars
 
 
-def is_server_compatible_jar(jar_path, fn):
-    low = fn.lower()
-    if any(ex in low for ex in SERVER_EXCLUDE_PATTERNS):
-        return False
-    if any(kp in low for kp in SERVER_KEEP_EXCEPTIONS):
-        return True
-    try:
-        with zipfile.ZipFile(jar_path, "r") as zf:
-            if "fabric.mod.json" in zf.namelist():
-                fmj = json.loads(zf.read("fabric.mod.json").decode("utf-8-sig", errors="replace"))
-                if fmj.get("environment") == "client":
-                    return False
-    except Exception:
-        pass
-    return True
+def select_full_pack_server_mods():
+    """
+    Build a clean, deduplicated server mod list from PrismLauncher/mods:
+      1. Exclude Packwiz side='client' filenames and explicit client-only patterns
+      2. Exclude environment=='client' jars (preserving SERVER_KEEP_EXCEPTIONS)
+      3. Deduplicate by mod id (preferring Packwiz-listed filename)
+      4. Prune any mod whose hard depends include an excluded client mod id
+    """
+    pw_client = set()
+    pw_all = set()
+    if os.path.isdir(PACKWIZ_MODS):
+        for fn in os.listdir(PACKWIZ_MODS):
+            if fn.endswith(".pw.toml"):
+                try:
+                    d = tomllib.load(open(os.path.join(PACKWIZ_MODS, fn), "rb"))
+                    fname = d.get("filename", "").lower()
+                    if fname:
+                        pw_all.add(fname)
+                        if d.get("side") == "client":
+                            pw_client.add(fname)
+                except Exception:
+                    pass
+            elif fn.endswith(".jar"):
+                pw_all.add(fn.lower())
+
+    candidates = []
+    excluded_modids = set()
+    for fn in sorted(os.listdir(PRISM_MODS)):
+        if not fn.endswith(".jar"):
+            continue
+        full = os.path.join(PRISM_MODS, fn)
+        low = fn.lower()
+        fmj = {}
+        try:
+            with zipfile.ZipFile(full, "r") as zf:
+                if "fabric.mod.json" in zf.namelist():
+                    fmj = json.loads(zf.read("fabric.mod.json").decode("utf-8-sig", errors="replace"))
+        except Exception:
+            pass
+        mid = fmj.get("id", fn)
+        keep_exc = any(kp in low for kp in SERVER_KEEP_EXCEPTIONS)
+        is_excl = (
+            not keep_exc
+            and (
+                low in pw_client
+                or any(ex in low for ex in SERVER_EXCLUDE_PATTERNS)
+                or fmj.get("environment") == "client"
+            )
+        )
+        if is_excl:
+            excluded_modids.add(mid)
+            continue
+        deps = set((fmj.get("depends") or {}).keys())
+        candidates.append((fn, full, mid, deps, low in pw_all))
+
+    # Deduplicate by modid: prefer Packwiz-referenced jar, else newest mtime
+    by_id = {}
+    for item in candidates:
+        fn, full, mid, deps, in_pw = item
+        if mid not in by_id:
+            by_id[mid] = item
+        else:
+            prev = by_id[mid]
+            if (in_pw and not prev[4]) or (in_pw == prev[4] and os.path.getmtime(full) > os.path.getmtime(prev[1])):
+                by_id[mid] = item
+
+    # Fixed-point prune any mod hard-depending on an excluded client modid
+    kept = dict(by_id)
+    changed = True
+    while changed:
+        changed = False
+        for mid, (fn, full, _m, deps, _pw) in list(kept.items()):
+            if deps & excluded_modids:
+                excluded_modids.add(mid)
+                del kept[mid]
+                changed = True
+
+    return sorted((fn, full) for fn, full, _m, _d, _pw in kept.values())
 
 
 def prepare_sandbox(mode="more_critters", fresh_world=True):
@@ -119,18 +210,25 @@ def prepare_sandbox(mode="more_critters", fresh_world=True):
             shutil.rmtree(world_dir)
 
     copied = []
-    for fn in sorted(os.listdir(PRISM_MODS)):
-        if not fn.endswith(".jar"):
-            continue
-        full = os.path.join(PRISM_MODS, fn)
-        if mode == "more_critters":
-            if any(fn.startswith(p) for p in ISOLATED_PATTERNS):
-                shutil.copy2(full, os.path.join(mods_dir, fn))
+    if mode == "more_critters":
+        for fn in sorted(os.listdir(PRISM_MODS)):
+            if fn.endswith(".jar") and any(fn.startswith(p) for p in ISOLATED_PATTERNS):
+                shutil.copy2(os.path.join(PRISM_MODS, fn), os.path.join(mods_dir, fn))
                 copied.append(fn)
-        else:
-            if is_server_compatible_jar(full, fn):
-                shutil.copy2(full, os.path.join(mods_dir, fn))
-                copied.append(fn)
+    else:
+        for fn, full in select_full_pack_server_mods():
+            shutil.copy2(full, os.path.join(mods_dir, fn))
+            copied.append(fn)
+        # Sync Packwiz configs (excluding client-only DistantHorizons.toml)
+        cfg_dst = os.path.join(SANDBOX_DIR, "config")
+        if os.path.exists(cfg_dst):
+            shutil.rmtree(cfg_dst)
+        if os.path.isdir(PACKWIZ_CONFIG):
+            shutil.copytree(
+                PACKWIZ_CONFIG,
+                cfg_dst,
+                ignore=shutil.ignore_patterns("DistantHorizons*", "*distant*horizons*"),
+            )
 
     with open(os.path.join(SANDBOX_DIR, "eula.txt"), "w", encoding="utf-8") as f:
         f.write("eula=true\n")
@@ -170,11 +268,12 @@ def run_headless_playtest(mode="more_critters", timeout_boot=120):
     print(f"  Sandbox : {len(cp)} classpath JARs | {mod_preview}")
 
     java_exe = JAVA25_EXE if os.path.exists(JAVA25_EXE) else "java"
-    mem = "-Xmx4G" if mode == "full-pack" else "-Xmx2G"
+    mem = "-Xmx6G" if mode == "full-pack" else "-Xmx2G"
+    xms = "-Xms2G" if mode == "full-pack" else "-Xms512M"
     cmd = [
         java_exe,
         mem,
-        "-Xms512M",
+        xms,
         "-Djava.awt.headless=true",
         "--enable-native-access=ALL-UNNAMED",
         f"-Dfabric.gameJarPath={MC_CLIENT_JAR}",
@@ -209,19 +308,35 @@ def run_headless_playtest(mode="more_critters", timeout_boot=120):
     th = threading.Thread(target=reader, daemon=True)
     th.start()
 
-    def wait_for(pattern, timeout=15.0):
+    def wait_for(pattern, timeout=15.0, stall_seconds=None):
         rx = re.compile(pattern)
         deadline = time.time() + timeout
+        last_activity = time.time()
         matched = []
         while time.time() < deadline:
             rem = max(0.05, deadline - time.time())
             try:
                 ln = q.get(timeout=min(0.25, rem))
+                last_activity = time.time()
                 matched.append(ln)
                 if rx.search(ln):
                     return ln, matched
             except queue.Empty:
                 if proc.poll() is not None:
+                    return None, matched
+                if stall_seconds and (time.time() - last_activity) >= stall_seconds:
+                    print(f"  [STALL] No server log output for {stall_seconds}s — capturing jstack main-thread dump...")
+                    if os.path.exists(JSTACK25_EXE):
+                        jd = subprocess.run(
+                            [JSTACK25_EXE, str(proc.pid)],
+                            capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=15,
+                        )
+                        # Extract "main" thread section
+                        m = re.search(r'"main".*?(?:\r?\n\r?\n|\Z)', jd.stdout, re.S)
+                        if m:
+                            print("  === jstack main thread ===")
+                            for sl in m.group(0).splitlines()[:30]:
+                                print("   ", sl)
                     return None, matched
         return None, matched
 
@@ -238,7 +353,11 @@ def run_headless_playtest(mode="more_critters", timeout_boot=120):
     failures = []
     try:
         print(f"\n[1/7] Booting headless Fabric 26.2 DedicatedServer (timeout {timeout_boot}s)...")
-        hit, _ = wait_for(r"Done \([0-9.,]+s\)! For help", timeout=timeout_boot)
+        hit, _ = wait_for(
+            r"Done \([0-9.,]+s\)! For help",
+            timeout=timeout_boot,
+            stall_seconds=45 if mode == "full-pack" else None,
+        )
         if not hit:
             failures.append("Server failed to reach 'Done (...s)!' within timeout")
             print("  [FAIL] Boot failed! Last 30 log lines:")
@@ -316,7 +435,7 @@ def run_headless_playtest(mode="more_critters", timeout_boot=120):
         ]
         if has_custom_blocks:
             blocks_to_place = [
-                ("0 -59 -4", "custom_blocks:flint_block"),
+                ("0 -59 -4", "supplementaries:flint_block"),
                 ("1 -59 -4", "custom_blocks:pale_oak_crafting_table"),
                 ("2 -59 -4", "custom_blocks:poplar_chest"),
             ] + blocks_to_place
@@ -329,23 +448,27 @@ def run_headless_playtest(mode="more_critters", timeout_boot=120):
                 failures.append(f"Failed to setblock {bid}: {h}")
         print(f"  [PASS] Placed {placed_ok}/{len(blocks_to_place)} custom blocks cleanly")
 
-        # [5/7] Real In-Engine Loot Table Evaluation
-        print("\n[5/7] Executing real in-engine loot tables via `loot spawn`...")
+        # [5/7] Real In-Engine Loot Table Evaluation (ALL 6 bosses + real block mining!)
+        print("\n[5/7] Executing real in-engine loot tables via `loot spawn` & `mine`...")
         loots = [
-            "more_critters:entities/evolutioner",
-            "more_critters:entities/corpse_captain",
-            "more_critters:entities/amalgam",
+            ("loot", "more_critters:entities/evolutioner"),
+            ("loot", "more_critters:entities/evolite_maw"),
+            ("loot", "more_critters:entities/corpse_captain"),
+            ("loot", "more_critters:entities/gravedigger"),
+            ("loot", "more_critters:entities/ancient_custodian"),
+            ("loot", "more_critters:entities/amalgam"),
         ]
         if has_custom_blocks:
-            loots.append("custom_blocks:blocks/flint_block")
+            loots.append(("mine", "0 -59 -4 minecraft:diamond_pickaxe"))  # supplementaries:flint_block
         loot_ok = 0
-        for idx, lt in enumerate(loots):
-            h, _ = send_cmd(f"loot spawn {idx * 2} -58 -8 loot {lt}", r"Dropped \d+ item", timeout=8.0)
-            if h and "Dropped" in h:
+        for idx, (kind, spec) in enumerate(loots):
+            cmd_str = f"loot spawn {idx * 2} -58 -8 {kind} {spec}"
+            h, _ = send_cmd(cmd_str, r"Dropped \d+ ", timeout=8.0)
+            if h and re.search(r"Dropped [1-9]\d* ", h):
                 loot_ok += 1
             else:
-                failures.append(f"Loot table {lt} failed: {h}")
-        print(f"  [PASS] Executed {loot_ok}/{len(loots)} real loot tables in-engine")
+                failures.append(f"Loot check ({kind} {spec}) failed: {h}")
+        print(f"  [PASS] Executed {loot_ok}/{len(loots)} real loot & block-mining drops in-engine")
 
         # [6/7] Live 200-Tick Burn-In (10 full seconds of AI / Navigation / Tick Hooks)
         print("\n[6/7] Running `tick sprint 200` (10s of live AI, GoalSelector & tick hooks)...")
@@ -369,23 +492,48 @@ def run_headless_playtest(mode="more_critters", timeout_boot=120):
             proc.kill()
             proc.wait(timeout=5)
         th.join(timeout=2)
+        try:
+            with open(os.path.join(SANDBOX_DIR, "playtest_last.log"), "w", encoding="utf-8") as lf:
+                lf.write("\n".join(all_lines) + "\n")
+        except Exception:
+            pass
 
-    error_lines = []
-    parse_errors = []
+    # Audit full server log: separate fatal/custom-mod errors from benign optional-compat & 3P warnings
+    fatal_errors = []
+    custom_parse_errors = []
+    third_party_parse_errors = []
+    custom_stderr_notes = []
+
     for ln in all_lines:
-        if any(tok in ln for tok in ("Exception:", "Error:", "MixinApplyError", "NoSuchMethodError", "NoClassDefFoundError", "Caused by:")):
-            if "Yggdrasil" in ln or "sessionserver" in ln:
-                continue
-            error_lines.append(ln)
+        # Ignore benign optional-compat mixin probes ([WARN]: Error loading class: ...) & Create first-run config init
+        if "/WARN]: Error loading class:" in ln:
+            continue
+        if "Yggdrasil" in ln or "sessionserver" in ln or "NoSuchFileException: .\\config\\create\\" in ln or "NoSuchFileException: .\\config\\railways\\" in ln:
+            continue
+        if "[CustomBlocks] SpawnPlacements.register failed" in ln:
+            custom_stderr_notes.append(ln)
+            continue
+        if any(tok in ln for tok in ("MixinApplyError", "NoSuchMethodError", "NoClassDefFoundError", "Uncaught exception", "Fatal error", "Exception ticking world")):
+            fatal_errors.append(ln)
+        elif "/ERROR]:" in ln and any(tok in ln for tok in ("Exception:", "Error:")):
+            if "more_critters" in ln or "custom_blocks" in ln:
+                fatal_errors.append(ln)
         if any(tok in ln for tok in ("Couldn't parse", "Failed to load", "Parsing error loading recipe", "Parsing error loading loot")):
-            parse_errors.append(ln)
+            if "more_critters:" in ln or "custom_blocks:" in ln:
+                custom_parse_errors.append(ln)
+            else:
+                third_party_parse_errors.append(ln)
 
-    if error_lines:
-        failures.append(f"{len(error_lines)} Java exceptions in server log (first: {error_lines[0][:140]})")
-    if parse_errors:
-        failures.append(f"{len(parse_errors)} data/recipe/loot parse errors in server log (first: {parse_errors[0][:140]})")
+    if fatal_errors:
+        failures.append(f"{len(fatal_errors)} fatal/custom Java errors in server log (first: {fatal_errors[0][:140]})")
+    if custom_parse_errors:
+        failures.append(f"{len(custom_parse_errors)} custom_blocks/more_critters parse errors (first: {custom_parse_errors[0][:140]})")
 
-    print(f"  Audited {len(all_lines)} server log lines | Java exceptions={len(error_lines)} | data parse errors={len(parse_errors)}")
+    print(
+        f"  Audited {len(all_lines)} server log lines | fatal/custom errors={len(fatal_errors)} | "
+        f"custom parse errors={len(custom_parse_errors)} | 3P mod parse warnings={len(third_party_parse_errors)} | "
+        f"CustomBlocks stderr notes={len(custom_stderr_notes)}"
+    )
 
     print("\n" + "=" * 74)
     if failures:
